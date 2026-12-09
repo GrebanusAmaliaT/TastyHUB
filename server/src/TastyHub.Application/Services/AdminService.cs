@@ -84,7 +84,7 @@ public class AdminService(IAppDbContext db, IClock clock, ICurrentUser current, 
         }
         notifications.Notify(app.UserId, NotificationTypes.Influencer, approve
             ? "Cererea ta de Influencer a fost aprobată! Poți crea provocări din Panoul Influencer (reconectează-te dacă nu vezi panoul)."
-            : "Cererea ta de Influencer a fost respinsă. Poți încerca din nou mai târziu.", approve ? "/influencer" : "/profil");
+            : "Cererea ta de Influencer a fost respinsă. Poți încerca din nou mai târziu.", approve ? "/panou-influencer" : "/profil");
         await db.SaveChangesAsync(ct);
     }
 

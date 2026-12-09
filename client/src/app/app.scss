@@ -1,0 +1,32 @@
+:host { display: block; min-height: 100vh; }
+.topbar {
+  position: sticky; top: 0; z-index: 100; background: #fff; border-bottom: 1px solid #eee;
+  gap: 4px; padding: 0 8px; height: 60px;
+}
+.logo { display: flex; align-items: center; gap: 6px; text-decoration: none; color: var(--th-accent); font-size: 1.3rem; margin-right: 12px; }
+.logo b { color: #333; }
+.desktop-nav { display: none; gap: 2px; }
+.desktop-nav a.active { background: #fbe9e2; }
+.count { background: var(--th-accent); color: #fff; border-radius: 999px; padding: 0 7px; font-size: .75rem; margin-left: 4px; }
+.spacer { flex: 1; }
+.user-name { display: none; margin-left: 4px; }
+.menu-head { padding: 8px 16px 12px; }
+main { min-height: calc(100vh - 60px); }
+
+.bottom-nav {
+  position: fixed; bottom: 0; left: 0; right: 0; z-index: 100; height: 64px;
+  display: flex; background: #fff; border-top: 1px solid #e6e0dc; padding-bottom: env(safe-area-inset-bottom);
+}
+.bottom-nav a {
+  flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px;
+  text-decoration: none; color: #6b5b55; font-size: .72rem; min-width: 48px;
+}
+.bottom-nav a.active { color: var(--th-accent); font-weight: 600; }
+.bottom-nav a.publish mat-icon { font-size: 30px; width: 30px; height: 30px; color: var(--th-accent); }
+
+@media (min-width: 900px) {
+  .desktop-nav { display: flex; }
+  .user-name { display: inline; }
+  .bottom-nav { display: none; }
+  .topbar { padding: 0 24px; }
+}

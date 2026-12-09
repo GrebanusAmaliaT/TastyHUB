@@ -1,0 +1,171 @@
+@if (recipe(); as r) {
+  <article class="page">
+    @if (r.status !== 'Published') {
+      <div class="info-box" data-test="hidden-banner"><mat-icon inline>visibility_off</mat-icon>
+        Această rețetă este ascunsă și nu apare în căutări (a fost raportată sau ascunsă de administrator).</div>
+    }
+    <div class="top">
+      <div class="photo" [class.placeholder]="!r.photoUrl" [style.background]="r.photoUrl ? null : look(r.categoryName).bg">
+        @if (r.photoUrl) { <img [src]="r.photoUrl" [alt]="r.title"> } @else { <mat-icon [style.color]="look(r.categoryName).fg">{{ look(r.categoryName).icon }}</mat-icon> }
+      </div>
+      <div class="head">
+        <div class="muted small">{{ r.categoryName }}</div>
+        <h1 data-test="recipe-title">{{ r.title }}</h1>
+        <div class="author">
+          de <a [routerLink]="['/utilizator', r.author.id]">{{ r.author.displayName }}</a>
+          @if (r.author.isInfluencer) { <mat-icon inline class="verified" matTooltip="Influencer verificat">verified</mat-icon> }
+          @if (!auth.simpleMode()) { <span class="tag">{{ r.author.levelName }}</span> }
+        </div>
+        <div class="facts">
+          <span><mat-icon>schedule</mat-icon>{{ minutes(r.prepMinutes) }}</span>
+          <span><mat-icon>signal_cellular_alt</mat-icon>{{ DIFFICULTY[r.difficulty] }}</span>
+          <span><mat-icon>payments</mat-icon>{{ COST[r.costLevel] }}</span>
+          <span><mat-icon>star</mat-icon>
+            @if (r.ratingCount) { {{ r.avgRating.toFixed(1) }} ({{ r.ratingCount }}) } @else { fără evaluări }</span>
+          <span data-test="cooked-count"><mat-icon>soup_kitchen</mat-icon>gătită de {{ r.cookedCount }} ori</span>
+        </div>
+        <div class="chip-list">
+          @if (r.isVegetarian) { <span class="tag green">Vegetarian</span> }
+          @if (r.isFasting) { <span class="tag green">De post</span> }
+          @for (a of r.allergens; track a) { <span class="tag red">Conține {{ a }}</span> }
+        </div>
+        @if (r.description) { <p class="desc">{{ r.description }}</p> }
+
+        <div class="actions">
+          <a mat-flat-button class="big" [routerLink]="cookLink()" [queryParams]="{ portii: servings() }" data-test="start-cooking">
+            <mat-icon>play_circle</mat-icon> Mod de gătit pas cu pas</a>
+          @if (!isAuthor()) {
+            @if (r.hasCooked) {
+              <button mat-stroked-button class="big" disabled data-test="cooked-done"><mat-icon>check_circle</mat-icon> Ai gătit-o</button>
+            } @else {
+              <button mat-stroked-button class="big" (click)="markCooked()" [disabled]="cooking()" data-test="mark-cooked">
+                <mat-icon>restaurant</mat-icon> Am gătit-o!</button>
+            }
+          }
+          @if (auth.isLoggedIn()) {
+            <button mat-stroked-button class="big" [matMenuTriggerFor]="colMenu" (menuOpened)="loadCollections()" data-test="save-collection">
+              <mat-icon>{{ r.myCollectionIds.length ? 'bookmark' : 'bookmark_border' }}</mat-icon> Salvează</button>
+            <mat-menu #colMenu="matMenu">
+              @if (collections(); as cols) {
+                @for (c of cols; track c.id) {
+                  <button mat-menu-item (click)="toggleCollection(c)">
+                    <mat-icon>{{ inCollection(c) ? 'check_box' : 'check_box_outline_blank' }}</mat-icon>{{ c.name }}</button>
+                }
+              } @else { <button mat-menu-item disabled>Se încarcă…</button> }
+              <button mat-menu-item (click)="newCollection()"><mat-icon>add</mat-icon>Colecție nouă…</button>
+            </mat-menu>
+          }
+          <button mat-icon-button [matMenuTriggerFor]="moreMenu" aria-label="Mai multe acțiuni" data-test="more-actions"><mat-icon>more_vert</mat-icon></button>
+          <mat-menu #moreMenu="matMenu">
+            @if (r.canEdit) { <a mat-menu-item [routerLink]="['/publica', r.id]"><mat-icon>edit</mat-icon>Editează rețeta</a> }
+            <button mat-menu-item (click)="addMissingToShopping()"><mat-icon>shopping_cart</mat-icon>Adaugă în lista de cumpărături</button>
+            @if (!isAuthor()) {
+              <button mat-menu-item (click)="report('recipe', r.id)" data-test="report-recipe"><mat-icon>flag</mat-icon>Raportează rețeta</button>
+            }
+          </mat-menu>
+        </div>
+      </div>
+    </div>
+
+    <div class="cols">
+      <section class="panel ingredients">
+        <div class="row">
+          <h2>Ingrediente</h2>
+          <span class="spacer"></span>
+          <div class="servings" aria-label="Porții">
+            <button mat-icon-button (click)="changeServings(-1)" [disabled]="servings() <= 1" aria-label="Mai puține porții" data-test="servings-minus"><mat-icon>remove</mat-icon></button>
+            <span data-test="servings">{{ servings() }} {{ servings() === 1 ? 'porție' : 'porții' }}</span>
+            <button mat-icon-button (click)="changeServings(1)" aria-label="Mai multe porții" data-test="servings-plus"><mat-icon>add</mat-icon></button>
+          </div>
+        </div>
+        @if (hasPantry()) {
+          <p class="pantry-sum small" data-test="pantry-summary">
+            @if (missing().length === 0) { <span class="ok"><mat-icon inline>check_circle</mat-icon> Ai în cămară toate ingredientele principale.</span> }
+            @else { Ai {{ matchPercent() }}% din ingredientele principale. Îți lipsesc: <strong class="miss">{{ missing().length }}</strong>. }
+          </p>
+        } @else {
+          <p class="muted small">Adaugă ingrediente în <a routerLink="/camara">cămară</a> ca să vezi ce ai și ce îți lipsește.</p>
+        }
+        <ul class="ing-list">
+          @for (i of mainIngredients(); track i.id) {
+            <li [class.missing]="hasPantry() && !inPantry(i)" data-test="ingredient-row">
+              @if (hasPantry()) {
+                <mat-icon class="state" [class.ok]="inPantry(i)" [class.miss]="!inPantry(i)">{{ inPantry(i) ? 'check_circle' : 'radio_button_unchecked' }}</mat-icon>
+              }
+              <span class="qty" data-test="ingredient-qty">{{ qty(i) }}</span>
+              <span class="name">{{ i.name }}</span>
+              @if (i.isBasic) { <span class="muted small">(de bază)</span> }
+            </li>
+          }
+        </ul>
+        @if (optionalIngredients().length) {
+          <h3 class="small muted">Opționale</h3>
+          <ul class="ing-list">
+            @for (i of optionalIngredients(); track i.id) {
+              <li><span class="qty">{{ qty(i) }}</span><span class="name">{{ i.name }}</span></li>
+            }
+          </ul>
+        }
+        @if (missing().length && hasPantry()) {
+          <button mat-stroked-button (click)="addMissingToShopping()" data-test="add-shopping"><mat-icon>shopping_cart</mat-icon> Adaugă ce lipsește în lista de cumpărături</button>
+        }
+      </section>
+
+      <section class="panel steps">
+        <h2>Mod de preparare</h2>
+        <ol>
+          @for (s of r.steps; track s.number) { <li>{{ s.text }}</li> }
+        </ol>
+      </section>
+    </div>
+
+    <section class="panel reviews" id="evaluari">
+      <h2>Evaluări @if (r.ratingCount) { <span class="muted small">· {{ r.avgRating.toFixed(1) }} din 5 ({{ r.ratingCount }})</span> }</h2>
+      @if (auth.isLoggedIn() && !isAuthor()) {
+        <div class="my-review" data-test="review-form">
+          <div class="muted small">{{ r.myReview ? 'Evaluarea ta (o poți modifica)' : 'Ai gătit-o? Spune-le și altora cum ți-a ieșit.' }}</div>
+          <div class="stars-input" role="radiogroup" aria-label="Stele">
+            @for (n of [1, 2, 3, 4, 5]; track n) {
+              <button mat-icon-button type="button" (click)="stars.set(n)" [attr.aria-label]="n + ' stele'" [attr.aria-checked]="stars() === n" role="radio" [attr.data-test]="'star-' + n">
+                <mat-icon [class.on]="n <= stars()">{{ n <= stars() ? 'star' : 'star_border' }}</mat-icon></button>
+            }
+          </div>
+          <mat-form-field class="full" subscriptSizing="dynamic">
+            <mat-label>Comentariu (opțional)</mat-label>
+            <textarea matInput rows="3" [(ngModel)]="comment" maxlength="1000" data-test="review-comment"></textarea>
+          </mat-form-field>
+          @if (reviewError()) { <div class="field-error" role="alert">{{ reviewError() }}</div> }
+          <button mat-flat-button (click)="saveReview()" [disabled]="savingReview()" data-test="review-submit">{{ r.myReview ? 'Actualizează evaluarea' : 'Trimite evaluarea' }}</button>
+        </div>
+      } @else if (!auth.isLoggedIn()) {
+        <p><a routerLink="/autentificare" [queryParams]="{ returnUrl: '/reteta/' + idslug() }">Intră în cont</a> ca să evaluezi rețeta.</p>
+      }
+      @for (rv of otherReviews(); track rv.id) {
+        <div class="review" data-test="review">
+          <div class="row">
+            <strong><a [routerLink]="['/utilizator', rv.user.id]">{{ rv.user.displayName }}</a></strong>
+            <span class="stars">@for (on of starsArr(rv.stars); track $index) { <mat-icon inline>{{ on ? 'star' : 'star_border' }}</mat-icon> }</span>
+            @if (rv.authorCooked) { <span class="tag green">a gătit-o</span> }
+            <span class="spacer"></span>
+            <span class="muted small">{{ relativeTime(rv.createdAt) }}</span>
+            @if (auth.isLoggedIn()) {
+              <button mat-icon-button (click)="report('review', rv.id)" aria-label="Raportează evaluarea"><mat-icon>flag</mat-icon></button>
+            }
+          </div>
+          @if (rv.comment) { <p>{{ rv.comment }}</p> }
+        </div>
+      } @empty {
+        @if (!r.myReview) { <p class="muted">Nicio evaluare încă. Fii primul care o gătește!</p> }
+      }
+    </section>
+  </article>
+} @else if (notFound()) {
+  <div class="page narrow empty">
+    <mat-icon>no_meals</mat-icon>
+    <h1>Rețeta nu există</h1>
+    <p>Poate a fost ștearsă sau ascunsă.</p>
+    <a mat-flat-button routerLink="/cauta">Caută alte rețete</a>
+  </div>
+} @else {
+  <p class="page muted center">Se încarcă rețeta…</p>
+}

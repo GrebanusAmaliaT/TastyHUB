@@ -1,0 +1,51 @@
+# TastyHUB — pornire completa cu Docker:  docker compose up --build
+# Aplicatia: http://localhost  (Swagger: http://localhost/swagger)
+# Doar portul 80 (web) este expus; api si db sunt accesibile numai in reteaua interna.
+services:
+  db:
+    image: postgres:18
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: tastyhub
+      POSTGRES_USER: tastyhub
+      POSTGRES_PASSWORD: ${DB_PASSWORD:-tastyhub-demo}
+    volumes:
+      - pgdata:/var/lib/postgresql
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U tastyhub -d tastyhub"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+
+  api:
+    build:
+      context: .
+      dockerfile: server/Dockerfile
+    restart: unless-stopped
+    depends_on:
+      db:
+        condition: service_healthy
+    environment:
+      ConnectionStrings__Default: "Host=db;Port=5432;Database=tastyhub;Username=tastyhub;Password=${DB_PASSWORD:-tastyhub-demo}"
+      Jwt__Key: ${JWT_KEY:-schimba-aceasta-cheie-in-productie-tastyhub-docker-2026}
+      App__ClientUrl: ${CLIENT_URL:-http://localhost}
+      Cors__Origins__0: ${CLIENT_URL:-http://localhost}
+      Seed__Enabled: "true"
+    volumes:
+      - images:/data/images
+    expose:
+      - "8080"
+
+  web:
+    build:
+      context: .
+      dockerfile: client/Dockerfile
+    restart: unless-stopped
+    depends_on:
+      - api
+    ports:
+      - "80:80"
+
+volumes:
+  pgdata:
+  images:

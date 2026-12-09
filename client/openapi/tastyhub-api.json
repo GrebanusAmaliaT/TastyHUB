@@ -1,0 +1,4552 @@
+{
+    "openapi": "3.0.4",
+    "info": {
+        "title": "TastyHUB API",
+        "description": "API REST TastyHUB \u2014 Echipa 17, Ingineria Program\u0103rii 2026",
+        "version": "v1"
+    },
+    "paths": {
+        "/api/admin/stats": {
+            "get": {
+                "tags": [
+                    "Admin"
+                ],
+                "responses": {
+                    "200": {
+                        "description": "OK",
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/AdminStatsDto"
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        },
+        "/api/admin/reports": {
+            "get": {
+                "tags": [
+                    "Admin"
+                ],
+                "parameters": [
+                    {
+                        "name": "status",
+                        "in": "query",
+                        "schema": {
+                            "type": "string"
+                        }
+                    }
+                ],
+                "responses": {
+                    "200": {
+                        "description": "OK",
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "type": "array",
+                                    "items": {
+                                        "$ref": "#/components/schemas/ReportGroupDto"
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        },
+        "/api/admin/reports/{targetType}/{targetId}/resolve": {
+            "post": {
+                "tags": [
+                    "Admin"
+                ],
+                "summary": "Ac\u021biuni: ascunde | reafiseaza | sterge | respinge.",
+                "parameters": [
+                    {
+                        "name": "targetType",
+                        "in": "path",
+                        "required": true,
+                        "schema": {
+                            "type": "string"
+                        }
+                    },
+                    {
+                        "name": "targetId",
+                        "in": "path",
+                        "required": true,
+                        "schema": {
+                            "type": "integer",
+                            "format": "int32"
+                        }
+                    }
+                ],
+                "requestBody": {
+                    "content": {
+                        "application/json": {
+                            "schema": {
+                                "$ref": "#/components/schemas/ResolveReportInput"
+                            }
+                        },
+                        "text/json": {
+                            "schema": {
+                                "$ref": "#/components/schemas/ResolveReportInput"
+                            }
+                        },
+                        "application/*+json": {
+                            "schema": {
+                                "$ref": "#/components/schemas/ResolveReportInput"
+                            }
+                        }
+                    }
+                },
+                "responses": {
+                    "200": {
+                        "description": "OK"
+                    }
+                }
+            }
+        },
+        "/api/admin/recipes/{id}": {
+            "delete": {
+                "tags": [
+                    "Admin"
+                ],
+                "parameters": [
+                    {
+                        "name": "id",
+                        "in": "path",
+                        "required": true,
+                        "schema": {
+                            "type": "integer",
+                            "format": "int32"
+                        }
+                    }
+                ],
+                "responses": {
+                    "200": {
+                        "description": "OK"
+                    }
+                }
+            }
+        },
+        "/api/admin/users": {
+            "get": {
+                "tags": [
+                    "Admin"
+                ],
+                "parameters": [
+                    {
+                        "name": "q",
+                        "in": "query",
+                        "schema": {
+                            "type": "string"
+                        }
+                    },
+                    {
+                        "name": "page",
+                        "in": "query",
+                        "schema": {
+                            "type": "integer",
+                            "format": "int32",
+                            "default": 1
+                        }
+                    }
+                ],
+                "responses": {
+                    "200": {
+                        "description": "OK",
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/PagedResultOfAdminUserDto"
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        },
+        "/api/admin/users/{id}/suspend": {
+            "post": {
+                "tags": [
+                    "Admin"
+                ],
+                "parameters": [
+                    {
+                        "name": "id",
+                        "in": "path",
+                        "required": true,
+                        "schema": {
+                            "type": "integer",
+                            "format": "int32"
+                        }
+                    }
+                ],
+                "responses": {
+                    "200": {
+                        "description": "OK"
+                    }
+                }
+            }
+        },
+        "/api/admin/users/{id}/unsuspend": {
+            "post": {
+                "tags": [
+                    "Admin"
+                ],
+                "parameters": [
+                    {
+                        "name": "id",
+                        "in": "path",
+                        "required": true,
+                        "schema": {
+                            "type": "integer",
+                            "format": "int32"
+                        }
+                    }
+                ],
+                "responses": {
+                    "200": {
+                        "description": "OK"
+                    }
+                }
+            }
+        },
+        "/api/admin/users/{id}/roles": {
+            "put": {
+                "tags": [
+                    "Admin"
+                ],
+                "parameters": [
+                    {
+                        "name": "id",
+                        "in": "path",
+                        "required": true,
+                        "schema": {
+                            "type": "integer",
+                            "format": "int32"
+                        }
+                    }
+                ],
+                "requestBody": {
+                    "content": {
+                        "application/json": {
+                            "schema": {
+                                "$ref": "#/components/schemas/RolesInput"
+                            }
+                        },
+                        "text/json": {
+                            "schema": {
+                                "$ref": "#/components/schemas/RolesInput"
+                            }
+                        },
+                        "application/*+json": {
+                            "schema": {
+                                "$ref": "#/components/schemas/RolesInput"
+                            }
+                        }
+                    }
+                },
+                "responses": {
+                    "200": {
+                        "description": "OK"
+                    }
+                }
+            }
+        },
+        "/api/admin/influencer-applications": {
+            "get": {
+                "tags": [
+                    "Admin"
+                ],
+                "parameters": [
+                    {
+                        "name": "status",
+                        "in": "query",
+                        "schema": {
+                            "type": "string"
+                        }
+                    }
+                ],
+                "responses": {
+                    "200": {
+                        "description": "OK",
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "type": "array",
+                                    "items": {
+                                        "$ref": "#/components/schemas/InfluencerApplicationDto"
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        },
+        "/api/admin/influencer-applications/{id}/approve": {
+            "post": {
+                "tags": [
+                    "Admin"
+                ],
+                "parameters": [
+                    {
+                        "name": "id",
+                        "in": "path",
+                        "required": true,
+                        "schema": {
+                            "type": "integer",
+                            "format": "int32"
+                        }
+                    }
+                ],
+                "responses": {
+                    "200": {
+                        "description": "OK"
+                    }
+                }
+            }
+        },
+        "/api/admin/influencer-applications/{id}/reject": {
+            "post": {
+                "tags": [
+                    "Admin"
+                ],
+                "parameters": [
+                    {
+                        "name": "id",
+                        "in": "path",
+                        "required": true,
+                        "schema": {
+                            "type": "integer",
+                            "format": "int32"
+                        }
+                    }
+                ],
+                "responses": {
+                    "200": {
+                        "description": "OK"
+                    }
+                }
+            }
+        },
+        "/api/admin/ingredients": {
+            "get": {
+                "tags": [
+                    "Admin"
+                ],
+                "parameters": [
+                    {
+                        "name": "q",
+                        "in": "query",
+                        "schema": {
+                            "type": "string"
+                        }
+                    },
+                    {
+                        "name": "page",
+                        "in": "query",
+                        "schema": {
+                            "type": "integer",
+                            "format": "int32",
+                            "default": 1
+                        }
+                    }
+                ],
+                "responses": {
+                    "200": {
+                        "description": "OK",
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/PagedResultOfIngredientDto"
+                                }
+                            }
+                        }
+                    }
+                }
+            },
+            "post": {
+                "tags": [
+                    "Admin"
+                ],
+                "requestBody": {
+                    "content": {
+                        "application/json": {
+                            "schema": {
+                                "$ref": "#/components/schemas/AdminIngredientInput"
+                            }
+                        },
+                        "text/json": {
+                            "schema": {
+                                "$ref": "#/components/schemas/AdminIngredientInput"
+                            }
+                        },
+                        "application/*+json": {
+                            "schema": {
+                                "$ref": "#/components/schemas/AdminIngredientInput"
+                            }
+                        }
+                    }
+                },
+                "responses": {
+                    "200": {
+                        "description": "OK",
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/IngredientDto"
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        },
+        "/api/admin/ingredients/{id}": {
+            "put": {
+                "tags": [
+                    "Admin"
+                ],
+                "parameters": [
+                    {
+                        "name": "id",
+                        "in": "path",
+                        "required": true,
+                        "schema": {
+                            "type": "integer",
+                            "format": "int32"
+                        }
+                    }
+                ],
+                "requestBody": {
+                    "content": {
+                        "application/json": {
+                            "schema": {
+                                "$ref": "#/components/schemas/AdminIngredientInput"
+                            }
+                        },
+                        "text/json": {
+                            "schema": {
+                                "$ref": "#/components/schemas/AdminIngredientInput"
+                            }
+                        },
+                        "application/*+json": {
+                            "schema": {
+                                "$ref": "#/components/schemas/AdminIngredientInput"
+                            }
+                        }
+                    }
+                },
+                "responses": {
+                    "200": {
+                        "description": "OK",
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/IngredientDto"
+                                }
+                            }
+                        }
+                    }
+                }
+            },
+            "delete": {
+                "tags": [
+                    "Admin"
+                ],
+                "parameters": [
+                    {
+                        "name": "id",
+                        "in": "path",
+                        "required": true,
+                        "schema": {
+                            "type": "integer",
+                            "format": "int32"
+                        }
+                    }
+                ],
+                "responses": {
+                    "200": {
+                        "description": "OK"
+                    }
+                }
+            }
+        },
+        "/api/admin/free-text-ingredients": {
+            "get": {
+                "tags": [
+                    "Admin"
+                ],
+                "summary": "Ingredientele scrise liber, care a\u0219teapt\u0103 asocierea cu dic\u021bionarul.",
+                "responses": {
+                    "200": {
+                        "description": "OK",
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "type": "array",
+                                    "items": {
+                                        "$ref": "#/components/schemas/FreeTextIngredientDto"
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        },
+        "/api/admin/free-text-ingredients/map": {
+            "post": {
+                "tags": [
+                    "Admin"
+                ],
+                "requestBody": {
+                    "content": {
+                        "application/json": {
+                            "schema": {
+                                "$ref": "#/components/schemas/MapFreeTextInput"
+                            }
+                        },
+                        "text/json": {
+                            "schema": {
+                                "$ref": "#/components/schemas/MapFreeTextInput"
+                            }
+                        },
+                        "application/*+json": {
+                            "schema": {
+                                "$ref": "#/components/schemas/MapFreeTextInput"
+                            }
+                        }
+                    }
+                },
+                "responses": {
+                    "200": {
+                        "description": "OK"
+                    }
+                }
+            }
+        },
+        "/api/admin/categories": {
+            "post": {
+                "tags": [
+                    "Admin"
+                ],
+                "requestBody": {
+                    "content": {
+                        "application/json": {
+                            "schema": {
+                                "$ref": "#/components/schemas/CategoryInput"
+                            }
+                        },
+                        "text/json": {
+                            "schema": {
+                                "$ref": "#/components/schemas/CategoryInput"
+                            }
+                        },
+                        "application/*+json": {
+                            "schema": {
+                                "$ref": "#/components/schemas/CategoryInput"
+                            }
+                        }
+                    }
+                },
+                "responses": {
+                    "200": {
+                        "description": "OK",
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/CategoryDto"
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        },
+        "/api/admin/categories/{id}": {
+            "put": {
+                "tags": [
+                    "Admin"
+                ],
+                "parameters": [
+                    {
+                        "name": "id",
+                        "in": "path",
+                        "required": true,
+                        "schema": {
+                            "type": "integer",
+                            "format": "int32"
+                        }
+                    }
+                ],
+                "requestBody": {
+                    "content": {
+                        "application/json": {
+                            "schema": {
+                                "$ref": "#/components/schemas/CategoryInput"
+                            }
+                        },
+                        "text/json": {
+                            "schema": {
+                                "$ref": "#/components/schemas/CategoryInput"
+                            }
+                        },
+                        "application/*+json": {
+                            "schema": {
+                                "$ref": "#/components/schemas/CategoryInput"
+                            }
+                        }
+                    }
+                },
+                "responses": {
+                    "200": {
+                        "description": "OK",
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/CategoryDto"
+                                }
+                            }
+                        }
+                    }
+                }
+            },
+            "delete": {
+                "tags": [
+                    "Admin"
+                ],
+                "parameters": [
+                    {
+                        "name": "id",
+                        "in": "path",
+                        "required": true,
+                        "schema": {
+                            "type": "integer",
+                            "format": "int32"
+                        }
+                    }
+                ],
+                "responses": {
+                    "200": {
+                        "description": "OK"
+                    }
+                }
+            }
+        },
+        "/api/auth/register": {
+            "post": {
+                "tags": [
+                    "Auth"
+                ],
+                "requestBody": {
+                    "content": {
+                        "application/json": {
+                            "schema": {
+                                "$ref": "#/components/schemas/RegisterInput"
+                            }
+                        },
+                        "text/json": {
+                            "schema": {
+                                "$ref": "#/components/schemas/RegisterInput"
+                            }
+                        },
+                        "application/*+json": {
+                            "schema": {
+                                "$ref": "#/components/schemas/RegisterInput"
+                            }
+                        }
+                    }
+                },
+                "responses": {
+                    "200": {
+                        "description": "OK",
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/AuthResponse"
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        },
+        "/api/auth/login": {
+            "post": {
+                "tags": [
+                    "Auth"
+                ],
+                "requestBody": {
+                    "content": {
+                        "application/json": {
+                            "schema": {
+                                "$ref": "#/components/schemas/LoginInput"
+                            }
+                        },
+                        "text/json": {
+                            "schema": {
+                                "$ref": "#/components/schemas/LoginInput"
+                            }
+                        },
+                        "application/*+json": {
+                            "schema": {
+                                "$ref": "#/components/schemas/LoginInput"
+                            }
+                        }
+                    }
+                },
+                "responses": {
+                    "200": {
+                        "description": "OK",
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/AuthResponse"
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        },
+        "/api/auth/me": {
+            "get": {
+                "tags": [
+                    "Auth"
+                ],
+                "summary": "Datele contului curent \u0219i un token proasp\u0103t (rolurile actualizate).",
+                "responses": {
+                    "200": {
+                        "description": "OK",
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/AuthResponse"
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        },
+        "/api/auth/forgot-password": {
+            "post": {
+                "tags": [
+                    "Auth"
+                ],
+                "requestBody": {
+                    "content": {
+                        "application/json": {
+                            "schema": {
+                                "$ref": "#/components/schemas/ForgotPasswordInput"
+                            }
+                        },
+                        "text/json": {
+                            "schema": {
+                                "$ref": "#/components/schemas/ForgotPasswordInput"
+                            }
+                        },
+                        "application/*+json": {
+                            "schema": {
+                                "$ref": "#/components/schemas/ForgotPasswordInput"
+                            }
+                        }
+                    }
+                },
+                "responses": {
+                    "200": {
+                        "description": "OK",
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/ForgotPasswordResponse"
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        },
+        "/api/auth/reset-password": {
+            "post": {
+                "tags": [
+                    "Auth"
+                ],
+                "requestBody": {
+                    "content": {
+                        "application/json": {
+                            "schema": {
+                                "$ref": "#/components/schemas/ResetPasswordInput"
+                            }
+                        },
+                        "text/json": {
+                            "schema": {
+                                "$ref": "#/components/schemas/ResetPasswordInput"
+                            }
+                        },
+                        "application/*+json": {
+                            "schema": {
+                                "$ref": "#/components/schemas/ResetPasswordInput"
+                            }
+                        }
+                    }
+                },
+                "responses": {
+                    "200": {
+                        "description": "OK"
+                    }
+                }
+            }
+        },
+        "/api/challenges": {
+            "get": {
+                "tags": [
+                    "Challenges"
+                ],
+                "parameters": [
+                    {
+                        "name": "filter",
+                        "in": "query",
+                        "description": "active | viitoare | incheiate",
+                        "schema": {
+                            "type": "string"
+                        }
+                    }
+                ],
+                "responses": {
+                    "200": {
+                        "description": "OK",
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "type": "array",
+                                    "items": {
+                                        "$ref": "#/components/schemas/ChallengeDto"
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+            },
+            "post": {
+                "tags": [
+                    "Challenges"
+                ],
+                "requestBody": {
+                    "content": {
+                        "application/json": {
+                            "schema": {
+                                "$ref": "#/components/schemas/ChallengeInput"
+                            }
+                        },
+                        "text/json": {
+                            "schema": {
+                                "$ref": "#/components/schemas/ChallengeInput"
+                            }
+                        },
+                        "application/*+json": {
+                            "schema": {
+                                "$ref": "#/components/schemas/ChallengeInput"
+                            }
+                        }
+                    }
+                },
+                "responses": {
+                    "200": {
+                        "description": "OK",
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/ChallengeDto"
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        },
+        "/api/challenges/{id}": {
+            "get": {
+                "tags": [
+                    "Challenges"
+                ],
+                "parameters": [
+                    {
+                        "name": "id",
+                        "in": "path",
+                        "required": true,
+                        "schema": {
+                            "type": "integer",
+                            "format": "int32"
+                        }
+                    }
+                ],
+                "responses": {
+                    "200": {
+                        "description": "OK",
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/ChallengeDetailDto"
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        },
+        "/api/challenges/mine": {
+            "get": {
+                "tags": [
+                    "Challenges"
+                ],
+                "responses": {
+                    "200": {
+                        "description": "OK",
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "type": "array",
+                                    "items": {
+                                        "$ref": "#/components/schemas/ChallengeDto"
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        },
+        "/api/challenges/{id}/close-now": {
+            "post": {
+                "tags": [
+                    "Challenges"
+                ],
+                "summary": "Pentru demo: trece provocarea direct \u00een Jurizare.",
+                "parameters": [
+                    {
+                        "name": "id",
+                        "in": "path",
+                        "required": true,
+                        "schema": {
+                            "type": "integer",
+                            "format": "int32"
+                        }
+                    }
+                ],
+                "responses": {
+                    "200": {
+                        "description": "OK",
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/ChallengeDto"
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        },
+        "/api/challenges/{id}/cancel": {
+            "post": {
+                "tags": [
+                    "Challenges"
+                ],
+                "parameters": [
+                    {
+                        "name": "id",
+                        "in": "path",
+                        "required": true,
+                        "schema": {
+                            "type": "integer",
+                            "format": "int32"
+                        }
+                    }
+                ],
+                "responses": {
+                    "200": {
+                        "description": "OK",
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/ChallengeDto"
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        },
+        "/api/challenges/{id}/finalists": {
+            "get": {
+                "tags": [
+                    "Challenges"
+                ],
+                "parameters": [
+                    {
+                        "name": "id",
+                        "in": "path",
+                        "required": true,
+                        "schema": {
+                            "type": "integer",
+                            "format": "int32"
+                        }
+                    }
+                ],
+                "responses": {
+                    "200": {
+                        "description": "OK",
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "type": "array",
+                                    "items": {
+                                        "$ref": "#/components/schemas/ChallengeEntryDto"
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        },
+        "/api/challenges/{id}/podium": {
+            "post": {
+                "tags": [
+                    "Challenges"
+                ],
+                "parameters": [
+                    {
+                        "name": "id",
+                        "in": "path",
+                        "required": true,
+                        "schema": {
+                            "type": "integer",
+                            "format": "int32"
+                        }
+                    }
+                ],
+                "requestBody": {
+                    "content": {
+                        "application/json": {
+                            "schema": {
+                                "$ref": "#/components/schemas/PodiumInput"
+                            }
+                        },
+                        "text/json": {
+                            "schema": {
+                                "$ref": "#/components/schemas/PodiumInput"
+                            }
+                        },
+                        "application/*+json": {
+                            "schema": {
+                                "$ref": "#/components/schemas/PodiumInput"
+                            }
+                        }
+                    }
+                },
+                "responses": {
+                    "200": {
+                        "description": "OK",
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/ChallengeDetailDto"
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        },
+        "/api/challenges/{id}/eligible-recipes": {
+            "get": {
+                "tags": [
+                    "Challenges"
+                ],
+                "parameters": [
+                    {
+                        "name": "id",
+                        "in": "path",
+                        "required": true,
+                        "schema": {
+                            "type": "integer",
+                            "format": "int32"
+                        }
+                    }
+                ],
+                "responses": {
+                    "200": {
+                        "description": "OK",
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "type": "array",
+                                    "items": {
+                                        "$ref": "#/components/schemas/EligibleRecipeDto"
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        },
+        "/api/challenges/{id}/entries": {
+            "post": {
+                "tags": [
+                    "Challenges"
+                ],
+                "parameters": [
+                    {
+                        "name": "id",
+                        "in": "path",
+                        "required": true,
+                        "schema": {
+                            "type": "integer",
+                            "format": "int32"
+                        }
+                    }
+                ],
+                "requestBody": {
+                    "content": {
+                        "application/json": {
+                            "schema": {
+                                "$ref": "#/components/schemas/EnterChallengeInput"
+                            }
+                        },
+                        "text/json": {
+                            "schema": {
+                                "$ref": "#/components/schemas/EnterChallengeInput"
+                            }
+                        },
+                        "application/*+json": {
+                            "schema": {
+                                "$ref": "#/components/schemas/EnterChallengeInput"
+                            }
+                        }
+                    }
+                },
+                "responses": {
+                    "200": {
+                        "description": "OK",
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/ChallengeEntryDto"
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        },
+        "/api/challenges/propose-theme": {
+            "post": {
+                "tags": [
+                    "Challenges"
+                ],
+                "summary": "Utilizatorii de nivel Sous-chef pot propune o tem\u0103 unui Influencer.",
+                "requestBody": {
+                    "content": {
+                        "application/json": {
+                            "schema": {
+                                "$ref": "#/components/schemas/ThemeProposalInput"
+                            }
+                        },
+                        "text/json": {
+                            "schema": {
+                                "$ref": "#/components/schemas/ThemeProposalInput"
+                            }
+                        },
+                        "application/*+json": {
+                            "schema": {
+                                "$ref": "#/components/schemas/ThemeProposalInput"
+                            }
+                        }
+                    }
+                },
+                "responses": {
+                    "200": {
+                        "description": "OK"
+                    }
+                }
+            }
+        },
+        "/api/collections": {
+            "get": {
+                "tags": [
+                    "Collections"
+                ],
+                "responses": {
+                    "200": {
+                        "description": "OK",
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "type": "array",
+                                    "items": {
+                                        "$ref": "#/components/schemas/CollectionDto"
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+            },
+            "post": {
+                "tags": [
+                    "Collections"
+                ],
+                "requestBody": {
+                    "content": {
+                        "application/json": {
+                            "schema": {
+                                "$ref": "#/components/schemas/CollectionInput"
+                            }
+                        },
+                        "text/json": {
+                            "schema": {
+                                "$ref": "#/components/schemas/CollectionInput"
+                            }
+                        },
+                        "application/*+json": {
+                            "schema": {
+                                "$ref": "#/components/schemas/CollectionInput"
+                            }
+                        }
+                    }
+                },
+                "responses": {
+                    "200": {
+                        "description": "OK",
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/CollectionDto"
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        },
+        "/api/collections/{id}": {
+            "get": {
+                "tags": [
+                    "Collections"
+                ],
+                "parameters": [
+                    {
+                        "name": "id",
+                        "in": "path",
+                        "required": true,
+                        "schema": {
+                            "type": "integer",
+                            "format": "int32"
+                        }
+                    }
+                ],
+                "responses": {
+                    "200": {
+                        "description": "OK",
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/CollectionDetailDto"
+                                }
+                            }
+                        }
+                    }
+                }
+            },
+            "put": {
+                "tags": [
+                    "Collections"
+                ],
+                "parameters": [
+                    {
+                        "name": "id",
+                        "in": "path",
+                        "required": true,
+                        "schema": {
+                            "type": "integer",
+                            "format": "int32"
+                        }
+                    }
+                ],
+                "requestBody": {
+                    "content": {
+                        "application/json": {
+                            "schema": {
+                                "$ref": "#/components/schemas/CollectionInput"
+                            }
+                        },
+                        "text/json": {
+                            "schema": {
+                                "$ref": "#/components/schemas/CollectionInput"
+                            }
+                        },
+                        "application/*+json": {
+                            "schema": {
+                                "$ref": "#/components/schemas/CollectionInput"
+                            }
+                        }
+                    }
+                },
+                "responses": {
+                    "200": {
+                        "description": "OK",
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/CollectionDto"
+                                }
+                            }
+                        }
+                    }
+                }
+            },
+            "delete": {
+                "tags": [
+                    "Collections"
+                ],
+                "parameters": [
+                    {
+                        "name": "id",
+                        "in": "path",
+                        "required": true,
+                        "schema": {
+                            "type": "integer",
+                            "format": "int32"
+                        }
+                    }
+                ],
+                "responses": {
+                    "200": {
+                        "description": "OK"
+                    }
+                }
+            }
+        },
+        "/api/collections/{id}/recipes/{recipeId}": {
+            "post": {
+                "tags": [
+                    "Collections"
+                ],
+                "parameters": [
+                    {
+                        "name": "id",
+                        "in": "path",
+                        "required": true,
+                        "schema": {
+                            "type": "integer",
+                            "format": "int32"
+                        }
+                    },
+                    {
+                        "name": "recipeId",
+                        "in": "path",
+                        "required": true,
+                        "schema": {
+                            "type": "integer",
+                            "format": "int32"
+                        }
+                    }
+                ],
+                "responses": {
+                    "200": {
+                        "description": "OK"
+                    }
+                }
+            },
+            "delete": {
+                "tags": [
+                    "Collections"
+                ],
+                "parameters": [
+                    {
+                        "name": "id",
+                        "in": "path",
+                        "required": true,
+                        "schema": {
+                            "type": "integer",
+                            "format": "int32"
+                        }
+                    },
+                    {
+                        "name": "recipeId",
+                        "in": "path",
+                        "required": true,
+                        "schema": {
+                            "type": "integer",
+                            "format": "int32"
+                        }
+                    }
+                ],
+                "responses": {
+                    "200": {
+                        "description": "OK"
+                    }
+                }
+            }
+        },
+        "/api/recipes/{id}/cooked": {
+            "post": {
+                "tags": [
+                    "Cooked"
+                ],
+                "parameters": [
+                    {
+                        "name": "id",
+                        "in": "path",
+                        "required": true,
+                        "schema": {
+                            "type": "integer",
+                            "format": "int32"
+                        }
+                    }
+                ],
+                "requestBody": {
+                    "content": {
+                        "application/json": {
+                            "schema": {
+                                "$ref": "#/components/schemas/CookInput"
+                            }
+                        },
+                        "text/json": {
+                            "schema": {
+                                "$ref": "#/components/schemas/CookInput"
+                            }
+                        },
+                        "application/*+json": {
+                            "schema": {
+                                "$ref": "#/components/schemas/CookInput"
+                            }
+                        }
+                    }
+                },
+                "responses": {
+                    "200": {
+                        "description": "OK",
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/CookResultDto"
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        },
+        "/api/meta": {
+            "get": {
+                "tags": [
+                    "Meta"
+                ],
+                "responses": {
+                    "200": {
+                        "description": "OK",
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/MetaDto"
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        },
+        "/api/ingredients": {
+            "get": {
+                "tags": [
+                    "Meta"
+                ],
+                "summary": "Dic\u021bionarul complet (\u00eenc\u0103rcat o dat\u0103 \u00een client pentru autocompletare).",
+                "responses": {
+                    "200": {
+                        "description": "OK",
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "type": "array",
+                                    "items": {
+                                        "$ref": "#/components/schemas/IngredientDto"
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        },
+        "/api/ingredients/suggest": {
+            "get": {
+                "tags": [
+                    "Meta"
+                ],
+                "summary": "Autocompletare tolerant\u0103 la diacritice \u0219i gre\u0219eli de tastare (pg_trgm).",
+                "parameters": [
+                    {
+                        "name": "q",
+                        "in": "query",
+                        "schema": {
+                            "type": "string"
+                        }
+                    },
+                    {
+                        "name": "take",
+                        "in": "query",
+                        "schema": {
+                            "type": "integer",
+                            "format": "int32",
+                            "default": 10
+                        }
+                    }
+                ],
+                "responses": {
+                    "200": {
+                        "description": "OK",
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "type": "array",
+                                    "items": {
+                                        "$ref": "#/components/schemas/IngredientDto"
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        },
+        "/api/home": {
+            "get": {
+                "tags": [
+                    "Meta"
+                ],
+                "responses": {
+                    "200": {
+                        "description": "OK",
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/HomeDto"
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        },
+        "/api/health": {
+            "get": {
+                "tags": [
+                    "Meta"
+                ],
+                "responses": {
+                    "200": {
+                        "description": "OK"
+                    }
+                }
+            }
+        },
+        "/api/notifications": {
+            "get": {
+                "tags": [
+                    "Notifications"
+                ],
+                "parameters": [
+                    {
+                        "name": "take",
+                        "in": "query",
+                        "schema": {
+                            "type": "integer",
+                            "format": "int32",
+                            "default": 50
+                        }
+                    }
+                ],
+                "responses": {
+                    "200": {
+                        "description": "OK",
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "type": "array",
+                                    "items": {
+                                        "$ref": "#/components/schemas/NotificationDto"
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        },
+        "/api/notifications/unread-count": {
+            "get": {
+                "tags": [
+                    "Notifications"
+                ],
+                "responses": {
+                    "200": {
+                        "description": "OK"
+                    }
+                }
+            }
+        },
+        "/api/notifications/{id}/read": {
+            "post": {
+                "tags": [
+                    "Notifications"
+                ],
+                "parameters": [
+                    {
+                        "name": "id",
+                        "in": "path",
+                        "required": true,
+                        "schema": {
+                            "type": "integer",
+                            "format": "int32"
+                        }
+                    }
+                ],
+                "responses": {
+                    "200": {
+                        "description": "OK"
+                    }
+                }
+            }
+        },
+        "/api/notifications/read-all": {
+            "post": {
+                "tags": [
+                    "Notifications"
+                ],
+                "responses": {
+                    "200": {
+                        "description": "OK"
+                    }
+                }
+            }
+        },
+        "/api/pantry": {
+            "get": {
+                "tags": [
+                    "Pantry"
+                ],
+                "responses": {
+                    "200": {
+                        "description": "OK",
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/PantryDto"
+                                }
+                            }
+                        }
+                    }
+                }
+            },
+            "put": {
+                "tags": [
+                    "Pantry"
+                ],
+                "requestBody": {
+                    "content": {
+                        "application/json": {
+                            "schema": {
+                                "$ref": "#/components/schemas/PantryUpdate"
+                            }
+                        },
+                        "text/json": {
+                            "schema": {
+                                "$ref": "#/components/schemas/PantryUpdate"
+                            }
+                        },
+                        "application/*+json": {
+                            "schema": {
+                                "$ref": "#/components/schemas/PantryUpdate"
+                            }
+                        }
+                    }
+                },
+                "responses": {
+                    "200": {
+                        "description": "OK",
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/PantryDto"
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        },
+        "/api/pantry/merge": {
+            "post": {
+                "tags": [
+                    "Pantry"
+                ],
+                "summary": "Mut\u0103 c\u0103mara temporar\u0103 a vizitatorului \u00een cont.",
+                "requestBody": {
+                    "content": {
+                        "application/json": {
+                            "schema": {
+                                "$ref": "#/components/schemas/PantryUpdate"
+                            }
+                        },
+                        "text/json": {
+                            "schema": {
+                                "$ref": "#/components/schemas/PantryUpdate"
+                            }
+                        },
+                        "application/*+json": {
+                            "schema": {
+                                "$ref": "#/components/schemas/PantryUpdate"
+                            }
+                        }
+                    }
+                },
+                "responses": {
+                    "200": {
+                        "description": "OK",
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/PantryDto"
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        },
+        "/api/pantry/{ingredientId}": {
+            "post": {
+                "tags": [
+                    "Pantry"
+                ],
+                "parameters": [
+                    {
+                        "name": "ingredientId",
+                        "in": "path",
+                        "required": true,
+                        "schema": {
+                            "type": "integer",
+                            "format": "int32"
+                        }
+                    }
+                ],
+                "responses": {
+                    "200": {
+                        "description": "OK"
+                    }
+                }
+            },
+            "delete": {
+                "tags": [
+                    "Pantry"
+                ],
+                "parameters": [
+                    {
+                        "name": "ingredientId",
+                        "in": "path",
+                        "required": true,
+                        "schema": {
+                            "type": "integer",
+                            "format": "int32"
+                        }
+                    }
+                ],
+                "responses": {
+                    "200": {
+                        "description": "OK"
+                    }
+                }
+            }
+        },
+        "/api/profile": {
+            "get": {
+                "tags": [
+                    "Profile"
+                ],
+                "responses": {
+                    "200": {
+                        "description": "OK",
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/ProfileDto"
+                                }
+                            }
+                        }
+                    }
+                }
+            },
+            "put": {
+                "tags": [
+                    "Profile"
+                ],
+                "requestBody": {
+                    "content": {
+                        "application/json": {
+                            "schema": {
+                                "$ref": "#/components/schemas/ProfileUpdate"
+                            }
+                        },
+                        "text/json": {
+                            "schema": {
+                                "$ref": "#/components/schemas/ProfileUpdate"
+                            }
+                        },
+                        "application/*+json": {
+                            "schema": {
+                                "$ref": "#/components/schemas/ProfileUpdate"
+                            }
+                        }
+                    }
+                },
+                "responses": {
+                    "200": {
+                        "description": "OK",
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/ProfileDto"
+                                }
+                            }
+                        }
+                    }
+                }
+            },
+            "delete": {
+                "tags": [
+                    "Profile"
+                ],
+                "summary": "\u0218tergerea contului (GDPR): datele personale sunt anonimizate.",
+                "responses": {
+                    "200": {
+                        "description": "OK"
+                    }
+                }
+            }
+        },
+        "/api/profile/points": {
+            "get": {
+                "tags": [
+                    "Profile"
+                ],
+                "summary": "Istoricul punctelor (tab-ul \u201eIstoric puncte\u201d).",
+                "parameters": [
+                    {
+                        "name": "page",
+                        "in": "query",
+                        "schema": {
+                            "type": "integer",
+                            "format": "int32",
+                            "default": 1
+                        }
+                    }
+                ],
+                "responses": {
+                    "200": {
+                        "description": "OK",
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/PagedResultOfPointTransactionDto"
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        },
+        "/api/profile/influencer-application": {
+            "post": {
+                "tags": [
+                    "Profile"
+                ],
+                "requestBody": {
+                    "content": {
+                        "application/json": {
+                            "schema": {
+                                "$ref": "#/components/schemas/InfluencerApplicationInput"
+                            }
+                        },
+                        "text/json": {
+                            "schema": {
+                                "$ref": "#/components/schemas/InfluencerApplicationInput"
+                            }
+                        },
+                        "application/*+json": {
+                            "schema": {
+                                "$ref": "#/components/schemas/InfluencerApplicationInput"
+                            }
+                        }
+                    }
+                },
+                "responses": {
+                    "200": {
+                        "description": "OK",
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/InfluencerApplicationDto"
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        },
+        "/api/recipes/{id}": {
+            "get": {
+                "tags": [
+                    "Recipes"
+                ],
+                "parameters": [
+                    {
+                        "name": "id",
+                        "in": "path",
+                        "required": true,
+                        "schema": {
+                            "type": "integer",
+                            "format": "int32"
+                        }
+                    }
+                ],
+                "responses": {
+                    "200": {
+                        "description": "OK",
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/RecipeDetailDto"
+                                }
+                            }
+                        }
+                    }
+                }
+            },
+            "put": {
+                "tags": [
+                    "Recipes"
+                ],
+                "parameters": [
+                    {
+                        "name": "id",
+                        "in": "path",
+                        "required": true,
+                        "schema": {
+                            "type": "integer",
+                            "format": "int32"
+                        }
+                    }
+                ],
+                "requestBody": {
+                    "content": {
+                        "application/json": {
+                            "schema": {
+                                "$ref": "#/components/schemas/RecipeInput"
+                            }
+                        },
+                        "text/json": {
+                            "schema": {
+                                "$ref": "#/components/schemas/RecipeInput"
+                            }
+                        },
+                        "application/*+json": {
+                            "schema": {
+                                "$ref": "#/components/schemas/RecipeInput"
+                            }
+                        }
+                    }
+                },
+                "responses": {
+                    "200": {
+                        "description": "OK",
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/RecipeDetailDto"
+                                }
+                            }
+                        }
+                    }
+                }
+            },
+            "delete": {
+                "tags": [
+                    "Recipes"
+                ],
+                "parameters": [
+                    {
+                        "name": "id",
+                        "in": "path",
+                        "required": true,
+                        "schema": {
+                            "type": "integer",
+                            "format": "int32"
+                        }
+                    }
+                ],
+                "responses": {
+                    "200": {
+                        "description": "OK"
+                    }
+                }
+            }
+        },
+        "/api/recipes": {
+            "post": {
+                "tags": [
+                    "Recipes"
+                ],
+                "summary": "Public\u0103 o re\u021bet\u0103 (vizibil\u0103 imediat, dup\u0103 validarea automat\u0103).",
+                "requestBody": {
+                    "content": {
+                        "application/json": {
+                            "schema": {
+                                "$ref": "#/components/schemas/RecipeInput"
+                            }
+                        },
+                        "text/json": {
+                            "schema": {
+                                "$ref": "#/components/schemas/RecipeInput"
+                            }
+                        },
+                        "application/*+json": {
+                            "schema": {
+                                "$ref": "#/components/schemas/RecipeInput"
+                            }
+                        }
+                    }
+                },
+                "responses": {
+                    "200": {
+                        "description": "OK",
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/RecipeDetailDto"
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        },
+        "/api/recipes/{id}/photo": {
+            "post": {
+                "tags": [
+                    "Recipes"
+                ],
+                "summary": "O singur\u0103 fotografie JPEG/PNG de cel mult 5 MB (se verific\u0103 tipul real \u0219i dimensiunea).",
+                "parameters": [
+                    {
+                        "name": "id",
+                        "in": "path",
+                        "required": true,
+                        "schema": {
+                            "type": "integer",
+                            "format": "int32"
+                        }
+                    }
+                ],
+                "requestBody": {
+                    "content": {
+                        "multipart/form-data": {
+                            "schema": {
+                                "type": "object",
+                                "properties": {
+                                    "photo": {
+                                        "type": "string",
+                                        "format": "binary"
+                                    }
+                                }
+                            },
+                            "encoding": {
+                                "photo": {
+                                    "style": "form"
+                                }
+                            }
+                        }
+                    }
+                },
+                "responses": {
+                    "200": {
+                        "description": "OK"
+                    }
+                }
+            },
+            "delete": {
+                "tags": [
+                    "Recipes"
+                ],
+                "parameters": [
+                    {
+                        "name": "id",
+                        "in": "path",
+                        "required": true,
+                        "schema": {
+                            "type": "integer",
+                            "format": "int32"
+                        }
+                    }
+                ],
+                "responses": {
+                    "200": {
+                        "description": "OK"
+                    }
+                }
+            }
+        },
+        "/api/recipes/{id}/reviews": {
+            "get": {
+                "tags": [
+                    "Recipes"
+                ],
+                "parameters": [
+                    {
+                        "name": "id",
+                        "in": "path",
+                        "required": true,
+                        "schema": {
+                            "type": "integer",
+                            "format": "int32"
+                        }
+                    }
+                ],
+                "responses": {
+                    "200": {
+                        "description": "OK",
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "type": "array",
+                                    "items": {
+                                        "$ref": "#/components/schemas/ReviewDto"
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+            },
+            "post": {
+                "tags": [
+                    "Recipes"
+                ],
+                "summary": "Adaug\u0103 sau modific\u0103 evaluarea proprie (1\u20135 stele + comentariu).",
+                "parameters": [
+                    {
+                        "name": "id",
+                        "in": "path",
+                        "required": true,
+                        "schema": {
+                            "type": "integer",
+                            "format": "int32"
+                        }
+                    }
+                ],
+                "requestBody": {
+                    "content": {
+                        "application/json": {
+                            "schema": {
+                                "$ref": "#/components/schemas/ReviewInput"
+                            }
+                        },
+                        "text/json": {
+                            "schema": {
+                                "$ref": "#/components/schemas/ReviewInput"
+                            }
+                        },
+                        "application/*+json": {
+                            "schema": {
+                                "$ref": "#/components/schemas/ReviewInput"
+                            }
+                        }
+                    }
+                },
+                "responses": {
+                    "200": {
+                        "description": "OK",
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/ReviewDto"
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        },
+        "/api/reports": {
+            "post": {
+                "tags": [
+                    "Reports"
+                ],
+                "summary": "Raporteaz\u0103 o re\u021bet\u0103 sau o evaluare; la 3 raport\u0103ri de la utilizatori diferi\u021bi con\u021binutul e ascuns automat.",
+                "requestBody": {
+                    "content": {
+                        "application/json": {
+                            "schema": {
+                                "$ref": "#/components/schemas/ReportInput"
+                            }
+                        },
+                        "text/json": {
+                            "schema": {
+                                "$ref": "#/components/schemas/ReportInput"
+                            }
+                        },
+                        "application/*+json": {
+                            "schema": {
+                                "$ref": "#/components/schemas/ReportInput"
+                            }
+                        }
+                    }
+                },
+                "responses": {
+                    "200": {
+                        "description": "OK"
+                    }
+                }
+            }
+        },
+        "/api/search": {
+            "get": {
+                "tags": [
+                    "Search"
+                ],
+                "parameters": [
+                    {
+                        "name": "Ingredients",
+                        "in": "query",
+                        "schema": {
+                            "type": "array",
+                            "items": {
+                                "type": "integer",
+                                "format": "int32"
+                            }
+                        }
+                    },
+                    {
+                        "name": "K",
+                        "in": "query",
+                        "schema": {
+                            "type": "integer",
+                            "format": "int32"
+                        }
+                    },
+                    {
+                        "name": "Q",
+                        "in": "query",
+                        "schema": {
+                            "type": "string"
+                        }
+                    },
+                    {
+                        "name": "CategoryId",
+                        "in": "query",
+                        "schema": {
+                            "type": "integer",
+                            "format": "int32"
+                        }
+                    },
+                    {
+                        "name": "MaxMinutes",
+                        "in": "query",
+                        "schema": {
+                            "type": "integer",
+                            "format": "int32"
+                        }
+                    },
+                    {
+                        "name": "Difficulty",
+                        "in": "query",
+                        "schema": {
+                            "type": "array",
+                            "items": {
+                                "type": "integer",
+                                "format": "int32"
+                            }
+                        }
+                    },
+                    {
+                        "name": "Cost",
+                        "in": "query",
+                        "schema": {
+                            "type": "array",
+                            "items": {
+                                "type": "integer",
+                                "format": "int32"
+                            }
+                        }
+                    },
+                    {
+                        "name": "Vegetarian",
+                        "in": "query",
+                        "schema": {
+                            "type": "boolean"
+                        }
+                    },
+                    {
+                        "name": "Fasting",
+                        "in": "query",
+                        "schema": {
+                            "type": "boolean"
+                        }
+                    },
+                    {
+                        "name": "ExcludeAllergens",
+                        "in": "query",
+                        "schema": {
+                            "type": "array",
+                            "items": {
+                                "type": "integer",
+                                "format": "int32"
+                            }
+                        }
+                    },
+                    {
+                        "name": "Sort",
+                        "in": "query",
+                        "schema": {
+                            "type": "string"
+                        }
+                    },
+                    {
+                        "name": "Page",
+                        "in": "query",
+                        "schema": {
+                            "type": "integer",
+                            "format": "int32"
+                        }
+                    }
+                ],
+                "responses": {
+                    "200": {
+                        "description": "OK",
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/SearchResultDto"
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        },
+        "/api/users/{id}": {
+            "get": {
+                "tags": [
+                    "Users"
+                ],
+                "parameters": [
+                    {
+                        "name": "id",
+                        "in": "path",
+                        "required": true,
+                        "schema": {
+                            "type": "integer",
+                            "format": "int32"
+                        }
+                    }
+                ],
+                "responses": {
+                    "200": {
+                        "description": "OK",
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/PublicProfileDto"
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        },
+        "/api/users/community-chefs": {
+            "get": {
+                "tags": [
+                    "Users"
+                ],
+                "summary": "\u201eBuc\u0103tarii comunit\u0103\u021bii\u201d (nivel Chef executiv).",
+                "responses": {
+                    "200": {
+                        "description": "OK",
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "type": "array",
+                                    "items": {
+                                        "$ref": "#/components/schemas/UserSummaryDto"
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        },
+        "/api/users/influencers": {
+            "get": {
+                "tags": [
+                    "Users"
+                ],
+                "responses": {
+                    "200": {
+                        "description": "OK",
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "type": "array",
+                                    "items": {
+                                        "$ref": "#/components/schemas/UserSummaryDto"
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    },
+    "components": {
+        "schemas": {
+            "AdminIngredientInput": {
+                "required": [
+                    "allergenIds",
+                    "category",
+                    "containsMeat",
+                    "isAnimalOrigin",
+                    "isBasic",
+                    "name",
+                    "synonyms"
+                ],
+                "type": "object",
+                "properties": {
+                    "name": {
+                        "type": "string"
+                    },
+                    "category": {
+                        "type": "string"
+                    },
+                    "parentId": {
+                        "type": "integer",
+                        "format": "int32",
+                        "nullable": true
+                    },
+                    "isBasic": {
+                        "type": "boolean"
+                    },
+                    "isAnimalOrigin": {
+                        "type": "boolean"
+                    },
+                    "containsMeat": {
+                        "type": "boolean"
+                    },
+                    "synonyms": {
+                        "type": "array",
+                        "items": {
+                            "type": "string"
+                        }
+                    },
+                    "allergenIds": {
+                        "type": "array",
+                        "items": {
+                            "type": "integer",
+                            "format": "int32"
+                        }
+                    }
+                },
+                "additionalProperties": false
+            },
+            "AdminStatsDto": {
+                "required": [
+                    "cookedTotal",
+                    "freeTextPending",
+                    "hiddenRecipes",
+                    "pendingApplications",
+                    "pendingReports",
+                    "recipes",
+                    "users"
+                ],
+                "type": "object",
+                "properties": {
+                    "users": {
+                        "type": "integer",
+                        "format": "int32"
+                    },
+                    "recipes": {
+                        "type": "integer",
+                        "format": "int32"
+                    },
+                    "hiddenRecipes": {
+                        "type": "integer",
+                        "format": "int32"
+                    },
+                    "pendingReports": {
+                        "type": "integer",
+                        "format": "int32"
+                    },
+                    "pendingApplications": {
+                        "type": "integer",
+                        "format": "int32"
+                    },
+                    "cookedTotal": {
+                        "type": "integer",
+                        "format": "int32"
+                    },
+                    "freeTextPending": {
+                        "type": "integer",
+                        "format": "int32"
+                    }
+                },
+                "additionalProperties": false
+            },
+            "AdminUserDto": {
+                "required": [
+                    "createdAt",
+                    "displayName",
+                    "email",
+                    "id",
+                    "isDeleted",
+                    "isSuspended",
+                    "levelName",
+                    "recipeCount",
+                    "roles",
+                    "totalPoints"
+                ],
+                "type": "object",
+                "properties": {
+                    "id": {
+                        "type": "integer",
+                        "format": "int32"
+                    },
+                    "displayName": {
+                        "type": "string"
+                    },
+                    "email": {
+                        "type": "string"
+                    },
+                    "roles": {
+                        "type": "array",
+                        "items": {
+                            "type": "string"
+                        }
+                    },
+                    "totalPoints": {
+                        "type": "integer",
+                        "format": "int32"
+                    },
+                    "levelName": {
+                        "type": "string"
+                    },
+                    "isSuspended": {
+                        "type": "boolean"
+                    },
+                    "isDeleted": {
+                        "type": "boolean"
+                    },
+                    "createdAt": {
+                        "type": "string",
+                        "format": "date-time"
+                    },
+                    "recipeCount": {
+                        "type": "integer",
+                        "format": "int32"
+                    }
+                },
+                "additionalProperties": false
+            },
+            "AllergenDto": {
+                "required": [
+                    "code",
+                    "id",
+                    "name"
+                ],
+                "type": "object",
+                "properties": {
+                    "id": {
+                        "type": "integer",
+                        "format": "int32"
+                    },
+                    "code": {
+                        "type": "string"
+                    },
+                    "name": {
+                        "type": "string"
+                    }
+                },
+                "additionalProperties": false
+            },
+            "AuthResponse": {
+                "required": [
+                    "expiresAt",
+                    "token",
+                    "user"
+                ],
+                "type": "object",
+                "properties": {
+                    "token": {
+                        "type": "string"
+                    },
+                    "expiresAt": {
+                        "type": "string",
+                        "format": "date-time"
+                    },
+                    "user": {
+                        "$ref": "#/components/schemas/MeDto"
+                    }
+                },
+                "additionalProperties": false
+            },
+            "BadgeStatusDto": {
+                "required": [
+                    "code",
+                    "description",
+                    "earned",
+                    "name"
+                ],
+                "type": "object",
+                "properties": {
+                    "code": {
+                        "type": "string"
+                    },
+                    "name": {
+                        "type": "string"
+                    },
+                    "description": {
+                        "type": "string"
+                    },
+                    "earned": {
+                        "type": "boolean"
+                    },
+                    "awardedAt": {
+                        "type": "string",
+                        "format": "date-time",
+                        "nullable": true
+                    },
+                    "note": {
+                        "type": "string",
+                        "nullable": true
+                    }
+                },
+                "additionalProperties": false
+            },
+            "CategoryDto": {
+                "required": [
+                    "id",
+                    "name"
+                ],
+                "type": "object",
+                "properties": {
+                    "id": {
+                        "type": "integer",
+                        "format": "int32"
+                    },
+                    "name": {
+                        "type": "string"
+                    }
+                },
+                "additionalProperties": false
+            },
+            "CategoryInput": {
+                "required": [
+                    "name"
+                ],
+                "type": "object",
+                "properties": {
+                    "name": {
+                        "type": "string"
+                    }
+                },
+                "additionalProperties": false
+            },
+            "ChallengeDetailDto": {
+                "required": [
+                    "canManage",
+                    "challenge",
+                    "myEntered",
+                    "prizes",
+                    "ranking"
+                ],
+                "type": "object",
+                "properties": {
+                    "challenge": {
+                        "$ref": "#/components/schemas/ChallengeDto"
+                    },
+                    "ranking": {
+                        "type": "array",
+                        "items": {
+                            "$ref": "#/components/schemas/ChallengeEntryDto"
+                        }
+                    },
+                    "prizes": {
+                        "type": "array",
+                        "items": {
+                            "type": "integer",
+                            "format": "int32"
+                        }
+                    },
+                    "myEntered": {
+                        "type": "boolean"
+                    },
+                    "canManage": {
+                        "type": "boolean"
+                    }
+                },
+                "additionalProperties": false
+            },
+            "ChallengeDto": {
+                "required": [
+                    "description",
+                    "endsAt",
+                    "id",
+                    "influencer",
+                    "isMine",
+                    "participants",
+                    "phase",
+                    "phaseLabel",
+                    "ruleText",
+                    "ruleType",
+                    "startsAt",
+                    "title",
+                    "totalCooked"
+                ],
+                "type": "object",
+                "properties": {
+                    "id": {
+                        "type": "integer",
+                        "format": "int32"
+                    },
+                    "title": {
+                        "type": "string"
+                    },
+                    "description": {
+                        "type": "string"
+                    },
+                    "ruleType": {
+                        "type": "string"
+                    },
+                    "ruleValue": {
+                        "type": "string",
+                        "nullable": true
+                    },
+                    "ruleText": {
+                        "type": "string"
+                    },
+                    "startsAt": {
+                        "type": "string",
+                        "format": "date-time"
+                    },
+                    "endsAt": {
+                        "type": "string",
+                        "format": "date-time"
+                    },
+                    "phase": {
+                        "type": "string"
+                    },
+                    "phaseLabel": {
+                        "type": "string"
+                    },
+                    "influencer": {
+                        "$ref": "#/components/schemas/UserSummaryDto"
+                    },
+                    "participants": {
+                        "type": "integer",
+                        "format": "int32"
+                    },
+                    "totalCooked": {
+                        "type": "integer",
+                        "format": "int32"
+                    },
+                    "winner": {
+                        "$ref": "#/components/schemas/RecipeCardDto"
+                    },
+                    "isMine": {
+                        "type": "boolean"
+                    }
+                },
+                "additionalProperties": false
+            },
+            "ChallengeEntryDto": {
+                "required": [
+                    "cookedInChallenge",
+                    "id",
+                    "isFinalist",
+                    "isMine",
+                    "rank",
+                    "recipe",
+                    "user"
+                ],
+                "type": "object",
+                "properties": {
+                    "id": {
+                        "type": "integer",
+                        "format": "int32"
+                    },
+                    "rank": {
+                        "type": "integer",
+                        "format": "int32"
+                    },
+                    "recipe": {
+                        "$ref": "#/components/schemas/RecipeCardDto"
+                    },
+                    "user": {
+                        "$ref": "#/components/schemas/UserSummaryDto"
+                    },
+                    "cookedInChallenge": {
+                        "type": "integer",
+                        "format": "int32"
+                    },
+                    "isFinalist": {
+                        "type": "boolean"
+                    },
+                    "place": {
+                        "type": "integer",
+                        "format": "int32",
+                        "nullable": true
+                    },
+                    "isMine": {
+                        "type": "boolean"
+                    }
+                },
+                "additionalProperties": false
+            },
+            "ChallengeInput": {
+                "required": [
+                    "ruleType",
+                    "title"
+                ],
+                "type": "object",
+                "properties": {
+                    "title": {
+                        "type": "string"
+                    },
+                    "description": {
+                        "type": "string",
+                        "nullable": true
+                    },
+                    "ruleType": {
+                        "type": "string"
+                    },
+                    "ruleValue": {
+                        "type": "string",
+                        "nullable": true
+                    },
+                    "startsAt": {
+                        "type": "string",
+                        "format": "date-time",
+                        "nullable": true
+                    },
+                    "endsAt": {
+                        "type": "string",
+                        "format": "date-time",
+                        "nullable": true
+                    },
+                    "durationDays": {
+                        "type": "integer",
+                        "format": "int32",
+                        "nullable": true
+                    }
+                },
+                "additionalProperties": false
+            },
+            "CollectionDetailDto": {
+                "required": [
+                    "id",
+                    "isMine",
+                    "isPublic",
+                    "name",
+                    "ownerId",
+                    "ownerName",
+                    "recipes"
+                ],
+                "type": "object",
+                "properties": {
+                    "id": {
+                        "type": "integer",
+                        "format": "int32"
+                    },
+                    "name": {
+                        "type": "string"
+                    },
+                    "isPublic": {
+                        "type": "boolean"
+                    },
+                    "ownerId": {
+                        "type": "integer",
+                        "format": "int32"
+                    },
+                    "ownerName": {
+                        "type": "string"
+                    },
+                    "isMine": {
+                        "type": "boolean"
+                    },
+                    "recipes": {
+                        "type": "array",
+                        "items": {
+                            "$ref": "#/components/schemas/RecipeCardDto"
+                        }
+                    }
+                },
+                "additionalProperties": false
+            },
+            "CollectionDto": {
+                "required": [
+                    "id",
+                    "isPublic",
+                    "name",
+                    "ownerId",
+                    "ownerName",
+                    "recipeCount"
+                ],
+                "type": "object",
+                "properties": {
+                    "id": {
+                        "type": "integer",
+                        "format": "int32"
+                    },
+                    "name": {
+                        "type": "string"
+                    },
+                    "isPublic": {
+                        "type": "boolean"
+                    },
+                    "recipeCount": {
+                        "type": "integer",
+                        "format": "int32"
+                    },
+                    "coverPhotoUrl": {
+                        "type": "string",
+                        "nullable": true
+                    },
+                    "ownerId": {
+                        "type": "integer",
+                        "format": "int32"
+                    },
+                    "ownerName": {
+                        "type": "string"
+                    }
+                },
+                "additionalProperties": false
+            },
+            "CollectionInput": {
+                "required": [
+                    "isPublic",
+                    "name"
+                ],
+                "type": "object",
+                "properties": {
+                    "name": {
+                        "type": "string"
+                    },
+                    "isPublic": {
+                        "type": "boolean"
+                    }
+                },
+                "additionalProperties": false
+            },
+            "CookInput": {
+                "required": [
+                    "fromPantry"
+                ],
+                "type": "object",
+                "properties": {
+                    "fromPantry": {
+                        "type": "boolean"
+                    }
+                },
+                "additionalProperties": false
+            },
+            "CookResultDto": {
+                "required": [
+                    "antiWaste",
+                    "matchPercent",
+                    "message",
+                    "newBadges",
+                    "pointsEarned"
+                ],
+                "type": "object",
+                "properties": {
+                    "pointsEarned": {
+                        "type": "integer",
+                        "format": "int32"
+                    },
+                    "antiWaste": {
+                        "type": "boolean"
+                    },
+                    "matchPercent": {
+                        "type": "integer",
+                        "format": "int32"
+                    },
+                    "newBadges": {
+                        "type": "array",
+                        "items": {
+                            "type": "string"
+                        }
+                    },
+                    "newLevel": {
+                        "type": "string",
+                        "nullable": true
+                    },
+                    "message": {
+                        "type": "string"
+                    }
+                },
+                "additionalProperties": false
+            },
+            "EligibleRecipeDto": {
+                "required": [
+                    "eligible",
+                    "recipe"
+                ],
+                "type": "object",
+                "properties": {
+                    "recipe": {
+                        "$ref": "#/components/schemas/RecipeCardDto"
+                    },
+                    "eligible": {
+                        "type": "boolean"
+                    },
+                    "reason": {
+                        "type": "string",
+                        "nullable": true
+                    }
+                },
+                "additionalProperties": false
+            },
+            "EnterChallengeInput": {
+                "required": [
+                    "recipeId"
+                ],
+                "type": "object",
+                "properties": {
+                    "recipeId": {
+                        "type": "integer",
+                        "format": "int32"
+                    }
+                },
+                "additionalProperties": false
+            },
+            "ForgotPasswordInput": {
+                "required": [
+                    "email"
+                ],
+                "type": "object",
+                "properties": {
+                    "email": {
+                        "type": "string"
+                    }
+                },
+                "additionalProperties": false
+            },
+            "ForgotPasswordResponse": {
+                "required": [
+                    "message"
+                ],
+                "type": "object",
+                "properties": {
+                    "message": {
+                        "type": "string"
+                    },
+                    "devResetLink": {
+                        "type": "string",
+                        "nullable": true
+                    }
+                },
+                "additionalProperties": false
+            },
+            "FreeTextIngredientDto": {
+                "required": [
+                    "name",
+                    "occurrences",
+                    "recipeIds"
+                ],
+                "type": "object",
+                "properties": {
+                    "name": {
+                        "type": "string"
+                    },
+                    "occurrences": {
+                        "type": "integer",
+                        "format": "int32"
+                    },
+                    "recipeIds": {
+                        "type": "array",
+                        "items": {
+                            "type": "integer",
+                            "format": "int32"
+                        }
+                    }
+                },
+                "additionalProperties": false
+            },
+            "HomeDto": {
+                "required": [
+                    "cookedTotal",
+                    "ingredientCount",
+                    "popular",
+                    "recipeCount"
+                ],
+                "type": "object",
+                "properties": {
+                    "activeChallenge": {
+                        "$ref": "#/components/schemas/ChallengeDto"
+                    },
+                    "weeklyRecipe": {
+                        "$ref": "#/components/schemas/RecipeCardDto"
+                    },
+                    "weeklyRecipeChallenge": {
+                        "type": "string",
+                        "nullable": true
+                    },
+                    "recipeCount": {
+                        "type": "integer",
+                        "format": "int32"
+                    },
+                    "ingredientCount": {
+                        "type": "integer",
+                        "format": "int32"
+                    },
+                    "cookedTotal": {
+                        "type": "integer",
+                        "format": "int32"
+                    },
+                    "popular": {
+                        "type": "array",
+                        "items": {
+                            "$ref": "#/components/schemas/RecipeCardDto"
+                        }
+                    }
+                },
+                "additionalProperties": false
+            },
+            "InfluencerApplicationDto": {
+                "required": [
+                    "createdAt",
+                    "id",
+                    "motivation",
+                    "socialLinks",
+                    "status",
+                    "user",
+                    "userPoints"
+                ],
+                "type": "object",
+                "properties": {
+                    "id": {
+                        "type": "integer",
+                        "format": "int32"
+                    },
+                    "user": {
+                        "$ref": "#/components/schemas/UserSummaryDto"
+                    },
+                    "socialLinks": {
+                        "type": "string"
+                    },
+                    "followers": {
+                        "type": "integer",
+                        "format": "int32",
+                        "nullable": true
+                    },
+                    "motivation": {
+                        "type": "string"
+                    },
+                    "status": {
+                        "type": "string"
+                    },
+                    "createdAt": {
+                        "type": "string",
+                        "format": "date-time"
+                    },
+                    "decidedAt": {
+                        "type": "string",
+                        "format": "date-time",
+                        "nullable": true
+                    },
+                    "userPoints": {
+                        "type": "integer",
+                        "format": "int32"
+                    }
+                },
+                "additionalProperties": false
+            },
+            "InfluencerApplicationInput": {
+                "required": [
+                    "motivation",
+                    "socialLinks"
+                ],
+                "type": "object",
+                "properties": {
+                    "socialLinks": {
+                        "type": "string"
+                    },
+                    "followers": {
+                        "type": "integer",
+                        "format": "int32",
+                        "nullable": true
+                    },
+                    "motivation": {
+                        "type": "string"
+                    }
+                },
+                "additionalProperties": false
+            },
+            "IngredientDto": {
+                "required": [
+                    "allergenIds",
+                    "category",
+                    "containsMeat",
+                    "id",
+                    "isAnimalOrigin",
+                    "isBasic",
+                    "name",
+                    "synonyms"
+                ],
+                "type": "object",
+                "properties": {
+                    "id": {
+                        "type": "integer",
+                        "format": "int32"
+                    },
+                    "name": {
+                        "type": "string"
+                    },
+                    "category": {
+                        "type": "string"
+                    },
+                    "parentId": {
+                        "type": "integer",
+                        "format": "int32",
+                        "nullable": true
+                    },
+                    "isBasic": {
+                        "type": "boolean"
+                    },
+                    "isAnimalOrigin": {
+                        "type": "boolean"
+                    },
+                    "containsMeat": {
+                        "type": "boolean"
+                    },
+                    "synonyms": {
+                        "type": "array",
+                        "items": {
+                            "type": "string"
+                        }
+                    },
+                    "allergenIds": {
+                        "type": "array",
+                        "items": {
+                            "type": "integer",
+                            "format": "int32"
+                        }
+                    }
+                },
+                "additionalProperties": false
+            },
+            "LevelDto": {
+                "required": [
+                    "index",
+                    "name",
+                    "threshold",
+                    "unlocks"
+                ],
+                "type": "object",
+                "properties": {
+                    "index": {
+                        "type": "integer",
+                        "format": "int32"
+                    },
+                    "name": {
+                        "type": "string"
+                    },
+                    "threshold": {
+                        "type": "integer",
+                        "format": "int32"
+                    },
+                    "unlocks": {
+                        "type": "string"
+                    }
+                },
+                "additionalProperties": false
+            },
+            "LoginInput": {
+                "required": [
+                    "email",
+                    "password"
+                ],
+                "type": "object",
+                "properties": {
+                    "email": {
+                        "type": "string"
+                    },
+                    "password": {
+                        "type": "string"
+                    }
+                },
+                "additionalProperties": false
+            },
+            "MapFreeTextInput": {
+                "required": [
+                    "freeTextName",
+                    "ingredientId"
+                ],
+                "type": "object",
+                "properties": {
+                    "freeTextName": {
+                        "type": "string"
+                    },
+                    "ingredientId": {
+                        "type": "integer",
+                        "format": "int32"
+                    }
+                },
+                "additionalProperties": false
+            },
+            "MeDto": {
+                "required": [
+                    "displayName",
+                    "email",
+                    "id",
+                    "isInfluencer",
+                    "level",
+                    "levelName",
+                    "roles",
+                    "simpleMode",
+                    "totalPoints"
+                ],
+                "type": "object",
+                "properties": {
+                    "id": {
+                        "type": "integer",
+                        "format": "int32"
+                    },
+                    "displayName": {
+                        "type": "string"
+                    },
+                    "email": {
+                        "type": "string"
+                    },
+                    "roles": {
+                        "type": "array",
+                        "items": {
+                            "type": "string"
+                        }
+                    },
+                    "simpleMode": {
+                        "type": "boolean"
+                    },
+                    "totalPoints": {
+                        "type": "integer",
+                        "format": "int32"
+                    },
+                    "level": {
+                        "type": "integer",
+                        "format": "int32"
+                    },
+                    "levelName": {
+                        "type": "string"
+                    },
+                    "isInfluencer": {
+                        "type": "boolean"
+                    }
+                },
+                "additionalProperties": false
+            },
+            "MetaDto": {
+                "required": [
+                    "allergens",
+                    "basicIngredientIds",
+                    "categories",
+                    "levels",
+                    "units"
+                ],
+                "type": "object",
+                "properties": {
+                    "units": {
+                        "type": "array",
+                        "items": {
+                            "type": "string"
+                        }
+                    },
+                    "categories": {
+                        "type": "array",
+                        "items": {
+                            "$ref": "#/components/schemas/CategoryDto"
+                        }
+                    },
+                    "allergens": {
+                        "type": "array",
+                        "items": {
+                            "$ref": "#/components/schemas/AllergenDto"
+                        }
+                    },
+                    "levels": {
+                        "type": "array",
+                        "items": {
+                            "$ref": "#/components/schemas/LevelDto"
+                        }
+                    },
+                    "basicIngredientIds": {
+                        "type": "array",
+                        "items": {
+                            "type": "integer",
+                            "format": "int32"
+                        }
+                    }
+                },
+                "additionalProperties": false
+            },
+            "NotificationDto": {
+                "required": [
+                    "createdAt",
+                    "id",
+                    "isRead",
+                    "message",
+                    "type"
+                ],
+                "type": "object",
+                "properties": {
+                    "id": {
+                        "type": "integer",
+                        "format": "int32"
+                    },
+                    "type": {
+                        "type": "string"
+                    },
+                    "message": {
+                        "type": "string"
+                    },
+                    "link": {
+                        "type": "string",
+                        "nullable": true
+                    },
+                    "isRead": {
+                        "type": "boolean"
+                    },
+                    "createdAt": {
+                        "type": "string",
+                        "format": "date-time"
+                    }
+                },
+                "additionalProperties": false
+            },
+            "PagedResultOfAdminUserDto": {
+                "required": [
+                    "items",
+                    "page",
+                    "pageSize",
+                    "total"
+                ],
+                "type": "object",
+                "properties": {
+                    "items": {
+                        "type": "array",
+                        "items": {
+                            "$ref": "#/components/schemas/AdminUserDto"
+                        }
+                    },
+                    "total": {
+                        "type": "integer",
+                        "format": "int32"
+                    },
+                    "page": {
+                        "type": "integer",
+                        "format": "int32"
+                    },
+                    "pageSize": {
+                        "type": "integer",
+                        "format": "int32"
+                    }
+                },
+                "additionalProperties": false
+            },
+            "PagedResultOfIngredientDto": {
+                "required": [
+                    "items",
+                    "page",
+                    "pageSize",
+                    "total"
+                ],
+                "type": "object",
+                "properties": {
+                    "items": {
+                        "type": "array",
+                        "items": {
+                            "$ref": "#/components/schemas/IngredientDto"
+                        }
+                    },
+                    "total": {
+                        "type": "integer",
+                        "format": "int32"
+                    },
+                    "page": {
+                        "type": "integer",
+                        "format": "int32"
+                    },
+                    "pageSize": {
+                        "type": "integer",
+                        "format": "int32"
+                    }
+                },
+                "additionalProperties": false
+            },
+            "PagedResultOfPointTransactionDto": {
+                "required": [
+                    "items",
+                    "page",
+                    "pageSize",
+                    "total"
+                ],
+                "type": "object",
+                "properties": {
+                    "items": {
+                        "type": "array",
+                        "items": {
+                            "$ref": "#/components/schemas/PointTransactionDto"
+                        }
+                    },
+                    "total": {
+                        "type": "integer",
+                        "format": "int32"
+                    },
+                    "page": {
+                        "type": "integer",
+                        "format": "int32"
+                    },
+                    "pageSize": {
+                        "type": "integer",
+                        "format": "int32"
+                    }
+                },
+                "additionalProperties": false
+            },
+            "PantryDto": {
+                "required": [
+                    "basic",
+                    "items"
+                ],
+                "type": "object",
+                "properties": {
+                    "items": {
+                        "type": "array",
+                        "items": {
+                            "$ref": "#/components/schemas/IngredientDto"
+                        }
+                    },
+                    "basic": {
+                        "type": "array",
+                        "items": {
+                            "$ref": "#/components/schemas/IngredientDto"
+                        }
+                    }
+                },
+                "additionalProperties": false
+            },
+            "PantryUpdate": {
+                "required": [
+                    "ingredientIds"
+                ],
+                "type": "object",
+                "properties": {
+                    "ingredientIds": {
+                        "type": "array",
+                        "items": {
+                            "type": "integer",
+                            "format": "int32"
+                        }
+                    }
+                },
+                "additionalProperties": false
+            },
+            "PodiumInput": {
+                "required": [
+                    "entryIds"
+                ],
+                "type": "object",
+                "properties": {
+                    "entryIds": {
+                        "type": "array",
+                        "items": {
+                            "type": "integer",
+                            "format": "int32"
+                        }
+                    }
+                },
+                "additionalProperties": false
+            },
+            "PointTransactionDto": {
+                "required": [
+                    "amount",
+                    "createdAt",
+                    "description",
+                    "id",
+                    "reason"
+                ],
+                "type": "object",
+                "properties": {
+                    "id": {
+                        "type": "integer",
+                        "format": "int32"
+                    },
+                    "amount": {
+                        "type": "integer",
+                        "format": "int32"
+                    },
+                    "reason": {
+                        "type": "string"
+                    },
+                    "description": {
+                        "type": "string"
+                    },
+                    "recipeId": {
+                        "type": "integer",
+                        "format": "int32",
+                        "nullable": true
+                    },
+                    "createdAt": {
+                        "type": "string",
+                        "format": "date-time"
+                    }
+                },
+                "additionalProperties": false
+            },
+            "ProfileDto": {
+                "required": [
+                    "antiWasteCount",
+                    "badges",
+                    "canApplyInfluencer",
+                    "canMakePublicCollections",
+                    "canProposeTheme",
+                    "cookedCount",
+                    "displayName",
+                    "email",
+                    "id",
+                    "level",
+                    "levelName",
+                    "myRecipes",
+                    "progress",
+                    "roles",
+                    "simpleMode",
+                    "totalPoints"
+                ],
+                "type": "object",
+                "properties": {
+                    "id": {
+                        "type": "integer",
+                        "format": "int32"
+                    },
+                    "displayName": {
+                        "type": "string"
+                    },
+                    "email": {
+                        "type": "string"
+                    },
+                    "roles": {
+                        "type": "array",
+                        "items": {
+                            "type": "string"
+                        }
+                    },
+                    "simpleMode": {
+                        "type": "boolean"
+                    },
+                    "socialLink": {
+                        "type": "string",
+                        "nullable": true
+                    },
+                    "totalPoints": {
+                        "type": "integer",
+                        "format": "int32"
+                    },
+                    "level": {
+                        "type": "integer",
+                        "format": "int32"
+                    },
+                    "levelName": {
+                        "type": "string"
+                    },
+                    "nextThreshold": {
+                        "type": "integer",
+                        "format": "int32",
+                        "nullable": true
+                    },
+                    "nextLevelName": {
+                        "type": "string",
+                        "nullable": true
+                    },
+                    "progress": {
+                        "type": "number",
+                        "format": "double"
+                    },
+                    "antiWasteCount": {
+                        "type": "integer",
+                        "format": "int32"
+                    },
+                    "cookedCount": {
+                        "type": "integer",
+                        "format": "int32"
+                    },
+                    "badges": {
+                        "type": "array",
+                        "items": {
+                            "$ref": "#/components/schemas/BadgeStatusDto"
+                        }
+                    },
+                    "myRecipes": {
+                        "type": "array",
+                        "items": {
+                            "$ref": "#/components/schemas/RecipeCardDto"
+                        }
+                    },
+                    "influencerApplication": {
+                        "$ref": "#/components/schemas/InfluencerApplicationDto"
+                    },
+                    "canApplyInfluencer": {
+                        "type": "boolean"
+                    },
+                    "canProposeTheme": {
+                        "type": "boolean"
+                    },
+                    "canMakePublicCollections": {
+                        "type": "boolean"
+                    }
+                },
+                "additionalProperties": false
+            },
+            "ProfileUpdate": {
+                "required": [
+                    "displayName",
+                    "simpleMode"
+                ],
+                "type": "object",
+                "properties": {
+                    "displayName": {
+                        "type": "string"
+                    },
+                    "socialLink": {
+                        "type": "string",
+                        "nullable": true
+                    },
+                    "simpleMode": {
+                        "type": "boolean"
+                    }
+                },
+                "additionalProperties": false
+            },
+            "PublicProfileDto": {
+                "required": [
+                    "badges",
+                    "cookedCount",
+                    "publicCollections",
+                    "recipes",
+                    "totalPoints",
+                    "user"
+                ],
+                "type": "object",
+                "properties": {
+                    "user": {
+                        "$ref": "#/components/schemas/UserSummaryDto"
+                    },
+                    "totalPoints": {
+                        "type": "integer",
+                        "format": "int32"
+                    },
+                    "badges": {
+                        "type": "array",
+                        "items": {
+                            "$ref": "#/components/schemas/BadgeStatusDto"
+                        }
+                    },
+                    "recipes": {
+                        "type": "array",
+                        "items": {
+                            "$ref": "#/components/schemas/RecipeCardDto"
+                        }
+                    },
+                    "publicCollections": {
+                        "type": "array",
+                        "items": {
+                            "$ref": "#/components/schemas/CollectionDto"
+                        }
+                    },
+                    "cookedCount": {
+                        "type": "integer",
+                        "format": "int32"
+                    }
+                },
+                "additionalProperties": false
+            },
+            "RecipeCardDto": {
+                "required": [
+                    "author",
+                    "avgRating",
+                    "categoryId",
+                    "categoryName",
+                    "cookedCount",
+                    "costLevel",
+                    "createdAt",
+                    "difficulty",
+                    "id",
+                    "prepMinutes",
+                    "ratingCount",
+                    "servings",
+                    "slug",
+                    "title"
+                ],
+                "type": "object",
+                "properties": {
+                    "id": {
+                        "type": "integer",
+                        "format": "int32"
+                    },
+                    "slug": {
+                        "type": "string"
+                    },
+                    "title": {
+                        "type": "string"
+                    },
+                    "photoUrl": {
+                        "type": "string",
+                        "nullable": true
+                    },
+                    "categoryId": {
+                        "type": "integer",
+                        "format": "int32"
+                    },
+                    "categoryName": {
+                        "type": "string"
+                    },
+                    "prepMinutes": {
+                        "type": "integer",
+                        "format": "int32"
+                    },
+                    "difficulty": {
+                        "type": "integer",
+                        "format": "int32"
+                    },
+                    "costLevel": {
+                        "type": "integer",
+                        "format": "int32"
+                    },
+                    "servings": {
+                        "type": "integer",
+                        "format": "int32"
+                    },
+                    "cookedCount": {
+                        "type": "integer",
+                        "format": "int32"
+                    },
+                    "avgRating": {
+                        "type": "number",
+                        "format": "double"
+                    },
+                    "ratingCount": {
+                        "type": "integer",
+                        "format": "int32"
+                    },
+                    "author": {
+                        "$ref": "#/components/schemas/UserSummaryDto"
+                    },
+                    "createdAt": {
+                        "type": "string",
+                        "format": "date-time"
+                    },
+                    "matchPercent": {
+                        "type": "integer",
+                        "format": "int32",
+                        "nullable": true
+                    },
+                    "missing": {
+                        "type": "array",
+                        "items": {
+                            "type": "string"
+                        },
+                        "nullable": true
+                    },
+                    "missingCount": {
+                        "type": "integer",
+                        "format": "int32",
+                        "nullable": true
+                    }
+                },
+                "additionalProperties": false
+            },
+            "RecipeDetailDto": {
+                "required": [
+                    "allergens",
+                    "author",
+                    "avgRating",
+                    "canEdit",
+                    "categoryId",
+                    "categoryName",
+                    "cookedCount",
+                    "costLevel",
+                    "createdAt",
+                    "description",
+                    "difficulty",
+                    "hasCooked",
+                    "id",
+                    "ingredients",
+                    "isFasting",
+                    "isVegetarian",
+                    "myCollectionIds",
+                    "prepMinutes",
+                    "ratingCount",
+                    "servings",
+                    "slug",
+                    "status",
+                    "steps",
+                    "title"
+                ],
+                "type": "object",
+                "properties": {
+                    "id": {
+                        "type": "integer",
+                        "format": "int32"
+                    },
+                    "slug": {
+                        "type": "string"
+                    },
+                    "title": {
+                        "type": "string"
+                    },
+                    "description": {
+                        "type": "string"
+                    },
+                    "photoUrl": {
+                        "type": "string",
+                        "nullable": true
+                    },
+                    "categoryId": {
+                        "type": "integer",
+                        "format": "int32"
+                    },
+                    "categoryName": {
+                        "type": "string"
+                    },
+                    "prepMinutes": {
+                        "type": "integer",
+                        "format": "int32"
+                    },
+                    "difficulty": {
+                        "type": "integer",
+                        "format": "int32"
+                    },
+                    "costLevel": {
+                        "type": "integer",
+                        "format": "int32"
+                    },
+                    "servings": {
+                        "type": "integer",
+                        "format": "int32"
+                    },
+                    "cookedCount": {
+                        "type": "integer",
+                        "format": "int32"
+                    },
+                    "avgRating": {
+                        "type": "number",
+                        "format": "double"
+                    },
+                    "ratingCount": {
+                        "type": "integer",
+                        "format": "int32"
+                    },
+                    "status": {
+                        "type": "string"
+                    },
+                    "createdAt": {
+                        "type": "string",
+                        "format": "date-time"
+                    },
+                    "author": {
+                        "$ref": "#/components/schemas/UserSummaryDto"
+                    },
+                    "ingredients": {
+                        "type": "array",
+                        "items": {
+                            "$ref": "#/components/schemas/RecipeIngredientDto"
+                        }
+                    },
+                    "steps": {
+                        "type": "array",
+                        "items": {
+                            "$ref": "#/components/schemas/RecipeStepDto"
+                        }
+                    },
+                    "isVegetarian": {
+                        "type": "boolean"
+                    },
+                    "isFasting": {
+                        "type": "boolean"
+                    },
+                    "allergens": {
+                        "type": "array",
+                        "items": {
+                            "type": "string"
+                        }
+                    },
+                    "canEdit": {
+                        "type": "boolean"
+                    },
+                    "hasCooked": {
+                        "type": "boolean"
+                    },
+                    "myReview": {
+                        "$ref": "#/components/schemas/ReviewDto"
+                    },
+                    "myCollectionIds": {
+                        "type": "array",
+                        "items": {
+                            "type": "integer",
+                            "format": "int32"
+                        }
+                    }
+                },
+                "additionalProperties": false
+            },
+            "RecipeIngredientDto": {
+                "required": [
+                    "id",
+                    "isBasic",
+                    "isFreeText",
+                    "isOptional",
+                    "name",
+                    "quantity",
+                    "unit"
+                ],
+                "type": "object",
+                "properties": {
+                    "id": {
+                        "type": "integer",
+                        "format": "int32"
+                    },
+                    "ingredientId": {
+                        "type": "integer",
+                        "format": "int32",
+                        "nullable": true
+                    },
+                    "name": {
+                        "type": "string"
+                    },
+                    "quantity": {
+                        "type": "number",
+                        "format": "double"
+                    },
+                    "unit": {
+                        "type": "string"
+                    },
+                    "isOptional": {
+                        "type": "boolean"
+                    },
+                    "isBasic": {
+                        "type": "boolean"
+                    },
+                    "isFreeText": {
+                        "type": "boolean"
+                    }
+                },
+                "additionalProperties": false
+            },
+            "RecipeIngredientInput": {
+                "required": [
+                    "isOptional",
+                    "quantity",
+                    "unit"
+                ],
+                "type": "object",
+                "properties": {
+                    "ingredientId": {
+                        "type": "integer",
+                        "format": "int32",
+                        "nullable": true
+                    },
+                    "freeTextName": {
+                        "type": "string",
+                        "nullable": true
+                    },
+                    "quantity": {
+                        "type": "number",
+                        "format": "double"
+                    },
+                    "unit": {
+                        "type": "string"
+                    },
+                    "isOptional": {
+                        "type": "boolean"
+                    }
+                },
+                "additionalProperties": false
+            },
+            "RecipeInput": {
+                "required": [
+                    "categoryId",
+                    "costLevel",
+                    "difficulty",
+                    "ingredients",
+                    "prepMinutes",
+                    "rightsConfirmed",
+                    "servings",
+                    "steps",
+                    "title"
+                ],
+                "type": "object",
+                "properties": {
+                    "title": {
+                        "type": "string"
+                    },
+                    "categoryId": {
+                        "type": "integer",
+                        "format": "int32"
+                    },
+                    "prepMinutes": {
+                        "type": "integer",
+                        "format": "int32"
+                    },
+                    "difficulty": {
+                        "type": "integer",
+                        "format": "int32"
+                    },
+                    "costLevel": {
+                        "type": "integer",
+                        "format": "int32"
+                    },
+                    "servings": {
+                        "type": "integer",
+                        "format": "int32"
+                    },
+                    "description": {
+                        "type": "string",
+                        "nullable": true
+                    },
+                    "ingredients": {
+                        "type": "array",
+                        "items": {
+                            "$ref": "#/components/schemas/RecipeIngredientInput"
+                        }
+                    },
+                    "steps": {
+                        "type": "array",
+                        "items": {
+                            "type": "string"
+                        }
+                    },
+                    "rightsConfirmed": {
+                        "type": "boolean"
+                    }
+                },
+                "additionalProperties": false
+            },
+            "RecipeStepDto": {
+                "required": [
+                    "number",
+                    "text"
+                ],
+                "type": "object",
+                "properties": {
+                    "number": {
+                        "type": "integer",
+                        "format": "int32"
+                    },
+                    "text": {
+                        "type": "string"
+                    }
+                },
+                "additionalProperties": false
+            },
+            "RegisterInput": {
+                "required": [
+                    "displayName",
+                    "email",
+                    "gdprConsent",
+                    "password"
+                ],
+                "type": "object",
+                "properties": {
+                    "email": {
+                        "type": "string"
+                    },
+                    "password": {
+                        "type": "string"
+                    },
+                    "displayName": {
+                        "type": "string"
+                    },
+                    "gdprConsent": {
+                        "type": "boolean"
+                    },
+                    "pantryIngredientIds": {
+                        "type": "array",
+                        "items": {
+                            "type": "integer",
+                            "format": "int32"
+                        },
+                        "nullable": true
+                    }
+                },
+                "additionalProperties": false
+            },
+            "ReportGroupDto": {
+                "required": [
+                    "firstReportedAt",
+                    "reasons",
+                    "reportCount",
+                    "reporters",
+                    "status",
+                    "targetId",
+                    "targetStatus",
+                    "targetTitle",
+                    "targetType"
+                ],
+                "type": "object",
+                "properties": {
+                    "targetType": {
+                        "type": "string"
+                    },
+                    "targetId": {
+                        "type": "integer",
+                        "format": "int32"
+                    },
+                    "targetTitle": {
+                        "type": "string"
+                    },
+                    "targetText": {
+                        "type": "string",
+                        "nullable": true
+                    },
+                    "targetLink": {
+                        "type": "string",
+                        "nullable": true
+                    },
+                    "targetStatus": {
+                        "type": "string"
+                    },
+                    "reportCount": {
+                        "type": "integer",
+                        "format": "int32"
+                    },
+                    "reasons": {
+                        "type": "array",
+                        "items": {
+                            "type": "string"
+                        }
+                    },
+                    "reporters": {
+                        "type": "array",
+                        "items": {
+                            "type": "string"
+                        }
+                    },
+                    "firstReportedAt": {
+                        "type": "string",
+                        "format": "date-time"
+                    },
+                    "status": {
+                        "type": "string"
+                    }
+                },
+                "additionalProperties": false
+            },
+            "ReportInput": {
+                "required": [
+                    "reason",
+                    "targetId",
+                    "targetType"
+                ],
+                "type": "object",
+                "properties": {
+                    "targetType": {
+                        "type": "string"
+                    },
+                    "targetId": {
+                        "type": "integer",
+                        "format": "int32"
+                    },
+                    "reason": {
+                        "type": "string"
+                    }
+                },
+                "additionalProperties": false
+            },
+            "ResetPasswordInput": {
+                "required": [
+                    "email",
+                    "newPassword",
+                    "token"
+                ],
+                "type": "object",
+                "properties": {
+                    "email": {
+                        "type": "string"
+                    },
+                    "token": {
+                        "type": "string"
+                    },
+                    "newPassword": {
+                        "type": "string"
+                    }
+                },
+                "additionalProperties": false
+            },
+            "ResolveReportInput": {
+                "required": [
+                    "action"
+                ],
+                "type": "object",
+                "properties": {
+                    "action": {
+                        "type": "string"
+                    }
+                },
+                "additionalProperties": false
+            },
+            "ReviewDto": {
+                "required": [
+                    "authorCooked",
+                    "createdAt",
+                    "id",
+                    "isMine",
+                    "stars",
+                    "user"
+                ],
+                "type": "object",
+                "properties": {
+                    "id": {
+                        "type": "integer",
+                        "format": "int32"
+                    },
+                    "stars": {
+                        "type": "integer",
+                        "format": "int32"
+                    },
+                    "comment": {
+                        "type": "string",
+                        "nullable": true
+                    },
+                    "createdAt": {
+                        "type": "string",
+                        "format": "date-time"
+                    },
+                    "user": {
+                        "$ref": "#/components/schemas/UserSummaryDto"
+                    },
+                    "authorCooked": {
+                        "type": "boolean"
+                    },
+                    "isMine": {
+                        "type": "boolean"
+                    }
+                },
+                "additionalProperties": false
+            },
+            "ReviewInput": {
+                "required": [
+                    "stars"
+                ],
+                "type": "object",
+                "properties": {
+                    "stars": {
+                        "type": "integer",
+                        "format": "int32"
+                    },
+                    "comment": {
+                        "type": "string",
+                        "nullable": true
+                    }
+                },
+                "additionalProperties": false
+            },
+            "RolesInput": {
+                "required": [
+                    "admin",
+                    "influencer"
+                ],
+                "type": "object",
+                "properties": {
+                    "influencer": {
+                        "type": "boolean"
+                    },
+                    "admin": {
+                        "type": "boolean"
+                    }
+                },
+                "additionalProperties": false
+            },
+            "SearchResultDto": {
+                "required": [
+                    "closest",
+                    "elapsedMs",
+                    "items",
+                    "k",
+                    "page",
+                    "pageSize",
+                    "total"
+                ],
+                "type": "object",
+                "properties": {
+                    "items": {
+                        "type": "array",
+                        "items": {
+                            "$ref": "#/components/schemas/RecipeCardDto"
+                        }
+                    },
+                    "total": {
+                        "type": "integer",
+                        "format": "int32"
+                    },
+                    "page": {
+                        "type": "integer",
+                        "format": "int32"
+                    },
+                    "pageSize": {
+                        "type": "integer",
+                        "format": "int32"
+                    },
+                    "closest": {
+                        "type": "boolean"
+                    },
+                    "k": {
+                        "type": "integer",
+                        "format": "int32"
+                    },
+                    "elapsedMs": {
+                        "type": "integer",
+                        "format": "int64"
+                    }
+                },
+                "additionalProperties": false
+            },
+            "ThemeProposalInput": {
+                "required": [
+                    "influencerId",
+                    "theme"
+                ],
+                "type": "object",
+                "properties": {
+                    "influencerId": {
+                        "type": "integer",
+                        "format": "int32"
+                    },
+                    "theme": {
+                        "type": "string"
+                    }
+                },
+                "additionalProperties": false
+            },
+            "UserSummaryDto": {
+                "required": [
+                    "displayName",
+                    "id",
+                    "isDeleted",
+                    "isInfluencer",
+                    "level",
+                    "levelName"
+                ],
+                "type": "object",
+                "properties": {
+                    "id": {
+                        "type": "integer",
+                        "format": "int32"
+                    },
+                    "displayName": {
+                        "type": "string"
+                    },
+                    "level": {
+                        "type": "integer",
+                        "format": "int32"
+                    },
+                    "levelName": {
+                        "type": "string"
+                    },
+                    "isInfluencer": {
+                        "type": "boolean"
+                    },
+                    "socialLink": {
+                        "type": "string",
+                        "nullable": true
+                    },
+                    "isDeleted": {
+                        "type": "boolean"
+                    }
+                },
+                "additionalProperties": false
+            }
+        },
+        "securitySchemes": {
+            "Bearer": {
+                "type": "http",
+                "description": "Token-ul JWT primit la /api/auth/login",
+                "scheme": "bearer",
+                "bearerFormat": "JWT"
+            }
+        }
+    },
+    "security": [
+        {
+            "Bearer": []
+        }
+    ],
+    "tags": [
+        {
+            "name": "Admin"
+        },
+        {
+            "name": "Auth"
+        },
+        {
+            "name": "Challenges"
+        },
+        {
+            "name": "Collections"
+        },
+        {
+            "name": "Cooked"
+        },
+        {
+            "name": "Meta"
+        },
+        {
+            "name": "Notifications"
+        },
+        {
+            "name": "Pantry"
+        },
+        {
+            "name": "Profile"
+        },
+        {
+            "name": "Recipes"
+        },
+        {
+            "name": "Reports"
+        },
+        {
+            "name": "Search"
+        },
+        {
+            "name": "Users"
+        }
+    ]
+}

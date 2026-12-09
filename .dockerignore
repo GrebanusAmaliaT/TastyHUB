@@ -1,0 +1,12 @@
+**/bin
+**/obj
+**/node_modules
+client/dist
+client/.angular
+.pgdata
+.pgdata.log
+tools
+backups
+server/.images
+server/.mail
+.git

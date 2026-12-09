@@ -247,7 +247,7 @@ public class ChallengeService(IAppDbContext db, IClock clock, ICurrentUser curre
         if (me.Level < LevelPolicy.SousChef) throw new ForbiddenException($"Poți propune teme de la nivelul {levels.NameOf(LevelPolicy.SousChef)}.");
         var influencer = await db.Members.FirstOrDefaultAsync(u => u.Id == input.InfluencerId && u.IsInfluencer, ct)
                          ?? throw new NotFoundException("Influencerul nu există.");
-        notifications.Notify(influencer.Id, NotificationTypes.ThemeProposal, $"{me.DisplayName} îți propune tema de provocare: „{input.Theme.Trim()}”.", "/influencer");
+        notifications.Notify(influencer.Id, NotificationTypes.ThemeProposal, $"{me.DisplayName} îți propune tema de provocare: „{input.Theme.Trim()}”.", "/panou-influencer");
         await db.SaveChangesAsync(ct);
     }
 

@@ -1,0 +1,258 @@
+<div class="page narrow">
+  <h1>{{ editId() ? 'Editează rețeta' : 'Publică o rețetă' }}</h1>
+  @if (!editId()) {
+    <p class="muted intro">Rețeta apare imediat pe site. Primești puncte când alți bucătari o gătesc.</p>
+  }
+
+  @if (draftOffer(); as d) {
+    <div class="info-box draft" data-test="draft-offer">
+      <mat-icon>history</mat-icon>
+      <div class="grow">
+        <strong>Ai o ciornă nesalvată</strong>
+        <div class="small">„{{ d.about['title'] || 'Fără titlu' }}”, salvată {{ draftAge(d) }}. Vrei să continui de unde ai rămas?</div>
+      </div>
+      <div class="row">
+        <button mat-button type="button" (click)="discardDraft()" data-test="draft-discard">Renunță</button>
+        <button mat-flat-button type="button" (click)="restoreDraft()" data-test="draft-restore">Continuă</button>
+      </div>
+    </div>
+  }
+
+  @if (loading()) {
+    <div class="center"><mat-spinner diameter="40"></mat-spinner></div>
+  } @else {
+    <mat-stepper #stepper [linear]="true" orientation="vertical" class="stepper" data-test="publish-stepper">
+      <!-- ===================== 1. Despre rețetă ===================== -->
+      <mat-step [stepControl]="about" label="Despre rețetă" errorMessage="Completează câmpurile marcate">
+        <form [formGroup]="about" class="stack">
+          <mat-form-field>
+            <mat-label>Titlul rețetei</mat-label>
+            <input matInput formControlName="title" maxlength="120" data-test="recipe-title" placeholder="ex. Paste cu dovlecei și usturoi">
+            <mat-error>{{ errorOf(about.controls.title) }}</mat-error>
+          </mat-form-field>
+
+          <mat-form-field>
+            <mat-label>Descriere scurtă (opțional)</mat-label>
+            <textarea matInput formControlName="description" rows="3" maxlength="1000" data-test="recipe-description"></textarea>
+            <mat-hint align="end">{{ about.controls.description.value.length }}/1000</mat-hint>
+            <mat-error>{{ errorOf(about.controls.description) }}</mat-error>
+          </mat-form-field>
+
+          <mat-form-field>
+            <mat-label>Categorie</mat-label>
+            <mat-select formControlName="categoryId" data-test="recipe-category">
+              @for (c of metaStore.meta()?.categories ?? []; track c.id) {
+                <mat-option [value]="c.id" [attr.data-test]="'category-' + c.id">{{ c.name }}</mat-option>
+              }
+            </mat-select>
+            <mat-error>{{ errorOf(about.controls.categoryId) }}</mat-error>
+          </mat-form-field>
+
+          <div class="two">
+            <mat-form-field>
+              <mat-label>Timp de preparare</mat-label>
+              <input matInput type="number" inputmode="numeric" min="1" max="600" formControlName="prepMinutes" data-test="recipe-minutes">
+              <span matTextSuffix>min</span>
+              <mat-error>{{ errorOf(about.controls.prepMinutes) }}</mat-error>
+            </mat-form-field>
+            <mat-form-field>
+              <mat-label>Porții</mat-label>
+              <input matInput type="number" inputmode="numeric" min="1" max="20" formControlName="servings" data-test="recipe-servings">
+              <mat-error>{{ errorOf(about.controls.servings) }}</mat-error>
+            </mat-form-field>
+          </div>
+
+          <div class="toggle-field">
+            <span class="label">Dificultate</span>
+            <mat-button-toggle-group formControlName="difficulty" aria-label="Dificultate" data-test="recipe-difficulty">
+              @for (d of [1, 2, 3]; track d) { <mat-button-toggle [value]="d">{{ DIFFICULTY[d] }}</mat-button-toggle> }
+            </mat-button-toggle-group>
+            <div class="field-error">{{ about.controls.difficulty.touched ? errorOf(about.controls.difficulty) : '' }}</div>
+          </div>
+
+          <div class="toggle-field">
+            <span class="label">Cost</span>
+            <mat-button-toggle-group formControlName="costLevel" aria-label="Cost" data-test="recipe-cost">
+              @for (d of [1, 2, 3]; track d) { <mat-button-toggle [value]="d">{{ COST[d] }}</mat-button-toggle> }
+            </mat-button-toggle-group>
+            <div class="field-error">{{ about.controls.costLevel.touched ? errorOf(about.controls.costLevel) : '' }}</div>
+          </div>
+
+          <div class="actions">
+            <button mat-flat-button type="button" class="big" (click)="next(about)" data-test="step1-next">Continuă</button>
+          </div>
+        </form>
+      </mat-step>
+
+      <!-- ===================== 2. Ingrediente ===================== -->
+      <mat-step [stepControl]="ingredientsStep" label="Ingrediente" errorMessage="Verifică ingredientele">
+        <p class="muted small">
+          Alege ingredientele din dicționar (merge și fără diacritice: „rosii”, „tomate”). Marchează ca
+          <strong>opționale</strong> ingredientele fără de care rețeta iese oricum — nu contează la căutarea după cămară.
+        </p>
+        <app-ingredient-picker [allowFreeText]="true" [exclude]="usedIngredientIds()" testId="publish-ingredient-input"
+          label="Caută și adaugă un ingredient" hint="Nu îl găsești? Scrie-l și alege „Adaugă ca text liber”."
+          (picked)="addIngredient($event)" (freeText)="addFreeText($event)" />
+
+        <div class="ing-list" data-test="ingredient-rows">
+          @for (row of ingredients.controls; track row; let i = $index) {
+            <div class="ing-row" [formGroup]="row" [attr.data-test]="'ingredient-row-' + i">
+              <div class="ing-head">
+                <div class="ing-name">
+                  <strong>{{ row.controls.name.value }}</strong>
+                  @if (row.controls.ingredientId.value == null) {
+                    <span class="tag gold free" data-test="free-text-flag">text liber — va fi verificat de administrator</span>
+                  }
+                </div>
+                <button mat-icon-button type="button" (click)="removeIngredient(i)" [attr.aria-label]="'Elimină ' + row.controls.name.value"
+                        [attr.data-test]="'ingredient-remove-' + i">
+                  <mat-icon>delete</mat-icon>
+                </button>
+              </div>
+              <div class="ing-fields">
+                <mat-form-field class="qty" subscriptSizing="dynamic">
+                  <mat-label>Cantitate</mat-label>
+                  <input matInput type="number" inputmode="decimal" min="0" step="any" formControlName="quantity"
+                         [attr.data-test]="'ingredient-qty-' + i">
+                  <mat-error>{{ errorOf(row.controls.quantity) }}</mat-error>
+                </mat-form-field>
+                <mat-form-field class="unit" subscriptSizing="dynamic">
+                  <mat-label>Unitate</mat-label>
+                  <mat-select formControlName="unit" [attr.data-test]="'ingredient-unit-' + i">
+                    @for (u of units(); track u) { <mat-option [value]="u" [attr.data-test]="'unit-' + u">{{ u }}</mat-option> }
+                  </mat-select>
+                  <mat-error>{{ errorOf(row.controls.unit) }}</mat-error>
+                </mat-form-field>
+                <mat-button-toggle-group formControlName="isOptional" class="kind" aria-label="Tip ingredient"
+                                         [attr.data-test]="'ingredient-kind-' + i">
+                  <mat-button-toggle [value]="false">Principal</mat-button-toggle>
+                  <mat-button-toggle [value]="true" [attr.data-test]="'ingredient-optional-' + i">Opțional</mat-button-toggle>
+                </mat-button-toggle-group>
+              </div>
+              @if (row.controls.freeTextName.invalid) {
+                <div class="field-error">{{ errorOf(row.controls.freeTextName) }}</div>
+              }
+            </div>
+          } @empty {
+            <div class="empty small"><mat-icon>egg</mat-icon><p>Încă nu ai adăugat ingrediente.</p></div>
+          }
+        </div>
+        @if (ingredients.touched && ingredients.invalid) {
+          <div class="field-error list-error" role="alert" data-test="ingredients-error">{{ errorOf(ingredients) }}</div>
+        }
+        <p class="muted small">{{ ingredients.length }} / 40 ingrediente</p>
+
+        <div class="actions">
+          <button mat-button type="button" matStepperPrevious>Înapoi</button>
+          <button mat-flat-button type="button" class="big" (click)="next(ingredientsStep)" data-test="step2-next">Continuă</button>
+        </div>
+      </mat-step>
+
+      <!-- ===================== 3. Pași ===================== -->
+      <mat-step [stepControl]="stepsStep" label="Pași de preparare" errorMessage="Verifică pașii">
+        <p class="muted small">Scrie câte un pas pe rând. Îi poți reordona trăgând de <mat-icon inline>drag_indicator</mat-icon> sau cu săgețile.</p>
+        <div cdkDropList (cdkDropListDropped)="dropStep($event)" class="steps" data-test="step-list">
+          @for (s of steps.controls; track s; let i = $index; let last = $last; let first = $first) {
+            <div class="step-row" cdkDrag cdkDragLockAxis="y" [attr.data-test]="'step-row-' + i">
+              <div class="step-num">
+                <span class="num">{{ i + 1 }}</span>
+                <mat-icon cdkDragHandle class="handle" aria-hidden="true">drag_indicator</mat-icon>
+              </div>
+              <mat-form-field class="grow" subscriptSizing="dynamic">
+                <mat-label>Pasul {{ i + 1 }}</mat-label>
+                <textarea matInput [formControl]="s" rows="3" maxlength="1000" cdkTextareaAutosize
+                          [attr.data-test]="'step-text-' + i"></textarea>
+                <mat-error>{{ errorOf(s) }}</mat-error>
+              </mat-form-field>
+              <div class="step-tools">
+                <button mat-icon-button type="button" [disabled]="first" (click)="moveStep(i, i - 1)" aria-label="Mută pasul mai sus"
+                        [attr.data-test]="'step-up-' + i"><mat-icon>arrow_upward</mat-icon></button>
+                <button mat-icon-button type="button" [disabled]="last" (click)="moveStep(i, i + 1)" aria-label="Mută pasul mai jos"
+                        [attr.data-test]="'step-down-' + i"><mat-icon>arrow_downward</mat-icon></button>
+                <button mat-icon-button type="button" (click)="removeStep(i)" aria-label="Șterge pasul"
+                        [attr.data-test]="'step-remove-' + i"><mat-icon>delete</mat-icon></button>
+              </div>
+            </div>
+          }
+        </div>
+        @if (steps.touched && steps.invalid && errorOf(steps)) {
+          <div class="field-error list-error" role="alert">{{ errorOf(steps) }}</div>
+        }
+        <button mat-stroked-button type="button" class="big" (click)="addStep()" [disabled]="steps.length >= 30" data-test="step-add">
+          <mat-icon>add</mat-icon> Adaugă un pas
+        </button>
+
+        <div class="actions">
+          <button mat-button type="button" matStepperPrevious>Înapoi</button>
+          <button mat-flat-button type="button" class="big" (click)="next(stepsStep)" data-test="step3-next">Continuă</button>
+        </div>
+      </mat-step>
+
+      <!-- ===================== 4. Fotografie și publicare ===================== -->
+      <mat-step [stepControl]="final" label="Fotografie și publicare">
+        <div class="photo-box">
+          @if (shownPhoto(); as src) {
+            <img [src]="src" alt="Fotografia rețetei" class="preview" data-test="photo-preview">
+          } @else {
+            <div class="photo-empty"><mat-icon>add_a_photo</mat-icon><span>Fără fotografie (opțional)</span></div>
+          }
+          <div class="row">
+            <input #fileInput type="file" accept="image/jpeg,image/png" (change)="onPhoto($event)" class="file-hidden"
+                   data-test="photo-input" aria-label="Alege o fotografie">
+            <button mat-stroked-button type="button" class="big" (click)="fileInput.click()" data-test="photo-button">
+              <mat-icon>photo_camera</mat-icon> {{ shownPhoto() ? 'Schimbă fotografia' : 'Alege o fotografie' }}
+            </button>
+            @if (photo()) {
+              <button mat-button type="button" (click)="clearPhoto()">Renunță la fotografie</button>
+            } @else if (editId() && existing()?.photoUrl && !removeExistingPhoto()) {
+              <button mat-button type="button" (click)="removeExistingPhoto.set(true)" data-test="photo-remove">Șterge fotografia</button>
+            } @else if (removeExistingPhoto()) {
+              <button mat-button type="button" (click)="removeExistingPhoto.set(false)">Păstrează fotografia</button>
+            }
+          </div>
+          <p class="muted small">O singură fotografie, JPEG sau PNG, de cel mult 5 MB.</p>
+          @if (photoError()) { <div class="field-error" role="alert" data-test="photo-error">{{ photoError() }}</div> }
+        </div>
+
+        <div class="summary panel">
+          <h3>Rezumat</h3>
+          <div class="sum-title">{{ about.controls.title.value || '—' }}</div>
+          <div class="chip-list">
+            <span class="tag">{{ categoryName() }}</span>
+            @if (about.controls.prepMinutes.value) { <span class="tag">{{ minutes(+about.controls.prepMinutes.value) }}</span> }
+            <span class="tag">{{ DIFFICULTY[about.controls.difficulty.value ?? 0] }}</span>
+            <span class="tag">{{ COST[about.controls.costLevel.value ?? 0] }}</span>
+            <span class="tag">{{ about.controls.servings.value }} porții</span>
+          </div>
+          <p class="small">
+            {{ mainCount() }} ingrediente principale, {{ optionalCount() }} opționale
+            @if (freeTextCount() > 0) { · {{ freeTextCount() }} scrise liber }
+            · {{ stepCount() }} pași
+          </p>
+        </div>
+
+        <form [formGroup]="final">
+          <mat-checkbox formControlName="rightsConfirmed" data-test="rights-checkbox">
+            Confirm că sunt autorul rețetei sau că am dreptul să o public.
+          </mat-checkbox>
+          @if (final.controls.rightsConfirmed.touched && final.controls.rightsConfirmed.invalid) {
+            <div class="field-error rights-error" role="alert">{{ errorOf(final.controls.rightsConfirmed) }}</div>
+          }
+        </form>
+
+        @if (formError()) { <div class="form-error" role="alert" data-test="publish-error">{{ formError() }}</div> }
+
+        <div class="actions">
+          <button mat-button type="button" matStepperPrevious>Înapoi</button>
+          <button mat-flat-button type="button" class="big" (click)="publish()" [disabled]="saving()" data-test="publish-submit">
+            @if (saving()) { <mat-spinner diameter="20" class="inline-spin"></mat-spinner> }
+            {{ editId() ? 'Salvează modificările' : 'Publică rețeta' }}
+          </button>
+        </div>
+        @if (editId()) {
+          <p class="small"><a [routerLink]="existingLink()">Renunță și întoarce-te la rețetă</a></p>
+        }
+      </mat-step>
+    </mat-stepper>
+  }
+</div>

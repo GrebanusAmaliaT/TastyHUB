@@ -1,0 +1,138 @@
+<div class="page">
+  <h1>{{ hasIngredients() ? 'Ce pot găti?' : 'Toate rețetele' }}</h1>
+
+  <div class="panel ingredients">
+    <div class="row head">
+      <strong>Ingredientele mele</strong>
+      <span class="muted small">(din cămară — se salvează automat)</span>
+      <span class="spacer"></span>
+      @if (hasIngredients()) { <button mat-button (click)="pantry.clear()" data-test="clear-ingredients">Golește</button> }
+    </div>
+    <app-ingredient-picker label="Adaugă un ingredient" [exclude]="pantry.ids()" (picked)="addIngredient($event)" testId="search-ingredient-input" />
+    @if (hasIngredients()) {
+      <mat-chip-set>
+        @for (id of pantry.ids(); track id) {
+          <mat-chip (removed)="removeIngredient(id)">{{ name(id) }}
+            <button matChipRemove [attr.aria-label]="'Scoate ' + name(id)"><mat-icon>cancel</mat-icon></button></mat-chip>
+        }
+      </mat-chip-set>
+      <div class="k-row">
+        <label for="k-slider">Accept cel mult <strong data-test="k-value">{{ f().k }}</strong> {{ f().k === 1 ? 'ingredient lipsă' : 'ingrediente lipsă' }}</label>
+        <mat-slider min="0" max="5" step="1" discrete class="k-slider">
+          <input matSliderThumb id="k-slider" [ngModel]="f().k" (ngModelChange)="set('k', $event)" data-test="k-slider">
+        </mat-slider>
+      </div>
+    } @else {
+      <p class="muted small">Adaugă ingredientele pe care le ai ca să vezi rețetele ordonate după potrivire.</p>
+    }
+  </div>
+
+  <div class="toolbar">
+    <mat-form-field class="q" subscriptSizing="dynamic">
+      <mat-label>Caută după titlu</mat-label>
+      <mat-icon matPrefix>search</mat-icon>
+      <input matInput [ngModel]="f().q" (ngModelChange)="setQ($event)"
+             placeholder="ex.: ciorbă, clătite" data-test="title-search">
+    </mat-form-field>
+    <mat-form-field class="sort" subscriptSizing="dynamic">
+      <mat-label>Sortează după</mat-label>
+      <mat-select [value]="f().sort || (hasIngredients() ? 'match' : 'cooked')" (selectionChange)="set('sort', $event.value)" data-test="sort">
+        @for (s of sorts(); track s.v) { <mat-option [value]="s.v">{{ s.l }}</mat-option> }
+      </mat-select>
+    </mat-form-field>
+    <button mat-stroked-button class="filters-btn" (click)="filtersOpen.set(!filtersOpen())" data-test="toggle-filters">
+      <mat-icon>tune</mat-icon> Filtre @if (activeFilters()) { ({{ activeFilters() }}) }
+    </button>
+  </div>
+
+  <div class="layout">
+    <aside class="filters panel" [class.open]="filtersOpen()" aria-label="Filtre">
+      <div class="row"><strong>Filtre</strong><span class="spacer"></span>
+        @if (activeFilters()) { <button mat-button (click)="reset()">Resetează</button> }</div>
+
+      <div class="group">
+        <div class="glabel">Timp de preparare</div>
+        <mat-button-toggle-group [value]="f().maxMinutes" (change)="set('maxMinutes', $event.value)" class="wrap" hideSingleSelectionIndicator>
+          <mat-button-toggle [value]="null">Oricât</mat-button-toggle>
+          @for (t of times; track t) {
+            <mat-button-toggle [value]="t" [attr.data-test]="'time-' + t">≤ {{ t }} min</mat-button-toggle>
+          }
+        </mat-button-toggle-group>
+      </div>
+
+      <div class="group">
+        <div class="glabel">Dificultate</div>
+        <mat-chip-listbox multiple aria-label="Dificultate">
+          @for (d of [1, 2, 3]; track d) {
+            <mat-chip-option [selected]="f().difficulty.includes(d)" (click)="toggle('difficulty', d)" [attr.data-test]="'difficulty-' + d">
+              {{ ['', 'Ușoară', 'Medie', 'Dificilă'][d] }}</mat-chip-option>
+          }
+        </mat-chip-listbox>
+      </div>
+
+      <div class="group">
+        <div class="glabel">Cost</div>
+        <mat-chip-listbox multiple aria-label="Cost">
+          @for (c of [1, 2, 3]; track c) {
+            <mat-chip-option [selected]="f().cost.includes(c)" (click)="toggle('cost', c)">{{ ['', 'Ieftină', 'Medie', 'Scumpă'][c] }}</mat-chip-option>
+          }
+        </mat-chip-listbox>
+      </div>
+
+      <mat-form-field subscriptSizing="dynamic">
+        <mat-label>Categorie</mat-label>
+        <mat-select [value]="f().categoryId" (selectionChange)="set('categoryId', $event.value)" data-test="category">
+          <mat-option [value]="null">Toate categoriile</mat-option>
+          @for (c of meta.meta()?.categories ?? []; track c.id) { <mat-option [value]="c.id">{{ c.name }}</mat-option> }
+        </mat-select>
+      </mat-form-field>
+
+      <div class="group checks">
+        <mat-checkbox [checked]="f().vegetarian" (change)="set('vegetarian', $event.checked)" data-test="vegetarian">Vegetarian</mat-checkbox>
+        <mat-checkbox [checked]="f().fasting" (change)="set('fasting', $event.checked)" data-test="fasting">De post</mat-checkbox>
+      </div>
+
+      <mat-form-field subscriptSizing="dynamic">
+        <mat-label>Fără alergeni</mat-label>
+        <mat-select multiple [value]="f().allergens" (selectionChange)="set('allergens', $event.value)">
+          @for (a of meta.meta()?.allergens ?? []; track a.id) { <mat-option [value]="a.id">{{ a.name }}</mat-option> }
+        </mat-select>
+      </mat-form-field>
+      <button mat-flat-button class="close-filters" (click)="filtersOpen.set(false)">Vezi rezultatele</button>
+    </aside>
+
+    <section class="results" aria-live="polite">
+      @if (loading()) { <mat-progress-bar mode="indeterminate" /> }
+      @if (error()) { <div class="form-error">{{ error() }}</div> }
+      @if (result(); as r) {
+        @if (r.closest) {
+          <div class="info-box" data-test="closest">
+            <strong>Nu am găsit rețete cărora să le lipsească cel mult {{ r.k }} {{ r.k === 1 ? 'ingredient' : 'ingrediente' }}.</strong>
+            Iată cele mai apropiate rețete.
+            <div class="row"><a mat-stroked-button routerLink="/publica" data-test="publish-first">Publică tu prima rețetă cu aceste ingrediente</a></div>
+          </div>
+        } @else {
+          <p class="muted small summary" data-test="result-count">
+            {{ plural(r.total, 'rețetă găsită', 'rețete găsite') }}
+            @if (hasIngredients()) { · ordonate după potrivire cu cămara ta } · {{ r.elapsedMs }} ms
+          </p>
+        }
+        @if (r.items.length) {
+          <div class="card-grid">
+            @for (item of r.items; track item.id) { <app-recipe-card [recipe]="item" /> }
+          </div>
+          @if (!r.closest && r.total > r.pageSize) {
+            <mat-paginator [length]="r.total" [pageSize]="r.pageSize" [pageIndex]="r.page - 1" [hidePageSize]="true"
+                           (page)="onPage($event)" aria-label="Pagini rezultate" />
+          }
+        } @else if (!loading()) {
+          <div class="empty" data-test="no-results">
+            <mat-icon>search_off</mat-icon>
+            <p>Nicio rețetă nu se potrivește filtrelor alese.</p>
+            @if (activeFilters()) { <button mat-stroked-button (click)="reset()">Șterge filtrele</button> }
+          </div>
+        }
+      }
+    </section>
+  </div>
+</div>

@@ -54,7 +54,11 @@ builder.Services.AddAuthentication(JwtBearerDefaults.AuthenticationScheme).AddJw
 });
 builder.Services.AddAuthorization();
 
-builder.Services.AddControllers(o => o.Filters.Add<FluentValidationFilter>())
+builder.Services.AddControllers(o =>
+    {
+        o.Filters.Add<FluentValidationFilter>();
+        o.Filters.Add(new Microsoft.AspNetCore.Mvc.ProducesAttribute("application/json"));
+    })
     .ConfigureApiBehaviorOptions(o => o.InvalidModelStateResponseFactory = ctx =>
     {
         var errors = ctx.ModelState.Where(kv => kv.Value?.Errors.Count > 0)
@@ -76,7 +80,9 @@ builder.Services.AddSwaggerGen(c =>
         Description = "Token-ul JWT primit la /api/auth/login"
     });
     c.AddSecurityRequirement(doc => new OpenApiSecurityRequirement { [new OpenApiSecuritySchemeReference("Bearer", doc)] = [] });
-    c.CustomSchemaIds(t => t.FullName!.Replace("TastyHub.Application.Dtos.", "").Replace("+", "."));
+    c.CustomSchemaIds(SchemaId);
+    c.SupportNonNullableReferenceTypes();
+    c.NonNullableReferenceTypesAsRequired();
 });
 
 builder.Services.AddCors(o => o.AddDefaultPolicy(p => p
@@ -123,5 +129,9 @@ if (app.Configuration.GetValue("Seed:Enabled", true))
     await app.Services.GetRequiredService<DataSeeder>().SeedAsync();
 
 app.Run();
+
+static string SchemaId(Type t) => t.IsGenericType
+    ? t.Name[..t.Name.IndexOf('`')] + "Of" + string.Concat(t.GetGenericArguments().Select(SchemaId))
+    : t.Name;
 
 public partial class Program;
