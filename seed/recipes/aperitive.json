@@ -1,0 +1,716 @@
+[
+  {
+    "key": "oua-umplute",
+    "title": "Ouă umplute",
+    "category": "Aperitive și gustări",
+    "description": "Ouă fierte tari, umplute cu o cremă de gălbenușuri și maioneză. Un aperitiv clasic pentru orice masă.",
+    "prepMinutes": 25,
+    "difficulty": 1,
+    "cost": 1,
+    "servings": 6,
+    "ingredients": [
+      {
+        "name": "ouă",
+        "qty": 6,
+        "unit": "bucată"
+      },
+      {
+        "name": "maioneză",
+        "qty": 3,
+        "unit": "lingură"
+      },
+      {
+        "name": "muștar",
+        "qty": 1,
+        "unit": "linguriță"
+      },
+      {
+        "name": "sare",
+        "qty": 1,
+        "unit": "praf"
+      },
+      {
+        "name": "piper",
+        "qty": 1,
+        "unit": "praf"
+      },
+      {
+        "name": "mărar",
+        "qty": 1,
+        "unit": "lingură",
+        "optional": true
+      }
+    ],
+    "steps": [
+      "Fierbe ouăle 10 minute în apă clocotită, apoi răcește-le în apă rece.",
+      "Curăță ouăle și taie-le pe lung în două.",
+      "Scoate gălbenușurile și mărunțește-le cu furculița.",
+      "Amestecă gălbenușurile cu maioneza, muștarul, sare și piper.",
+      "Umple jumătățile de albuș cu crema și presară mărar deasupra."
+    ]
+  },
+  {
+    "key": "tartine-cu-zacusca",
+    "title": "Tartine cu zacuscă",
+    "category": "Aperitive și gustări",
+    "description": "Felii crocante de pâine cu zacuscă și brânză, gata în câteva minute. Gustarea ideală cu un pahar de vin.",
+    "prepMinutes": 10,
+    "difficulty": 1,
+    "cost": 1,
+    "servings": 4,
+    "ingredients": [
+      {
+        "name": "pâine",
+        "qty": 8,
+        "unit": "felie"
+      },
+      {
+        "name": "zacuscă",
+        "qty": 200,
+        "unit": "g"
+      },
+      {
+        "name": "telemea",
+        "qty": 100,
+        "unit": "g"
+      },
+      {
+        "name": "ulei",
+        "qty": 1,
+        "unit": "lingură"
+      },
+      {
+        "name": "pătrunjel",
+        "qty": 1,
+        "unit": "lingură",
+        "optional": true
+      }
+    ],
+    "steps": [
+      "Prăjește feliile de pâine într-o tigaie unsă cu puțin ulei, până devin crocante.",
+      "Întinde zacusca pe fiecare felie.",
+      "Rade sau sfărâmă telemeaua deasupra.",
+      "Presară pătrunjel tocat și servește imediat."
+    ]
+  },
+  {
+    "key": "salata-de-icre",
+    "title": "Salată de icre",
+    "category": "Aperitive și gustări",
+    "description": "Salată de icre cremoasă, emulsionată cu ulei și ceapă rasă, clasică pe masa de Paști. Se întinde pe pâine proaspătă.",
+    "prepMinutes": 15,
+    "difficulty": 2,
+    "cost": 2,
+    "servings": 6,
+    "ingredients": [
+      {
+        "name": "icre",
+        "qty": 200,
+        "unit": "g"
+      },
+      {
+        "name": "ulei",
+        "qty": 200,
+        "unit": "ml"
+      },
+      {
+        "name": "ceapă",
+        "qty": 1,
+        "unit": "bucată"
+      },
+      {
+        "name": "suc de lămâie",
+        "qty": 1,
+        "unit": "lingură"
+      },
+      {
+        "name": "pâine",
+        "qty": 2,
+        "unit": "felie"
+      },
+      {
+        "name": "măsline",
+        "qty": 50,
+        "unit": "g",
+        "optional": true
+      }
+    ],
+    "steps": [
+      "Înmoaie feliile de pâine în apă, apoi stoarce-le bine.",
+      "Pune icrele într-un bol și adaugă pâinea stoarsă și ceapa rasă mărunt.",
+      "Amestecă cu o lingură de lemn, adăugând uleiul în fir subțire, puțin câte puțin.",
+      "Continuă să bați până compoziția devine cremoasă și deschisă la culoare.",
+      "Adaugă zeama de lămâie și corectează gustul.",
+      "Servește rece, cu măsline."
+    ]
+  },
+  {
+    "key": "pateu-de-ficat-de-pui",
+    "title": "Pateu de ficat de pui",
+    "category": "Aperitive și gustări",
+    "description": "Pateu fin și cremos din ficăței de pui sotați cu ceapă, bun pe pâine prăjită. Se păstrează câteva zile la frigider.",
+    "prepMinutes": 90,
+    "difficulty": 2,
+    "cost": 1,
+    "servings": 8,
+    "ingredients": [
+      {
+        "name": "ficăței de pui",
+        "qty": 500,
+        "unit": "g"
+      },
+      {
+        "name": "ceapă",
+        "qty": 1,
+        "unit": "bucată"
+      },
+      {
+        "name": "unt",
+        "qty": 100,
+        "unit": "g"
+      },
+      {
+        "name": "sare",
+        "qty": 1,
+        "unit": "linguriță"
+      },
+      {
+        "name": "piper",
+        "qty": 1,
+        "unit": "praf"
+      },
+      {
+        "name": "nucșoară",
+        "qty": 1,
+        "unit": "praf",
+        "optional": true
+      },
+      {
+        "name": "pâine",
+        "qty": 6,
+        "unit": "felie"
+      }
+    ],
+    "steps": [
+      "Curăță ficăței de pelicule și spală-i bine.",
+      "Călește ceapa tocată în 1 lingură de unt până devine translucidă.",
+      "Adaugă ficățeii și gătește-i 8-10 minute, până nu mai sunt roz în mijloc.",
+      "Lasă amestecul să se răcorească puțin, apoi blendează-l cu restul de unt moale, sare, piper și nucșoară.",
+      "Transferă pateul într-un bol, netezește suprafața și dă la frigider cel puțin o oră.",
+      "Servește-l întins pe felii de pâine prăjită."
+    ]
+  },
+  {
+    "key": "mujdei-de-usturoi",
+    "title": "Mujdei de usturoi",
+    "category": "Aperitive și gustări",
+    "description": "Sos iute din usturoi pisat cu sare, apă și ulei, nelipsit lângă mămăligă sau cartofi copți. Se face în 5 minute.",
+    "prepMinutes": 10,
+    "difficulty": 1,
+    "cost": 1,
+    "servings": 4,
+    "ingredients": [
+      {
+        "name": "usturoi",
+        "qty": 8,
+        "unit": "cățel"
+      },
+      {
+        "name": "sare",
+        "qty": 1,
+        "unit": "linguriță"
+      },
+      {
+        "name": "apă",
+        "qty": 100,
+        "unit": "ml"
+      },
+      {
+        "name": "ulei",
+        "qty": 2,
+        "unit": "lingură"
+      },
+      {
+        "name": "pătrunjel",
+        "qty": 1,
+        "unit": "lingură",
+        "optional": true
+      }
+    ],
+    "steps": [
+      "Curăță cățeii de usturoi și pisează-i în mojar împreună cu sarea.",
+      "Adaugă treptat apa rece, amestecând continuu.",
+      "Încorporează uleiul și amestecă bine.",
+      "Adaugă pătrunjel tocat, dacă dorești, și lasă mujdeiul să stea 10 minute înainte de servire."
+    ]
+  },
+  {
+    "key": "hummus",
+    "title": "Hummus",
+    "category": "Aperitive și gustări",
+    "description": "Cremă fină din năut, tahini și lămâie, bună cu pâine sau crudități. O gustare sățioasă și de post.",
+    "prepMinutes": 15,
+    "difficulty": 1,
+    "cost": 1,
+    "servings": 6,
+    "ingredients": [
+      {
+        "name": "năut",
+        "qty": 400,
+        "unit": "g"
+      },
+      {
+        "name": "tahini",
+        "qty": 3,
+        "unit": "lingură"
+      },
+      {
+        "name": "suc de lămâie",
+        "qty": 3,
+        "unit": "lingură"
+      },
+      {
+        "name": "usturoi",
+        "qty": 1,
+        "unit": "cățel"
+      },
+      {
+        "name": "ulei de măsline",
+        "qty": 3,
+        "unit": "lingură"
+      },
+      {
+        "name": "sare",
+        "qty": 1,
+        "unit": "linguriță"
+      },
+      {
+        "name": "boia dulce",
+        "qty": 1,
+        "unit": "linguriță",
+        "optional": true
+      }
+    ],
+    "steps": [
+      "Scurge năutul fiert sau din conservă, păstrând puțin din lichid.",
+      "Pune năutul în blender cu tahini, zeama de lămâie, usturoiul și sarea.",
+      "Mixează adăugând treptat câte o lingură din lichidul de la năut, până obții o cremă fină.",
+      "Transferă în bol, fă un adânc în mijloc și toarnă uleiul de măsline.",
+      "Presară boia dulce deasupra și servește."
+    ]
+  },
+  {
+    "key": "bruschete-cu-rosii",
+    "title": "Bruschete cu roșii",
+    "category": "Aperitive și gustări",
+    "description": "Felii de baghetă prăjită cu roșii proaspete, usturoi și busuioc. Un aperitiv vesel de vară.",
+    "prepMinutes": 20,
+    "difficulty": 1,
+    "cost": 1,
+    "servings": 4,
+    "ingredients": [
+      {
+        "name": "baghetă",
+        "qty": 1,
+        "unit": "bucată"
+      },
+      {
+        "name": "roșii",
+        "qty": 4,
+        "unit": "bucată"
+      },
+      {
+        "name": "usturoi",
+        "qty": 2,
+        "unit": "cățel"
+      },
+      {
+        "name": "ulei de măsline",
+        "qty": 3,
+        "unit": "lingură"
+      },
+      {
+        "name": "busuioc",
+        "qty": 1,
+        "unit": "legătură",
+        "optional": true
+      },
+      {
+        "name": "sare",
+        "qty": 1,
+        "unit": "praf"
+      },
+      {
+        "name": "piper",
+        "qty": 1,
+        "unit": "praf"
+      }
+    ],
+    "steps": [
+      "Taie bagheta felii și prăjește-le în cuptor sau în tigaie, până se rumenesc.",
+      "Taie roșiile cubulețe și amestecă-le cu uleiul, sare și piper.",
+      "Freacă fiecare felie caldă cu un cățel de usturoi tăiat în două.",
+      "Pune roșiile peste felii.",
+      "Decorează cu frunze de busuioc și servește imediat."
+    ]
+  },
+  {
+    "key": "rulouri-de-sunca-cu-crema-de-branza",
+    "title": "Rulouri de șuncă cu cremă de brânză",
+    "category": "Aperitive și gustări",
+    "description": "Felii de șuncă rulate în jurul unei creme de brânză cu mărar. Aperitiv rece, gata rapid.",
+    "prepMinutes": 20,
+    "difficulty": 1,
+    "cost": 2,
+    "servings": 6,
+    "ingredients": [
+      {
+        "name": "șuncă",
+        "qty": 300,
+        "unit": "g"
+      },
+      {
+        "name": "cremă de brânză",
+        "qty": 200,
+        "unit": "g"
+      },
+      {
+        "name": "mărar",
+        "qty": 1,
+        "unit": "lingură"
+      },
+      {
+        "name": "usturoi",
+        "qty": 1,
+        "unit": "cățel"
+      },
+      {
+        "name": "piper",
+        "qty": 1,
+        "unit": "praf"
+      }
+    ],
+    "steps": [
+      "Amestecă crema de brânză cu mărarul tocat, usturoiul pisat și piper.",
+      "Așază feliile de șuncă pe o suprafață curată.",
+      "Întinde un strat subțire de cremă pe fiecare felie.",
+      "Rulează strâns feliile și pune-le la frigider 15 minute.",
+      "Taie rulourile în bucăți și servește-le reci."
+    ]
+  },
+  {
+    "key": "branzoaice",
+    "title": "Brânzoaice",
+    "category": "Aperitive și gustări",
+    "description": "Foi fragede de aluat cu umplutură de brânză sărată și mărar, coapte până se rumenesc. Clasic de casă.",
+    "prepMinutes": 60,
+    "difficulty": 2,
+    "cost": 1,
+    "servings": 8,
+    "ingredients": [
+      {
+        "name": "făină",
+        "qty": 400,
+        "unit": "g"
+      },
+      {
+        "name": "unt",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "name": "smântână",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "name": "telemea",
+        "qty": 300,
+        "unit": "g"
+      },
+      {
+        "name": "ouă",
+        "qty": 2,
+        "unit": "bucată"
+      },
+      {
+        "name": "mărar",
+        "qty": 1,
+        "unit": "legătură"
+      },
+      {
+        "name": "sare",
+        "qty": 1,
+        "unit": "praf"
+      }
+    ],
+    "steps": [
+      "Frământă făina cu untul moale, smântâna și un praf de sare, apoi lasă aluatul 20 de minute la rece.",
+      "Sfărâmă telemeaua și amestec-o cu un ou și mărarul tocat.",
+      "Întinde aluatul la 4 mm și taie pătrate de 8 cm.",
+      "Pune umplutura pe fiecare pătrat și închide-l în triunghi sau plic.",
+      "Așază brânzoaicele pe tavă, unge-le cu ou bătut și coace-le la 190°C timp de 25 de minute."
+    ]
+  },
+  {
+    "key": "placinta-cu-branza-in-foi",
+    "title": "Plăcintă cu brânză în foi",
+    "category": "Aperitive și gustări",
+    "description": "Plăcintă rapidă din foi subțiri cu umplutură de brânză sărată și ouă. Se coace crocantă.",
+    "prepMinutes": 60,
+    "difficulty": 2,
+    "cost": 1,
+    "servings": 8,
+    "ingredients": [
+      {
+        "name": "foi de plăcintă",
+        "qty": 500,
+        "unit": "g"
+      },
+      {
+        "name": "telemea",
+        "qty": 400,
+        "unit": "g"
+      },
+      {
+        "name": "brânză de vaci",
+        "qty": 200,
+        "unit": "g"
+      },
+      {
+        "name": "ouă",
+        "qty": 3,
+        "unit": "bucată"
+      },
+      {
+        "name": "ulei",
+        "qty": 100,
+        "unit": "ml"
+      },
+      {
+        "name": "lapte",
+        "qty": 100,
+        "unit": "ml"
+      }
+    ],
+    "steps": [
+      "Amestecă telemeaua sfărâmată cu brânza de vaci și 2 ouă.",
+      "Unge o tavă cu ulei și așază 2-3 foi, ungându-le cu ulei.",
+      "Pune puțină umplutură și acoperă cu încă o foaie, apoi repetă straturile.",
+      "Bate un ou cu laptele și toarnă peste plăcintă.",
+      "Coace la 190°C timp de 35-40 de minute, până se rumenește frumos.",
+      "Lasă plăcinta să se odihnească 10 minute înainte de a o tăia."
+    ]
+  },
+  {
+    "key": "pizza-de-casa",
+    "title": "Pizza de casă",
+    "category": "Aperitive și gustări",
+    "description": "Pizza cu blat pufos, sos de roșii și multă mozzarella. Se face acasă ușor, cu ce ai în cămară.",
+    "prepMinutes": 90,
+    "difficulty": 2,
+    "cost": 1,
+    "servings": 4,
+    "ingredients": [
+      {
+        "name": "făină",
+        "qty": 400,
+        "unit": "g"
+      },
+      {
+        "name": "apă",
+        "qty": 250,
+        "unit": "ml"
+      },
+      {
+        "name": "drojdie",
+        "qty": 10,
+        "unit": "g"
+      },
+      {
+        "name": "ulei de măsline",
+        "qty": 2,
+        "unit": "lingură"
+      },
+      {
+        "name": "sare",
+        "qty": 1,
+        "unit": "linguriță"
+      },
+      {
+        "name": "roșii din conservă",
+        "qty": 200,
+        "unit": "g"
+      },
+      {
+        "name": "mozzarella",
+        "qty": 250,
+        "unit": "g"
+      },
+      {
+        "name": "oregano",
+        "qty": 1,
+        "unit": "linguriță",
+        "optional": true
+      }
+    ],
+    "steps": [
+      "Dizolvă drojdia în apa călduță, adaugă făina, sarea și uleiul și frământă 8 minute.",
+      "Lasă aluatul la dospit 45 de minute, acoperit.",
+      "Strivește roșiile cu puțină sare și oregano pentru sos.",
+      "Întinde aluatul pe o tavă, unge-l cu sos și acoperă cu mozzarella.",
+      "Coace la 230°C timp de 12-15 minute, până brânza se rumenește."
+    ]
+  },
+  {
+    "key": "sandvisuri-calde",
+    "title": "Sandvișuri calde cu șuncă și cașcaval",
+    "category": "Aperitive și gustări",
+    "description": "Sandvișuri crocante pe exterior și cu cașcaval topit în interior, gata în 15 minute.",
+    "prepMinutes": 15,
+    "difficulty": 1,
+    "cost": 1,
+    "servings": 4,
+    "ingredients": [
+      {
+        "name": "pâine",
+        "qty": 8,
+        "unit": "felie"
+      },
+      {
+        "name": "șuncă",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "name": "cașcaval",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "name": "unt",
+        "qty": 2,
+        "unit": "lingură"
+      },
+      {
+        "name": "roșii",
+        "qty": 1,
+        "unit": "bucată",
+        "optional": true
+      }
+    ],
+    "steps": [
+      "Unge feliile de pâine cu unt pe o parte.",
+      "Așază pe patru felii, cu partea unsă în jos, șunca și cașcavalul.",
+      "Adaugă roșii feliate, dacă dorești, apoi acoperă cu feliile rămase.",
+      "Prăjește sandvișurile într-o tigaie 2-3 minute pe fiecare parte, până cașcavalul se topește.",
+      "Taie în diagonală și servește imediat."
+    ]
+  },
+  {
+    "key": "guacamole",
+    "title": "Guacamole",
+    "category": "Aperitive și gustări",
+    "description": "Cremă proaspătă de avocado cu lime, ceapă și roșii. Se servește cu chipsuri sau pâine prăjită.",
+    "prepMinutes": 15,
+    "difficulty": 1,
+    "cost": 2,
+    "servings": 4,
+    "ingredients": [
+      {
+        "name": "avocado",
+        "qty": 2,
+        "unit": "bucată"
+      },
+      {
+        "name": "lime",
+        "qty": 1,
+        "unit": "bucată"
+      },
+      {
+        "name": "ceapă roșie",
+        "qty": 0.5,
+        "unit": "bucată"
+      },
+      {
+        "name": "roșii",
+        "qty": 1,
+        "unit": "bucată"
+      },
+      {
+        "name": "sare",
+        "qty": 1,
+        "unit": "praf"
+      },
+      {
+        "name": "coriandru",
+        "qty": 1,
+        "unit": "lingură",
+        "optional": true
+      },
+      {
+        "name": "tortilla chips",
+        "qty": 100,
+        "unit": "g",
+        "optional": true
+      }
+    ],
+    "steps": [
+      "Taie avocado în jumătăți, scoate sâmburele și pune pulpa într-un bol.",
+      "Zdrobește pulpa cu furculița, lăsând câteva bucăți.",
+      "Adaugă zeama de lime și sarea.",
+      "Amestecă ceapa roșie și roșia tăiate mărunt, plus coriandrul.",
+      "Servește imediat, cu chipsuri."
+    ]
+  },
+  {
+    "key": "paine-de-casa",
+    "title": "Pâine de casă",
+    "category": "Aperitive și gustări",
+    "description": "Pâine cu crustă crocantă și miez pufos, făcută doar din făină, apă, drojdie și sare. Parfumul ei umple casa.",
+    "prepMinutes": 150,
+    "difficulty": 2,
+    "cost": 1,
+    "servings": 10,
+    "ingredients": [
+      {
+        "name": "făină",
+        "qty": 600,
+        "unit": "g"
+      },
+      {
+        "name": "apă",
+        "qty": 400,
+        "unit": "ml"
+      },
+      {
+        "name": "drojdie",
+        "qty": 10,
+        "unit": "g"
+      },
+      {
+        "name": "sare",
+        "qty": 2,
+        "unit": "linguriță"
+      },
+      {
+        "name": "zahăr",
+        "qty": 1,
+        "unit": "linguriță"
+      },
+      {
+        "name": "ulei",
+        "qty": 1,
+        "unit": "lingură"
+      }
+    ],
+    "steps": [
+      "Dizolvă drojdia și zahărul în apa călduță și lasă 10 minute.",
+      "Amestecă făina cu sarea, adaugă apa cu drojdie și uleiul și frământă 10 minute.",
+      "Lasă aluatul la dospit într-un bol uns, acoperit, 60 de minute.",
+      "Modelează aluatul într-o pâine și așază-l pe o tavă cu hârtie, apoi lasă-l 30 de minute la crescut.",
+      "Încinge cuptorul la 220°C și crestează pâinea cu un cuțit.",
+      "Coace 35-40 de minute, până sună a gol când bați în talpă, apoi răcește pe grătar."
+    ]
+  }
+]

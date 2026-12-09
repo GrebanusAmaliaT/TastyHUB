@@ -1,0 +1,1224 @@
+[
+  {
+    "key": "ciorba-de-perisoare",
+    "title": "Ciorbă de perișoare",
+    "category": "Supe și ciorbe",
+    "description": "Ciorbă acrișoară cu perișoare fragede, legume și leuștean proaspăt. Un clasic al mesei românești.",
+    "prepMinutes": 70,
+    "difficulty": 2,
+    "cost": 1,
+    "servings": 6,
+    "ingredients": [
+      {
+        "name": "carne tocată mixtă",
+        "qty": 500,
+        "unit": "g"
+      },
+      {
+        "name": "orez",
+        "qty": 3,
+        "unit": "lingură"
+      },
+      {
+        "name": "ceapă",
+        "qty": 2,
+        "unit": "bucată"
+      },
+      {
+        "name": "morcovi",
+        "qty": 2,
+        "unit": "bucată"
+      },
+      {
+        "name": "ardei gras",
+        "qty": 1,
+        "unit": "bucată"
+      },
+      {
+        "name": "cartofi",
+        "qty": 2,
+        "unit": "bucată"
+      },
+      {
+        "name": "ouă",
+        "qty": 1,
+        "unit": "bucată"
+      },
+      {
+        "name": "borș",
+        "qty": 500,
+        "unit": "ml"
+      },
+      {
+        "name": "apă",
+        "qty": 2,
+        "unit": "l"
+      },
+      {
+        "name": "sare",
+        "qty": 2,
+        "unit": "linguriță"
+      },
+      {
+        "name": "piper",
+        "qty": 1,
+        "unit": "praf"
+      },
+      {
+        "name": "leuștean",
+        "qty": 1,
+        "unit": "legătură"
+      }
+    ],
+    "steps": [
+      "Taie ceapa, morcovii, ardeiul și cartofii cubulețe mici.",
+      "Fierbe apa cu jumătate din legume într-o oală mare.",
+      "Amestecă carnea cu orezul spălat, o ceapă rasă, oul, sare și piper.",
+      "Formează perișoare mici și pune-le în oala cu apa clocotită.",
+      "Adaugă legumele rămase și fierbe 30 de minute.",
+      "Adaugă borșul și leușteanul tocat, fierbe 5 minute și rectifică sarea."
+    ]
+  },
+  {
+    "key": "ciorba-de-burta",
+    "title": "Ciorbă de burtă",
+    "category": "Supe și ciorbe",
+    "description": "Ciorbă cremoasă de burtă, cu smântână, usturoi și oțet. Rețeta clasică, servită cu ardei iute.",
+    "prepMinutes": 150,
+    "difficulty": 3,
+    "cost": 2,
+    "servings": 6,
+    "ingredients": [
+      {
+        "name": "burtă de vită",
+        "qty": 1,
+        "unit": "kg"
+      },
+      {
+        "name": "morcovi",
+        "qty": 2,
+        "unit": "bucată"
+      },
+      {
+        "name": "ceapă",
+        "qty": 1,
+        "unit": "bucată"
+      },
+      {
+        "name": "țelină",
+        "qty": 1,
+        "unit": "bucată"
+      },
+      {
+        "name": "apă",
+        "qty": 3,
+        "unit": "l"
+      },
+      {
+        "name": "smântână",
+        "qty": 300,
+        "unit": "g"
+      },
+      {
+        "name": "ouă",
+        "qty": 2,
+        "unit": "bucată"
+      },
+      {
+        "name": "usturoi",
+        "qty": 5,
+        "unit": "cățel"
+      },
+      {
+        "name": "oțet",
+        "qty": 3,
+        "unit": "lingură"
+      },
+      {
+        "name": "sare",
+        "qty": 2,
+        "unit": "linguriță"
+      },
+      {
+        "name": "ardei iute",
+        "qty": 1,
+        "unit": "bucată",
+        "optional": true
+      }
+    ],
+    "steps": [
+      "Spală bine burta și fierbe-o 1 oră în apă cu sare; scurge și taie-o fâșii subțiri.",
+      "Fierbe din nou burta cu morcovii, ceapa și țelina în 3 litri de apă, încă 1 oră, până se înmoaie.",
+      "Scoate legumele și taie morcovii cubulețe, apoi pune-i înapoi în oală.",
+      "Amestecă smântâna cu gălbenușurile și puțină zeamă fierbinte pentru a tempera.",
+      "Toarnă amestecul în oală, amestecând, și fierbe 5 minute fără clocot puternic.",
+      "Adaugă usturoiul pisat cu oțet și servește cu ardei iute."
+    ]
+  },
+  {
+    "key": "ciorba-radauteana",
+    "title": "Ciorbă rădăuțeană",
+    "category": "Supe și ciorbe",
+    "description": "Ciorbă de pui cu smântână și usturoi, specialitate din Bucovina. Cremoasă și ușor acrișoară.",
+    "prepMinutes": 75,
+    "difficulty": 2,
+    "cost": 2,
+    "servings": 6,
+    "ingredients": [
+      {
+        "name": "piept de pui",
+        "qty": 600,
+        "unit": "g"
+      },
+      {
+        "name": "morcovi",
+        "qty": 2,
+        "unit": "bucată"
+      },
+      {
+        "name": "ceapă",
+        "qty": 1,
+        "unit": "bucată"
+      },
+      {
+        "name": "țelină",
+        "qty": 1,
+        "unit": "bucată"
+      },
+      {
+        "name": "apă",
+        "qty": 2.5,
+        "unit": "l"
+      },
+      {
+        "name": "smântână",
+        "qty": 250,
+        "unit": "g"
+      },
+      {
+        "name": "gălbenușuri",
+        "qty": 2,
+        "unit": "bucată"
+      },
+      {
+        "name": "usturoi",
+        "qty": 4,
+        "unit": "cățel"
+      },
+      {
+        "name": "oțet",
+        "qty": 2,
+        "unit": "lingură"
+      },
+      {
+        "name": "sare",
+        "qty": 2,
+        "unit": "linguriță"
+      },
+      {
+        "name": "pătrunjel",
+        "qty": 1,
+        "unit": "legătură",
+        "optional": true
+      }
+    ],
+    "steps": [
+      "Pune puiul la fiert în apă rece cu ceapa, morcovii și țelina întregi.",
+      "Fierbe 40 de minute, spumând, până se înmoaie carnea.",
+      "Scoate puiul și legumele, desfă carnea fire și taie legumele cubulețe.",
+      "Pune carnea și legumele înapoi în supă.",
+      "Amestecă smântâna cu gălbenușurile și puțină supă caldă, apoi adaugă în oală.",
+      "Adaugă usturoiul pisat, oțetul și sarea, fierbe 3 minute și servește cu pătrunjel."
+    ]
+  },
+  {
+    "key": "ciorba-de-fasole-cu-afumatura",
+    "title": "Ciorbă de fasole cu afumătură",
+    "category": "Supe și ciorbe",
+    "description": "Ciorbă consistentă de fasole albă, cu afumătură aromată, ideală iarna.",
+    "prepMinutes": 150,
+    "difficulty": 2,
+    "cost": 1,
+    "servings": 6,
+    "ingredients": [
+      {
+        "name": "fasole albă",
+        "qty": 400,
+        "unit": "g"
+      },
+      {
+        "name": "afumătură",
+        "qty": 400,
+        "unit": "g"
+      },
+      {
+        "name": "ceapă",
+        "qty": 1,
+        "unit": "bucată"
+      },
+      {
+        "name": "morcovi",
+        "qty": 1,
+        "unit": "bucată"
+      },
+      {
+        "name": "roșii",
+        "qty": 2,
+        "unit": "bucată"
+      },
+      {
+        "name": "apă",
+        "qty": 2.5,
+        "unit": "l"
+      },
+      {
+        "name": "oțet",
+        "qty": 2,
+        "unit": "lingură"
+      },
+      {
+        "name": "sare",
+        "qty": 2,
+        "unit": "linguriță"
+      },
+      {
+        "name": "boia dulce",
+        "qty": 1,
+        "unit": "linguriță"
+      },
+      {
+        "name": "leuștean",
+        "qty": 1,
+        "unit": "legătură",
+        "optional": true
+      }
+    ],
+    "steps": [
+      "Pune fasolea la înmuiat în apă rece de seara.",
+      "Fierbe fasolea 10 minute, aruncă apa și pune-o la fiert în apă proaspătă cu afumătura.",
+      "Adaugă ceapa și morcovii tăiați mărunt și fierbe 1 oră.",
+      "Adaugă roșiile tăiate și boiaua și fierbe încă 30 de minute, până fasolea e moale.",
+      "Scoate afumătura, taie-o bucăți și pune-o înapoi.",
+      "Adaugă oțetul, sarea și leușteanul și servește fierbinte."
+    ]
+  },
+  {
+    "key": "supa-crema-de-dovleac",
+    "title": "Supă cremă de dovleac",
+    "category": "Supe și ciorbe",
+    "description": "Supă cremă catifelată de dovleac, cu un strop de smântână și semințe prăjite.",
+    "prepMinutes": 45,
+    "difficulty": 1,
+    "cost": 1,
+    "servings": 4,
+    "ingredients": [
+      {
+        "name": "dovleac",
+        "qty": 800,
+        "unit": "g"
+      },
+      {
+        "name": "ceapă",
+        "qty": 1,
+        "unit": "bucată"
+      },
+      {
+        "name": "usturoi",
+        "qty": 2,
+        "unit": "cățel"
+      },
+      {
+        "name": "apă",
+        "qty": 800,
+        "unit": "ml"
+      },
+      {
+        "name": "unt",
+        "qty": 1,
+        "unit": "lingură"
+      },
+      {
+        "name": "sare",
+        "qty": 1,
+        "unit": "linguriță"
+      },
+      {
+        "name": "piper",
+        "qty": 1,
+        "unit": "praf"
+      },
+      {
+        "name": "smântână",
+        "qty": 3,
+        "unit": "lingură",
+        "optional": true
+      },
+      {
+        "name": "semințe de dovleac",
+        "qty": 1,
+        "unit": "lingură",
+        "optional": true
+      }
+    ],
+    "steps": [
+      "Curăță dovleacul și taie-l cuburi, iar ceapa feliată.",
+      "Topește untul într-o oală și călește ceapa cu usturoiul 3 minute.",
+      "Adaugă dovleacul, apa, sarea și fierbe 20 de minute, până se înmoaie.",
+      "Mixează supa cu blenderul până devine cremoasă.",
+      "Rectifică sarea și piperul.",
+      "Servește cu smântână și semințe de dovleac."
+    ]
+  },
+  {
+    "key": "supa-de-pui-cu-taitei",
+    "title": "Supă de pui cu tăiței",
+    "category": "Supe și ciorbe",
+    "description": "Supă limpede de pui cu legume și tăiței fini, reconfortantă ca la bunica.",
+    "prepMinutes": 75,
+    "difficulty": 1,
+    "cost": 1,
+    "servings": 6,
+    "ingredients": [
+      {
+        "name": "pulpe de pui",
+        "qty": 700,
+        "unit": "g"
+      },
+      {
+        "name": "morcovi",
+        "qty": 2,
+        "unit": "bucată"
+      },
+      {
+        "name": "pătrunjel rădăcină",
+        "qty": 1,
+        "unit": "bucată"
+      },
+      {
+        "name": "ceapă",
+        "qty": 1,
+        "unit": "bucată"
+      },
+      {
+        "name": "tăiței",
+        "qty": 100,
+        "unit": "g"
+      },
+      {
+        "name": "apă",
+        "qty": 2.5,
+        "unit": "l"
+      },
+      {
+        "name": "sare",
+        "qty": 2,
+        "unit": "linguriță"
+      },
+      {
+        "name": "pătrunjel",
+        "qty": 1,
+        "unit": "legătură",
+        "optional": true
+      }
+    ],
+    "steps": [
+      "Pune pulpele de pui în apă rece și adu la fierbere, spumând.",
+      "Adaugă ceapa, morcovii și pătrunjelul rădăcină întregi și sarea.",
+      "Fierbe la foc mic 45 de minute.",
+      "Scoate puiul și legumele; taie morcovii rondele și desprinde carnea de pe oase.",
+      "Fierbe tăițeii în supa strecurată, 5-6 minute.",
+      "Pune carnea și morcovii înapoi și servește cu pătrunjel."
+    ]
+  },
+  {
+    "key": "bors-de-legume",
+    "title": "Borș de legume",
+    "category": "Supe și ciorbe",
+    "description": "Borș ușor, acrișor, cu legume de sezon și leuștean. O alternativă fără carne la ciorbă.",
+    "prepMinutes": 50,
+    "difficulty": 1,
+    "cost": 1,
+    "servings": 6,
+    "ingredients": [
+      {
+        "name": "cartofi",
+        "qty": 3,
+        "unit": "bucată"
+      },
+      {
+        "name": "morcovi",
+        "qty": 2,
+        "unit": "bucată"
+      },
+      {
+        "name": "ceapă",
+        "qty": 1,
+        "unit": "bucată"
+      },
+      {
+        "name": "ardei gras",
+        "qty": 1,
+        "unit": "bucată"
+      },
+      {
+        "name": "roșii",
+        "qty": 2,
+        "unit": "bucată"
+      },
+      {
+        "name": "borș",
+        "qty": 500,
+        "unit": "ml"
+      },
+      {
+        "name": "apă",
+        "qty": 2,
+        "unit": "l"
+      },
+      {
+        "name": "sare",
+        "qty": 2,
+        "unit": "linguriță"
+      },
+      {
+        "name": "leuștean",
+        "qty": 1,
+        "unit": "legătură"
+      }
+    ],
+    "steps": [
+      "Taie toate legumele cubulețe.",
+      "Fierbe apa într-o oală și adaugă ceapa, morcovii și ardeiul.",
+      "După 10 minute adaugă cartofii și fierbe 10 minute.",
+      "Adaugă roșiile și fierbe încă 5 minute.",
+      "Toarnă borșul, sare și fierbe 5 minute.",
+      "Adaugă leușteanul tocat și mai ține 2 minute pe foc."
+    ]
+  },
+  {
+    "key": "ciorba-de-vacuta",
+    "title": "Ciorbă de văcuță",
+    "category": "Supe și ciorbe",
+    "description": "Ciorbă de vită cu legume și oase, acrită cu borș, aromată cu leuștean.",
+    "prepMinutes": 120,
+    "difficulty": 2,
+    "cost": 2,
+    "servings": 6,
+    "ingredients": [
+      {
+        "name": "carne de vită",
+        "qty": 600,
+        "unit": "g"
+      },
+      {
+        "name": "morcovi",
+        "qty": 2,
+        "unit": "bucată"
+      },
+      {
+        "name": "ceapă",
+        "qty": 1,
+        "unit": "bucată"
+      },
+      {
+        "name": "țelină",
+        "qty": 1,
+        "unit": "bucată"
+      },
+      {
+        "name": "ardei gras",
+        "qty": 1,
+        "unit": "bucată"
+      },
+      {
+        "name": "cartofi",
+        "qty": 2,
+        "unit": "bucată"
+      },
+      {
+        "name": "roșii",
+        "qty": 2,
+        "unit": "bucată"
+      },
+      {
+        "name": "borș",
+        "qty": 500,
+        "unit": "ml"
+      },
+      {
+        "name": "apă",
+        "qty": 3,
+        "unit": "l"
+      },
+      {
+        "name": "sare",
+        "qty": 2,
+        "unit": "linguriță"
+      },
+      {
+        "name": "leuștean",
+        "qty": 1,
+        "unit": "legătură"
+      }
+    ],
+    "steps": [
+      "Taie carnea bucăți și pune-o la fiert în apă rece, spumând.",
+      "Fierbe 1 oră la foc mic.",
+      "Taie legumele cubulețe și adaugă-le, mai puțin cartofii, în oală.",
+      "Fierbe 20 de minute, apoi adaugă cartofii și roșiile.",
+      "Mai fierbe 20 de minute, până carnea e fragedă.",
+      "Adaugă borșul, sarea și leușteanul tocat și fierbe 5 minute."
+    ]
+  },
+  {
+    "key": "ciorba-de-legume-cu-smantana",
+    "title": "Ciorbă de legume cu smântână",
+    "category": "Supe și ciorbe",
+    "description": "Ciorbă simplă de legume proaspete, cu smântână la servire. Ușoară și plină de gust.",
+    "prepMinutes": 45,
+    "difficulty": 1,
+    "cost": 1,
+    "servings": 4,
+    "ingredients": [
+      {
+        "name": "morcovi",
+        "qty": 2,
+        "unit": "bucată"
+      },
+      {
+        "name": "cartofi",
+        "qty": 2,
+        "unit": "bucată"
+      },
+      {
+        "name": "ceapă",
+        "qty": 1,
+        "unit": "bucată"
+      },
+      {
+        "name": "conopidă",
+        "qty": 200,
+        "unit": "g"
+      },
+      {
+        "name": "mazăre",
+        "qty": 100,
+        "unit": "g"
+      },
+      {
+        "name": "apă",
+        "qty": 1.5,
+        "unit": "l"
+      },
+      {
+        "name": "borș",
+        "qty": 250,
+        "unit": "ml"
+      },
+      {
+        "name": "sare",
+        "qty": 2,
+        "unit": "linguriță"
+      },
+      {
+        "name": "smântână",
+        "qty": 100,
+        "unit": "g",
+        "optional": true
+      },
+      {
+        "name": "pătrunjel",
+        "qty": 1,
+        "unit": "legătură",
+        "optional": true
+      }
+    ],
+    "steps": [
+      "Taie legumele bucăți mici.",
+      "Pune ceapa, morcovii și cartofii la fiert în apă clocotită.",
+      "După 10 minute adaugă conopida și mazărea.",
+      "Fierbe 10 minute, până legumele sunt moi.",
+      "Adaugă borșul și sarea și fierbe 3 minute.",
+      "Servește cu smântână și pătrunjel tocat."
+    ]
+  },
+  {
+    "key": "supa-de-rosii-cu-orez",
+    "title": "Supă de roșii cu orez",
+    "category": "Supe și ciorbe",
+    "description": "Supă acrișoară de roșii cu orez, ușoară și gustoasă, gata repede.",
+    "prepMinutes": 35,
+    "difficulty": 1,
+    "cost": 1,
+    "servings": 4,
+    "ingredients": [
+      {
+        "name": "roșii",
+        "qty": 600,
+        "unit": "g"
+      },
+      {
+        "name": "orez",
+        "qty": 3,
+        "unit": "lingură"
+      },
+      {
+        "name": "ceapă",
+        "qty": 1,
+        "unit": "bucată"
+      },
+      {
+        "name": "morcovi",
+        "qty": 1,
+        "unit": "bucată"
+      },
+      {
+        "name": "apă",
+        "qty": 1,
+        "unit": "l"
+      },
+      {
+        "name": "ulei",
+        "qty": 2,
+        "unit": "lingură"
+      },
+      {
+        "name": "zahăr",
+        "qty": 1,
+        "unit": "linguriță"
+      },
+      {
+        "name": "sare",
+        "qty": 1,
+        "unit": "linguriță"
+      },
+      {
+        "name": "busuioc",
+        "qty": 1,
+        "unit": "lingură",
+        "optional": true
+      }
+    ],
+    "steps": [
+      "Taie ceapa și morcovul mărunt și caleste-le în ulei 5 minute.",
+      "Adaugă roșiile tăiate cuburi și călește încă 5 minute.",
+      "Toarnă apa, adaugă orezul spălat, sarea și zahărul.",
+      "Fierbe 15 minute, până orezul este moale.",
+      "Rectifică gustul și servește cu busuioc."
+    ]
+  },
+  {
+    "key": "ciorba-de-cartofi",
+    "title": "Ciorbă de cartofi cu afumătură",
+    "category": "Supe și ciorbe",
+    "description": "Ciorbă acrișoară de cartofi cu afumătură, simplă și foarte sățioasă.",
+    "prepMinutes": 50,
+    "difficulty": 1,
+    "cost": 1,
+    "servings": 5,
+    "ingredients": [
+      {
+        "name": "cartofi",
+        "qty": 4,
+        "unit": "bucată"
+      },
+      {
+        "name": "afumătură",
+        "qty": 250,
+        "unit": "g"
+      },
+      {
+        "name": "ceapă",
+        "qty": 1,
+        "unit": "bucată"
+      },
+      {
+        "name": "morcovi",
+        "qty": 1,
+        "unit": "bucată"
+      },
+      {
+        "name": "apă",
+        "qty": 2,
+        "unit": "l"
+      },
+      {
+        "name": "borș",
+        "qty": 400,
+        "unit": "ml"
+      },
+      {
+        "name": "sare",
+        "qty": 1,
+        "unit": "linguriță"
+      },
+      {
+        "name": "leuștean",
+        "qty": 1,
+        "unit": "legătură",
+        "optional": true
+      }
+    ],
+    "steps": [
+      "Fierbe afumătura în apă 15 minute.",
+      "Adaugă ceapa și morcovul tăiate mărunt.",
+      "Pune cartofii cuburi și fierbe 20 de minute.",
+      "Adaugă borșul și sarea, după gust.",
+      "Fierbe 5 minute și adaugă leușteanul tocat."
+    ]
+  },
+  {
+    "key": "ciorba-de-loboda",
+    "title": "Ciorbă de lobodă",
+    "category": "Supe și ciorbe",
+    "description": "Ciorbă primăvăratică de lobodă cu orez, acrită cu borș și bătută cu ou.",
+    "prepMinutes": 40,
+    "difficulty": 1,
+    "cost": 1,
+    "servings": 4,
+    "ingredients": [
+      {
+        "name": "lobodă",
+        "qty": 500,
+        "unit": "g"
+      },
+      {
+        "name": "orez",
+        "qty": 3,
+        "unit": "lingură"
+      },
+      {
+        "name": "ceapă",
+        "qty": 1,
+        "unit": "bucată"
+      },
+      {
+        "name": "morcovi",
+        "qty": 1,
+        "unit": "bucată"
+      },
+      {
+        "name": "apă",
+        "qty": 1.5,
+        "unit": "l"
+      },
+      {
+        "name": "borș",
+        "qty": 300,
+        "unit": "ml"
+      },
+      {
+        "name": "sare",
+        "qty": 1,
+        "unit": "linguriță"
+      },
+      {
+        "name": "ouă",
+        "qty": 1,
+        "unit": "bucată",
+        "optional": true
+      }
+    ],
+    "steps": [
+      "Spală și toacă loboda.",
+      "Fierbe ceapa și morcovul mărunțite în apă 10 minute, apoi adaugă orezul.",
+      "După 10 minute, adaugă loboda și fierbe 10 minute.",
+      "Toarnă borșul și sarea și fierbe 3 minute.",
+      "Bate oul și toarnă-l în subțire în ciorbă, amestecând, apoi servește."
+    ]
+  },
+  {
+    "key": "supa-crema-de-ciuperci",
+    "title": "Supă cremă de ciuperci",
+    "category": "Supe și ciorbe",
+    "description": "Supă cremă fină de ciuperci champignon, cu smântână și piper proaspăt.",
+    "prepMinutes": 35,
+    "difficulty": 1,
+    "cost": 2,
+    "servings": 4,
+    "ingredients": [
+      {
+        "name": "ciuperci champignon",
+        "qty": 400,
+        "unit": "g"
+      },
+      {
+        "name": "ceapă",
+        "qty": 1,
+        "unit": "bucată"
+      },
+      {
+        "name": "usturoi",
+        "qty": 2,
+        "unit": "cățel"
+      },
+      {
+        "name": "unt",
+        "qty": 2,
+        "unit": "lingură"
+      },
+      {
+        "name": "făină",
+        "qty": 1,
+        "unit": "lingură"
+      },
+      {
+        "name": "apă",
+        "qty": 700,
+        "unit": "ml"
+      },
+      {
+        "name": "smântână pentru gătit",
+        "qty": 150,
+        "unit": "ml"
+      },
+      {
+        "name": "sare",
+        "qty": 1,
+        "unit": "linguriță"
+      },
+      {
+        "name": "piper",
+        "qty": 1,
+        "unit": "praf"
+      }
+    ],
+    "steps": [
+      "Taie ciupercile felii și ceapa mărunt.",
+      "Topește untul și călește ceapa cu usturoiul 3 minute.",
+      "Adaugă ciupercile și gătește 8 minute, până scade lichidul.",
+      "Presară făina, amestecă 1 minut și toarnă apa.",
+      "Fierbe 10 minute, apoi mixează cu blenderul.",
+      "Adaugă smântâna, sarea și piperul și încălzește fără să fiarbă."
+    ]
+  },
+  {
+    "key": "ciorba-de-pui-a-la-grec",
+    "title": "Ciorbă de pui a la grec",
+    "category": "Supe și ciorbe",
+    "description": "Ciorbă de pui cu orez, cremoasă și parfumată cu lămâie. Gust fin și reconfortant.",
+    "prepMinutes": 60,
+    "difficulty": 2,
+    "cost": 2,
+    "servings": 5,
+    "ingredients": [
+      {
+        "name": "piept de pui",
+        "qty": 500,
+        "unit": "g"
+      },
+      {
+        "name": "orez",
+        "qty": 4,
+        "unit": "lingură"
+      },
+      {
+        "name": "ceapă",
+        "qty": 1,
+        "unit": "bucată"
+      },
+      {
+        "name": "morcovi",
+        "qty": 1,
+        "unit": "bucată"
+      },
+      {
+        "name": "ouă",
+        "qty": 2,
+        "unit": "bucată"
+      },
+      {
+        "name": "lămâie",
+        "qty": 1,
+        "unit": "bucată"
+      },
+      {
+        "name": "apă",
+        "qty": 2,
+        "unit": "l"
+      },
+      {
+        "name": "sare",
+        "qty": 2,
+        "unit": "linguriță"
+      }
+    ],
+    "steps": [
+      "Fierbe puiul în apă cu ceapa și morcovul 30 de minute.",
+      "Scoate carnea, taie-o cubulețe, apoi adaugă orezul în supă.",
+      "Fierbe orezul 15 minute și pune carnea înapoi.",
+      "Bate ouăle cu zeama de la lămâie.",
+      "Adaugă puțină supă fierbinte în ouă, amestecând, apoi toarnă în oală.",
+      "Servește fără să mai fierbi, ca ouăle să rămână cremoase."
+    ]
+  },
+  {
+    "key": "ciorba-taraneasca-de-cartofi-si-pui",
+    "title": "Ciorbă țărănească de cartofi și pui",
+    "category": "Supe și ciorbe",
+    "description": "Ciorbă țărănească cu pulpe de pui, cartofi și legume, acrită cu borș.",
+    "prepMinutes": 70,
+    "difficulty": 1,
+    "cost": 1,
+    "servings": 6,
+    "ingredients": [
+      {
+        "name": "pulpe de pui",
+        "qty": 600,
+        "unit": "g"
+      },
+      {
+        "name": "cartofi",
+        "qty": 3,
+        "unit": "bucată"
+      },
+      {
+        "name": "morcovi",
+        "qty": 2,
+        "unit": "bucată"
+      },
+      {
+        "name": "ceapă",
+        "qty": 1,
+        "unit": "bucată"
+      },
+      {
+        "name": "ardei gras",
+        "qty": 1,
+        "unit": "bucată"
+      },
+      {
+        "name": "borș",
+        "qty": 400,
+        "unit": "ml"
+      },
+      {
+        "name": "apă",
+        "qty": 2.5,
+        "unit": "l"
+      },
+      {
+        "name": "sare",
+        "qty": 2,
+        "unit": "linguriță"
+      },
+      {
+        "name": "leuștean",
+        "qty": 1,
+        "unit": "legătură"
+      }
+    ],
+    "steps": [
+      "Fierbe pulpele de pui în apă cu ceapa tăiată, spumând.",
+      "După 20 de minute adaugă morcovii și ardeiul tăiați cuburi.",
+      "Adaugă cartofii și fierbe 20 de minute.",
+      "Toarnă borșul și sarea și mai fierbe 5 minute.",
+      "Scoate carnea, desprinde-o de pe os și pune-o înapoi.",
+      "Adaugă leușteanul tocat și servește."
+    ]
+  },
+  {
+    "key": "supa-crema-de-linte",
+    "title": "Supă cremă de linte roșie",
+    "category": "Supe și ciorbe",
+    "description": "Supă cremoasă de linte roșie cu morcov și chimion, bogată în proteine.",
+    "prepMinutes": 35,
+    "difficulty": 1,
+    "cost": 1,
+    "servings": 4,
+    "ingredients": [
+      {
+        "name": "linte roșie",
+        "qty": 200,
+        "unit": "g"
+      },
+      {
+        "name": "morcovi",
+        "qty": 2,
+        "unit": "bucată"
+      },
+      {
+        "name": "ceapă",
+        "qty": 1,
+        "unit": "bucată"
+      },
+      {
+        "name": "usturoi",
+        "qty": 2,
+        "unit": "cățel"
+      },
+      {
+        "name": "apă",
+        "qty": 1,
+        "unit": "l"
+      },
+      {
+        "name": "ulei",
+        "qty": 2,
+        "unit": "lingură"
+      },
+      {
+        "name": "chimion",
+        "qty": 1,
+        "unit": "linguriță"
+      },
+      {
+        "name": "sare",
+        "qty": 1,
+        "unit": "linguriță"
+      },
+      {
+        "name": "lămâie",
+        "qty": 0.5,
+        "unit": "bucată",
+        "optional": true
+      }
+    ],
+    "steps": [
+      "Taie ceapa și morcovii mărunt.",
+      "Încălzește uleiul și călește ceapa, morcovii și usturoiul 5 minute.",
+      "Adaugă chimionul, linte spălată și apa.",
+      "Fierbe 20 de minute, până lintea este moale.",
+      "Mixează supa cu blenderul și adaugă sarea.",
+      "Servește cu câteva picături de lămâie."
+    ]
+  },
+  {
+    "key": "ciorba-de-varza",
+    "title": "Ciorbă de varză murată cu carne",
+    "category": "Supe și ciorbe",
+    "description": "Ciorbă de varză murată cu carne de porc, aromată cu mărar și boia.",
+    "prepMinutes": 120,
+    "difficulty": 2,
+    "cost": 1,
+    "servings": 6,
+    "ingredients": [
+      {
+        "name": "carne de porc",
+        "qty": 500,
+        "unit": "g"
+      },
+      {
+        "name": "varză murată",
+        "qty": 500,
+        "unit": "g"
+      },
+      {
+        "name": "ceapă",
+        "qty": 1,
+        "unit": "bucată"
+      },
+      {
+        "name": "morcovi",
+        "qty": 1,
+        "unit": "bucată"
+      },
+      {
+        "name": "orez",
+        "qty": 2,
+        "unit": "lingură"
+      },
+      {
+        "name": "apă",
+        "qty": 2.5,
+        "unit": "l"
+      },
+      {
+        "name": "boia dulce",
+        "qty": 1,
+        "unit": "linguriță"
+      },
+      {
+        "name": "sare",
+        "qty": 1,
+        "unit": "linguriță"
+      },
+      {
+        "name": "mărar",
+        "qty": 1,
+        "unit": "legătură",
+        "optional": true
+      },
+      {
+        "name": "smântână",
+        "qty": 100,
+        "unit": "g",
+        "optional": true
+      }
+    ],
+    "steps": [
+      "Taie carnea bucăți și fierbe-o în apă 40 de minute, spumând.",
+      "Adaugă ceapa și morcovul tăiate mărunt.",
+      "Adaugă varza murată scursă și orezul.",
+      "Fierbe 40 de minute la foc mic, până carnea e moale.",
+      "Adaugă boiaua și sare dacă e nevoie.",
+      "Servește cu mărar tocat și smântână."
+    ]
+  },
+  {
+    "key": "supa-crema-de-broccoli",
+    "title": "Supă cremă de broccoli",
+    "category": "Supe și ciorbe",
+    "description": "Supă cremă verde de broccoli cu cartof, ușoară și rapidă.",
+    "prepMinutes": 30,
+    "difficulty": 1,
+    "cost": 1,
+    "servings": 4,
+    "ingredients": [
+      {
+        "name": "broccoli",
+        "qty": 400,
+        "unit": "g"
+      },
+      {
+        "name": "cartofi",
+        "qty": 1,
+        "unit": "bucată"
+      },
+      {
+        "name": "ceapă",
+        "qty": 1,
+        "unit": "bucată"
+      },
+      {
+        "name": "usturoi",
+        "qty": 1,
+        "unit": "cățel"
+      },
+      {
+        "name": "apă",
+        "qty": 700,
+        "unit": "ml"
+      },
+      {
+        "name": "unt",
+        "qty": 1,
+        "unit": "lingură"
+      },
+      {
+        "name": "sare",
+        "qty": 1,
+        "unit": "linguriță"
+      },
+      {
+        "name": "piper",
+        "qty": 1,
+        "unit": "praf"
+      },
+      {
+        "name": "smântână",
+        "qty": 3,
+        "unit": "lingură",
+        "optional": true
+      }
+    ],
+    "steps": [
+      "Împarte broccoli în buchete, taie cartoful cuburi și ceapa mărunt.",
+      "Topește untul și călește ceapa și usturoiul 3 minute.",
+      "Adaugă cartoful, broccoli, apa și sarea.",
+      "Fierbe 15 minute, până legumele sunt moi.",
+      "Mixează cu blenderul până e cremoasă și piperează.",
+      "Servește cu smântână."
+    ]
+  }
+]

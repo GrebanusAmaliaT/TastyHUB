@@ -1,0 +1,855 @@
+[
+  {
+    "key": "salata-de-boeuf",
+    "title": "Salată de boeuf",
+    "category": "Salate",
+    "description": "Salata de sărbătoare cu legume fierte, pui și murături, legate cu maioneză. Nu lipsește de la masa de Crăciun sau de Paște.",
+    "prepMinutes": 90,
+    "difficulty": 2,
+    "cost": 2,
+    "servings": 8,
+    "ingredients": [
+      {
+        "name": "cartofi",
+        "qty": 600,
+        "unit": "g"
+      },
+      {
+        "name": "morcovi",
+        "qty": 3,
+        "unit": "bucată"
+      },
+      {
+        "name": "pătrunjel rădăcină",
+        "qty": 1,
+        "unit": "bucată"
+      },
+      {
+        "name": "mazăre din conservă",
+        "qty": 200,
+        "unit": "g"
+      },
+      {
+        "name": "castraveți murați",
+        "qty": 200,
+        "unit": "g"
+      },
+      {
+        "name": "piept de pui",
+        "qty": 400,
+        "unit": "g"
+      },
+      {
+        "name": "ouă",
+        "qty": 3,
+        "unit": "bucată"
+      },
+      {
+        "name": "maioneză",
+        "qty": 250,
+        "unit": "g"
+      },
+      {
+        "name": "muștar",
+        "qty": 1,
+        "unit": "linguriță"
+      },
+      {
+        "name": "sare",
+        "qty": 1,
+        "unit": "praf"
+      },
+      {
+        "name": "piper",
+        "qty": 1,
+        "unit": "praf"
+      }
+    ],
+    "steps": [
+      "Fierbe separat cartofii, morcovii și pătrunjelul în coajă, apoi lasă-le să se răcească.",
+      "Fierbe pieptul de pui în apă cu sare, apoi răcește-l.",
+      "Fierbe ouăle tari 10 minute.",
+      "Curăță legumele și taie-le cubulețe, la fel pieptul, ouăle și murăturile.",
+      "Amestecă totul cu mazărea scursă.",
+      "Adaugă maioneza, muștarul, sare și piper și amestecă ușor.",
+      "Răcește salata cel puțin 1 oră înainte de servire."
+    ]
+  },
+  {
+    "key": "salata-de-vinete",
+    "title": "Salată de vinete",
+    "category": "Salate",
+    "description": "Salată de vinete coapte pe jar, cu ceapă și ulei, o rețetă tradițională fără maioneză. Se servește cu pâine și roșii.",
+    "prepMinutes": 50,
+    "difficulty": 1,
+    "cost": 1,
+    "servings": 4,
+    "ingredients": [
+      {
+        "name": "vinete",
+        "qty": 1.0,
+        "unit": "kg"
+      },
+      {
+        "name": "ceapă",
+        "qty": 1,
+        "unit": "bucată"
+      },
+      {
+        "name": "ulei",
+        "qty": 6,
+        "unit": "lingură"
+      },
+      {
+        "name": "sare",
+        "qty": 1,
+        "unit": "linguriță"
+      },
+      {
+        "name": "piper",
+        "qty": 1,
+        "unit": "praf"
+      },
+      {
+        "name": "roșii",
+        "qty": 1,
+        "unit": "bucată",
+        "optional": true
+      }
+    ],
+    "steps": [
+      "Coace vinetele pe plită, pe grătar sau în cuptor până se înmoaie, întorcându-le.",
+      "Lasă-le să se răcească, apoi curăță-le de coajă și lasă-le la scurs 15 minute.",
+      "Toacă vinetele fin cu un cuțit de lemn sau de inox.",
+      "Adaugă sarea și toarnă uleiul puțin câte puțin, amestecând până se omogenizează.",
+      "Adaugă ceapa tăiată mărunt și piperul.",
+      "Servește rece, cu felii de roșii."
+    ]
+  },
+  {
+    "key": "salata-orientala",
+    "title": "Salată orientală",
+    "category": "Salate",
+    "description": "Cartofi fierți cu ceapă, ouă și măsline, într-o vinegretă simplă. O salată clasică de post sau de garnitură.",
+    "prepMinutes": 40,
+    "difficulty": 1,
+    "cost": 1,
+    "servings": 4,
+    "ingredients": [
+      {
+        "name": "cartofi",
+        "qty": 800,
+        "unit": "g"
+      },
+      {
+        "name": "ceapă",
+        "qty": 1,
+        "unit": "bucată"
+      },
+      {
+        "name": "măsline",
+        "qty": 100,
+        "unit": "g"
+      },
+      {
+        "name": "ouă",
+        "qty": 2,
+        "unit": "bucată",
+        "optional": true
+      },
+      {
+        "name": "ulei",
+        "qty": 4,
+        "unit": "lingură"
+      },
+      {
+        "name": "oțet",
+        "qty": 2,
+        "unit": "lingură"
+      },
+      {
+        "name": "sare",
+        "qty": 1,
+        "unit": "praf"
+      },
+      {
+        "name": "piper",
+        "qty": 1,
+        "unit": "praf"
+      },
+      {
+        "name": "pătrunjel",
+        "qty": 1,
+        "unit": "legătură",
+        "optional": true
+      }
+    ],
+    "steps": [
+      "Fierbe cartofii în coajă 25 de minute, până se înmoaie.",
+      "Curăță cartofii și taie-i felii sau cuburi cât sunt calzi.",
+      "Adaugă ceapa tăiată subțire și măslinele.",
+      "Amestecă uleiul, oțetul, sare și piper și toarnă peste salată.",
+      "Răcește 15 minute și decorează cu ouă fierte și pătrunjel."
+    ]
+  },
+  {
+    "key": "salata-de-rosii-cu-ceapa",
+    "title": "Salată de roșii cu ceapă",
+    "category": "Salate",
+    "description": "Roșii coapte de vară cu ceapă și ulei, o salată simplă, bună cu pâine proaspătă.",
+    "prepMinutes": 10,
+    "difficulty": 1,
+    "cost": 1,
+    "servings": 4,
+    "ingredients": [
+      {
+        "name": "roșii",
+        "qty": 800,
+        "unit": "g"
+      },
+      {
+        "name": "ceapă",
+        "qty": 1,
+        "unit": "bucată"
+      },
+      {
+        "name": "ulei",
+        "qty": 3,
+        "unit": "lingură"
+      },
+      {
+        "name": "oțet",
+        "qty": 1,
+        "unit": "lingură"
+      },
+      {
+        "name": "sare",
+        "qty": 1,
+        "unit": "praf"
+      },
+      {
+        "name": "piper",
+        "qty": 1,
+        "unit": "praf"
+      },
+      {
+        "name": "pătrunjel",
+        "qty": 1,
+        "unit": "legătură",
+        "optional": true
+      }
+    ],
+    "steps": [
+      "Spală roșiile și taie-le felii sau felii mari.",
+      "Taie ceapa subțire, pene sau rondele.",
+      "Așază roșiile și ceapa într-un bol.",
+      "Adaugă sare, piper, ulei și oțet și amestecă ușor.",
+      "Presară pătrunjel tocat și servește imediat."
+    ]
+  },
+  {
+    "key": "salata-greceasca",
+    "title": "Salată grecească",
+    "category": "Salate",
+    "description": "Roșii, castraveți, ardei și feta, cu măsline și oregano, în stil mediteranean.",
+    "prepMinutes": 15,
+    "difficulty": 1,
+    "cost": 2,
+    "servings": 4,
+    "ingredients": [
+      {
+        "name": "roșii",
+        "qty": 4,
+        "unit": "bucată"
+      },
+      {
+        "name": "castraveți",
+        "qty": 2,
+        "unit": "bucată"
+      },
+      {
+        "name": "ceapă roșie",
+        "qty": 1,
+        "unit": "bucată"
+      },
+      {
+        "name": "feta",
+        "qty": 200,
+        "unit": "g"
+      },
+      {
+        "name": "măsline",
+        "qty": 80,
+        "unit": "g"
+      },
+      {
+        "name": "ulei de măsline",
+        "qty": 4,
+        "unit": "lingură"
+      },
+      {
+        "name": "oregano",
+        "qty": 1,
+        "unit": "linguriță"
+      },
+      {
+        "name": "sare",
+        "qty": 1,
+        "unit": "praf"
+      },
+      {
+        "name": "oțet",
+        "qty": 1,
+        "unit": "lingură",
+        "optional": true
+      }
+    ],
+    "steps": [
+      "Taie roșiile bucăți mari și castraveții rondele groase.",
+      "Taie ceapa roșie felii subțiri.",
+      "Pune legumele într-un bol cu măslinele.",
+      "Adaugă feta tăiată cuburi sau o felie întreagă deasupra.",
+      "Stropește cu ulei de măsline, sare, oregano și oțet și servește imediat."
+    ]
+  },
+  {
+    "key": "salata-de-varza",
+    "title": "Salată de varză albă",
+    "category": "Salate",
+    "description": "Varză albă mărunțită cu oțet, ulei și puțin zahăr, crocantă și răcoritoare. Garnitură ideală pentru friptură.",
+    "prepMinutes": 15,
+    "difficulty": 1,
+    "cost": 1,
+    "servings": 4,
+    "ingredients": [
+      {
+        "name": "varză",
+        "qty": 600,
+        "unit": "g"
+      },
+      {
+        "name": "morcovi",
+        "qty": 1,
+        "unit": "bucată",
+        "optional": true
+      },
+      {
+        "name": "ulei",
+        "qty": 3,
+        "unit": "lingură"
+      },
+      {
+        "name": "oțet",
+        "qty": 2,
+        "unit": "lingură"
+      },
+      {
+        "name": "zahăr",
+        "qty": 1,
+        "unit": "linguriță"
+      },
+      {
+        "name": "sare",
+        "qty": 1,
+        "unit": "linguriță"
+      },
+      {
+        "name": "chimen",
+        "qty": 1,
+        "unit": "praf",
+        "optional": true
+      }
+    ],
+    "steps": [
+      "Taie varza foarte subțire.",
+      "Presară sare și frământă varza cu mâna până scade puțin.",
+      "Adaugă morcovul ras, dacă folosești.",
+      "Adaugă zahărul, oțetul și uleiul și amestecă bine.",
+      "Lasă 10 minute să se odihnească și servește."
+    ]
+  },
+  {
+    "key": "salata-caesar-cu-pui",
+    "title": "Salată Caesar cu pui",
+    "category": "Salate",
+    "description": "Pui la grătar peste salată verde crocantă, cu crutoane și parmezan, într-un sos cremos de usturoi.",
+    "prepMinutes": 30,
+    "difficulty": 2,
+    "cost": 2,
+    "servings": 2,
+    "ingredients": [
+      {
+        "name": "piept de pui",
+        "qty": 300,
+        "unit": "g"
+      },
+      {
+        "name": "salată verde",
+        "qty": 1,
+        "unit": "bucată"
+      },
+      {
+        "name": "pâine",
+        "qty": 3,
+        "unit": "felie"
+      },
+      {
+        "name": "parmezan",
+        "qty": 50,
+        "unit": "g"
+      },
+      {
+        "name": "maioneză",
+        "qty": 3,
+        "unit": "lingură"
+      },
+      {
+        "name": "usturoi",
+        "qty": 1,
+        "unit": "cățel"
+      },
+      {
+        "name": "suc de lămâie",
+        "qty": 1,
+        "unit": "lingură"
+      },
+      {
+        "name": "ulei",
+        "qty": 2,
+        "unit": "lingură"
+      },
+      {
+        "name": "sare",
+        "qty": 1,
+        "unit": "praf"
+      },
+      {
+        "name": "piper",
+        "qty": 1,
+        "unit": "praf"
+      }
+    ],
+    "steps": [
+      "Taie pâinea cuburi, unge-o cu ulei și rumenește-o în tigaie sau cuptor pentru crutoane.",
+      "Condimentează pieptul cu sare și piper și prăjește-l 6 minute pe fiecare parte, apoi taie-l felii.",
+      "Amestecă maioneza cu usturoiul pisat, sucul de lămâie și o lingură de parmezan ras.",
+      "Rupe salata verde în bol și amestecă-o cu sosul.",
+      "Adaugă puiul și crutoanele și presară parmezan ras sau așchii deasupra."
+    ]
+  },
+  {
+    "key": "salata-de-ton",
+    "title": "Salată de ton cu porumb și ouă",
+    "category": "Salate",
+    "description": "Salată rapidă din ton, porumb, ouă și castraveți, cu sos de iaurt sau maioneză. Gata în 15 minute.",
+    "prepMinutes": 15,
+    "difficulty": 1,
+    "cost": 2,
+    "servings": 3,
+    "ingredients": [
+      {
+        "name": "ton",
+        "qty": 200,
+        "unit": "g"
+      },
+      {
+        "name": "porumb din conservă",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "name": "ouă",
+        "qty": 3,
+        "unit": "bucată"
+      },
+      {
+        "name": "castraveți",
+        "qty": 1,
+        "unit": "bucată"
+      },
+      {
+        "name": "salată verde",
+        "qty": 1,
+        "unit": "bucată"
+      },
+      {
+        "name": "maioneză",
+        "qty": 2,
+        "unit": "lingură"
+      },
+      {
+        "name": "suc de lămâie",
+        "qty": 1,
+        "unit": "lingură"
+      },
+      {
+        "name": "sare",
+        "qty": 1,
+        "unit": "praf"
+      },
+      {
+        "name": "piper",
+        "qty": 1,
+        "unit": "praf"
+      }
+    ],
+    "steps": [
+      "Fierbe ouăle tari 10 minute și răcește-le.",
+      "Scurge tonul și porumbul.",
+      "Taie ouăle sferturi și castraveții rondele.",
+      "Rupe salata verde într-un bol și adaugă tonul, porumbul, ouăle și castraveții.",
+      "Amestecă maioneza cu sucul de lămâie, sare și piper și toarnă peste salată."
+    ]
+  },
+  {
+    "key": "salata-de-fasole",
+    "title": "Salată de fasole cu ceapă",
+    "category": "Salate",
+    "description": "Fasole albă cu ceapă, ulei și oțet, o salată simplă care merge bine la masa de post.",
+    "prepMinutes": 20,
+    "difficulty": 1,
+    "cost": 1,
+    "servings": 4,
+    "ingredients": [
+      {
+        "name": "fasole din conservă",
+        "qty": 400,
+        "unit": "g"
+      },
+      {
+        "name": "ceapă",
+        "qty": 1,
+        "unit": "bucată"
+      },
+      {
+        "name": "usturoi",
+        "qty": 1,
+        "unit": "cățel",
+        "optional": true
+      },
+      {
+        "name": "ulei",
+        "qty": 3,
+        "unit": "lingură"
+      },
+      {
+        "name": "oțet",
+        "qty": 1,
+        "unit": "lingură"
+      },
+      {
+        "name": "pătrunjel",
+        "qty": 1,
+        "unit": "legătură"
+      },
+      {
+        "name": "sare",
+        "qty": 1,
+        "unit": "praf"
+      },
+      {
+        "name": "piper",
+        "qty": 1,
+        "unit": "praf"
+      }
+    ],
+    "steps": [
+      "Scurge fasolea și clătește-o cu apă rece.",
+      "Taie ceapa mărunt sau pene subțiri.",
+      "Amestecă fasolea cu ceapa într-un bol.",
+      "Adaugă uleiul, oțetul, usturoiul pisat, sare și piper.",
+      "Presară pătrunjel tocat și lasă 10 minute înainte de servire."
+    ]
+  },
+  {
+    "key": "salata-de-sfecla-rosie",
+    "title": "Salată de sfeclă roșie",
+    "category": "Salate",
+    "description": "Sfeclă roșie coaptă sau fiartă, cu usturoi și ulei, simplă și colorată. Se mănâncă mai ales iarna.",
+    "prepMinutes": 60,
+    "difficulty": 1,
+    "cost": 1,
+    "servings": 4,
+    "ingredients": [
+      {
+        "name": "sfeclă roșie",
+        "qty": 4,
+        "unit": "bucată"
+      },
+      {
+        "name": "usturoi",
+        "qty": 2,
+        "unit": "cățel"
+      },
+      {
+        "name": "ulei",
+        "qty": 3,
+        "unit": "lingură"
+      },
+      {
+        "name": "oțet",
+        "qty": 1,
+        "unit": "lingură"
+      },
+      {
+        "name": "sare",
+        "qty": 1,
+        "unit": "praf"
+      },
+      {
+        "name": "piper",
+        "qty": 1,
+        "unit": "praf"
+      },
+      {
+        "name": "hrean",
+        "qty": 1,
+        "unit": "lingură",
+        "optional": true
+      }
+    ],
+    "steps": [
+      "Fierbe sfecla în apă cu sare 45 de minute, până se înmoaie.",
+      "Lasă-o să se răcească, apoi curăță-o de coajă.",
+      "Rade sau taie sfecla felii subțiri.",
+      "Adaugă usturoiul pisat, uleiul, oțetul, sare și piper.",
+      "Dacă dorești, amestecă și hreanul ras și lasă 10 minute la rece."
+    ]
+  },
+  {
+    "key": "salata-de-cartofi",
+    "title": "Salată de cartofi cu maioneză și murături",
+    "category": "Salate",
+    "description": "Cartofi fierți cu ouă, castraveți murați și ceapă verde, legați cu maioneză. Potrivită la picnic sau ca garnitură.",
+    "prepMinutes": 45,
+    "difficulty": 1,
+    "cost": 1,
+    "servings": 4,
+    "ingredients": [
+      {
+        "name": "cartofi",
+        "qty": 800,
+        "unit": "g"
+      },
+      {
+        "name": "ouă",
+        "qty": 3,
+        "unit": "bucată"
+      },
+      {
+        "name": "castraveți murați",
+        "qty": 3,
+        "unit": "bucată"
+      },
+      {
+        "name": "ceapă verde",
+        "qty": 1,
+        "unit": "legătură"
+      },
+      {
+        "name": "maioneză",
+        "qty": 4,
+        "unit": "lingură"
+      },
+      {
+        "name": "muștar",
+        "qty": 1,
+        "unit": "linguriță"
+      },
+      {
+        "name": "sare",
+        "qty": 1,
+        "unit": "praf"
+      },
+      {
+        "name": "piper",
+        "qty": 1,
+        "unit": "praf"
+      }
+    ],
+    "steps": [
+      "Fierbe cartofii în coajă 25 de minute și ouăle 10 minute.",
+      "Curăță cartofii și ouăle și taie-le cuburi.",
+      "Taie murăturile și ceapa verde mărunt.",
+      "Amestecă maioneza cu muștarul, sare și piper.",
+      "Combină toate ingredientele cu sosul și răcește la frigider 30 de minute."
+    ]
+  },
+  {
+    "key": "salata-de-pui-cu-porumb",
+    "title": "Salată de pui cu porumb",
+    "category": "Salate",
+    "description": "Piept de pui fiert, porumb dulce, ardei gras și castraveți, în sos cremos de iaurt. O salată sățioasă pentru prânz.",
+    "prepMinutes": 30,
+    "difficulty": 1,
+    "cost": 2,
+    "servings": 4,
+    "ingredients": [
+      {
+        "name": "piept de pui",
+        "qty": 400,
+        "unit": "g"
+      },
+      {
+        "name": "porumb din conservă",
+        "qty": 200,
+        "unit": "g"
+      },
+      {
+        "name": "ardei gras",
+        "qty": 1,
+        "unit": "bucată"
+      },
+      {
+        "name": "castraveți",
+        "qty": 1,
+        "unit": "bucată"
+      },
+      {
+        "name": "iaurt",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "name": "maioneză",
+        "qty": 2,
+        "unit": "lingură"
+      },
+      {
+        "name": "suc de lămâie",
+        "qty": 1,
+        "unit": "lingură"
+      },
+      {
+        "name": "sare",
+        "qty": 1,
+        "unit": "praf"
+      },
+      {
+        "name": "piper",
+        "qty": 1,
+        "unit": "praf"
+      }
+    ],
+    "steps": [
+      "Fierbe pieptul de pui în apă cu sare 15 minute, apoi lasă-l să se răcească.",
+      "Taie puiul cuburi mici.",
+      "Taie ardeiul și castravetele cubulețe și scurge porumbul.",
+      "Amestecă iaurtul cu maioneza, sucul de lămâie, sare și piper.",
+      "Combină puiul și legumele cu sosul și servește rece."
+    ]
+  },
+  {
+    "key": "salata-de-quinoa",
+    "title": "Salată de quinoa cu legume",
+    "category": "Salate",
+    "description": "Quinoa pufoasă cu roșii cherry, castraveți și mentă, într-un dressing de lămâie. Ușoară și plină de energie.",
+    "prepMinutes": 30,
+    "difficulty": 1,
+    "cost": 3,
+    "servings": 4,
+    "ingredients": [
+      {
+        "name": "quinoa",
+        "qty": 200,
+        "unit": "g"
+      },
+      {
+        "name": "roșii cherry",
+        "qty": 200,
+        "unit": "g"
+      },
+      {
+        "name": "castraveți",
+        "qty": 1,
+        "unit": "bucată"
+      },
+      {
+        "name": "ceapă verde",
+        "qty": 3,
+        "unit": "bucată"
+      },
+      {
+        "name": "mentă",
+        "qty": 1,
+        "unit": "legătură"
+      },
+      {
+        "name": "ulei de măsline",
+        "qty": 3,
+        "unit": "lingură"
+      },
+      {
+        "name": "suc de lămâie",
+        "qty": 3,
+        "unit": "lingură"
+      },
+      {
+        "name": "sare",
+        "qty": 1,
+        "unit": "praf"
+      },
+      {
+        "name": "piper",
+        "qty": 1,
+        "unit": "praf"
+      }
+    ],
+    "steps": [
+      "Clătește quinoa sub jet de apă rece.",
+      "Fierbe quinoa în 400 ml de apă cu sare 15 minute, până se absoarbe apa, apoi lasă-o să se răcească.",
+      "Taie roșiile cherry în jumătăți, castravetele cubulețe și ceapa verde rondele.",
+      "Amestecă uleiul de măsline cu sucul de lămâie, sare și piper.",
+      "Combină quinoa cu legumele, menta tocată și dressingul."
+    ]
+  },
+  {
+    "key": "salata-de-castraveti-cu-smantana",
+    "title": "Salată de castraveți cu smântână și mărar",
+    "category": "Salate",
+    "description": "Castraveți proaspeți în smântână, cu usturoi și mărar. O salată răcoritoare de vară.",
+    "prepMinutes": 10,
+    "difficulty": 1,
+    "cost": 1,
+    "servings": 4,
+    "ingredients": [
+      {
+        "name": "castraveți",
+        "qty": 4,
+        "unit": "bucată"
+      },
+      {
+        "name": "smântână",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "name": "usturoi",
+        "qty": 1,
+        "unit": "cățel"
+      },
+      {
+        "name": "mărar",
+        "qty": 1,
+        "unit": "legătură"
+      },
+      {
+        "name": "sare",
+        "qty": 1,
+        "unit": "praf"
+      },
+      {
+        "name": "piper",
+        "qty": 1,
+        "unit": "praf"
+      }
+    ],
+    "steps": [
+      "Taie castraveții rondele subțiri și presară-i cu puțină sare.",
+      "Lasă-i 5 minute, apoi scurge lichidul eliberat.",
+      "Amestecă smântâna cu usturoiul pisat și mărarul tocat.",
+      "Adaugă sosul peste castraveți și amestecă ușor.",
+      "Potrivește de sare și piper și servește rece."
+    ]
+  }
+]

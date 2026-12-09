@@ -1,0 +1,2325 @@
+[
+  {
+    "key": "piept-de-pui-la-tigaie",
+    "title": "Piept de pui la tigaie",
+    "category": "Feluri principale cu carne",
+    "description": "Felii fragede de piept de pui rumenite repede, cu usturoi și cimbru. Un prânz sau o cină gata în 20 de minute.",
+    "prepMinutes": 20,
+    "difficulty": 1,
+    "cost": 1,
+    "servings": 2,
+    "ingredients": [
+      {
+        "name": "piept de pui",
+        "qty": 2,
+        "unit": "bucată"
+      },
+      {
+        "name": "ulei",
+        "qty": 2,
+        "unit": "lingură"
+      },
+      {
+        "name": "usturoi",
+        "qty": 3,
+        "unit": "cățel"
+      },
+      {
+        "name": "cimbru",
+        "qty": 1,
+        "unit": "linguriță"
+      },
+      {
+        "name": "sare",
+        "qty": 1,
+        "unit": "praf"
+      },
+      {
+        "name": "piper",
+        "qty": 1,
+        "unit": "praf"
+      },
+      {
+        "name": "unt",
+        "qty": 1,
+        "unit": "lingură"
+      },
+      {
+        "name": "lămâie",
+        "qty": 0.5,
+        "unit": "bucată"
+      },
+      {
+        "name": "pătrunjel",
+        "qty": 1,
+        "unit": "legătură",
+        "optional": true
+      }
+    ],
+    "steps": [
+      "Taie fiecare piept de pui în două felii subțiri, apoi bate-le ușor ca să aibă grosime uniformă.",
+      "Condimentează feliile cu sare, piper și cimbru.",
+      "Încinge uleiul într-o tigaie și rumenește carnea 4 minute pe fiecare parte, până se face aurie și bine pătrunsă.",
+      "Adaugă untul și usturoiul tăiat felii și mai gătește un minut, turnând untul topit peste carne.",
+      "Stoarce lămâia peste carne și servește cu pătrunjel tocat, dacă dorești."
+    ]
+  },
+  {
+    "key": "snitel-de-pui",
+    "title": "Șnițel de pui",
+    "category": "Feluri principale cu carne",
+    "description": "Șnițel crocant la exterior și fraged în interior, pane în ouă și pesmet. Se servește cu cartofi și salată.",
+    "prepMinutes": 30,
+    "difficulty": 1,
+    "cost": 1,
+    "servings": 4,
+    "ingredients": [
+      {
+        "name": "piept de pui",
+        "qty": 600,
+        "unit": "g"
+      },
+      {
+        "name": "ouă",
+        "qty": 2,
+        "unit": "bucată"
+      },
+      {
+        "name": "făină",
+        "qty": 4,
+        "unit": "lingură"
+      },
+      {
+        "name": "pesmet",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "name": "ulei",
+        "qty": 200,
+        "unit": "ml"
+      },
+      {
+        "name": "sare",
+        "qty": 1,
+        "unit": "linguriță"
+      },
+      {
+        "name": "piper",
+        "qty": 1,
+        "unit": "praf"
+      },
+      {
+        "name": "lămâie",
+        "qty": 1,
+        "unit": "bucată",
+        "optional": true
+      }
+    ],
+    "steps": [
+      "Taie pieptul de pui în felii groase de aproximativ 1 cm și bate-l ușor între două folii.",
+      "Sărează și piperează feliile pe ambele părți.",
+      "Pregătește trei farfurii, una cu făină, una cu ouăle bătute și una cu pesmetul.",
+      "Trece fiecare felie prin făină, apoi prin ou și la final prin pesmet, apăsând bine.",
+      "Încinge uleiul într-o tigaie adâncă și prăjește șnițelele 3-4 minute pe fiecare parte, până se rumenesc.",
+      "Scoate-le pe hârtie absorbantă și servește cu felii de lămâie."
+    ]
+  },
+  {
+    "key": "tocanita-rapida-de-pui",
+    "title": "Tocăniță rapidă de pui",
+    "category": "Feluri principale cu carne",
+    "description": "O tocăniță de pui cu sos de roșii și ceapă, gătită în jumătate de oră din bucăți mici de piept. Merge de minune cu mămăligă sau orez.",
+    "prepMinutes": 30,
+    "difficulty": 1,
+    "cost": 1,
+    "servings": 4,
+    "ingredients": [
+      {
+        "name": "piept de pui",
+        "qty": 600,
+        "unit": "g"
+      },
+      {
+        "name": "ceapă",
+        "qty": 1,
+        "unit": "bucată"
+      },
+      {
+        "name": "usturoi",
+        "qty": 3,
+        "unit": "cățel"
+      },
+      {
+        "name": "pastă de tomate",
+        "qty": 2,
+        "unit": "lingură"
+      },
+      {
+        "name": "boia dulce",
+        "qty": 1,
+        "unit": "linguriță"
+      },
+      {
+        "name": "ulei",
+        "qty": 3,
+        "unit": "lingură"
+      },
+      {
+        "name": "apă",
+        "qty": 300,
+        "unit": "ml"
+      },
+      {
+        "name": "sare",
+        "qty": 1,
+        "unit": "linguriță"
+      },
+      {
+        "name": "piper",
+        "qty": 1,
+        "unit": "praf"
+      },
+      {
+        "name": "pătrunjel",
+        "qty": 1,
+        "unit": "legătură",
+        "optional": true
+      }
+    ],
+    "steps": [
+      "Taie pieptul de pui cubulețe de 2-3 cm și ceapa mărunt.",
+      "Încinge uleiul într-o oală și rumenește carnea 4 minute, apoi scoate-o într-un castron.",
+      "În aceeași oală căliște ceapa 3 minute, adaugă usturoiul tocat, boiaua și pasta de tomate.",
+      "Pune carnea la loc, toarnă apa, sare și piper și lasă să fiarbă la foc mediu 15 minute, până sosul se îngroașă.",
+      "Presară pătrunjel tocat și servește cu mămăligă sau orez."
+    ]
+  },
+  {
+    "key": "ficatei-cu-ceapa",
+    "title": "Ficăței de pui cu ceapă",
+    "category": "Feluri principale cu carne",
+    "description": "Ficăței moi, călițiți cu ceapă multă și un strop de vin alb. Un preparat rapid și gustos, ideal cu piure.",
+    "prepMinutes": 25,
+    "difficulty": 1,
+    "cost": 1,
+    "servings": 4,
+    "ingredients": [
+      {
+        "name": "ficăței de pui",
+        "qty": 600,
+        "unit": "g"
+      },
+      {
+        "name": "ceapă",
+        "qty": 2,
+        "unit": "bucată"
+      },
+      {
+        "name": "făină",
+        "qty": 2,
+        "unit": "lingură"
+      },
+      {
+        "name": "ulei",
+        "qty": 3,
+        "unit": "lingură"
+      },
+      {
+        "name": "vin alb",
+        "qty": 50,
+        "unit": "ml"
+      },
+      {
+        "name": "sare",
+        "qty": 1,
+        "unit": "linguriță"
+      },
+      {
+        "name": "piper",
+        "qty": 1,
+        "unit": "praf"
+      },
+      {
+        "name": "pătrunjel",
+        "qty": 1,
+        "unit": "legătură",
+        "optional": true
+      }
+    ],
+    "steps": [
+      "Curăță ficăților pielițele, spală-i și taie-i în bucăți mari.",
+      "Taie ceapa felii subțiri și călește-o în ulei 5 minute, până devine moale și aurie, apoi pune-o deoparte.",
+      "Tăvălește ficăței prin făină și prăjește-i în tigaie încinsă 3-4 minute pe fiecare parte.",
+      "Toarnă vinul și lasă-l să se evapore un minut.",
+      "Adaugă ceapa, sare și piper, amestecă și mai gătește 3 minute, apoi presară pătrunjel."
+    ]
+  },
+  {
+    "key": "pui-cu-sos-de-smantana-si-ciuperci",
+    "title": "Pui cu sos de smântână și ciuperci",
+    "category": "Feluri principale cu carne",
+    "description": "Bucăți de piept de pui într-un sos cremos de smântână cu ciuperci. Un fel rapid, bun cu paste sau orez.",
+    "prepMinutes": 30,
+    "difficulty": 1,
+    "cost": 2,
+    "servings": 4,
+    "ingredients": [
+      {
+        "name": "piept de pui",
+        "qty": 600,
+        "unit": "g"
+      },
+      {
+        "name": "ciuperci champignon",
+        "qty": 300,
+        "unit": "g"
+      },
+      {
+        "name": "smântână pentru gătit",
+        "qty": 200,
+        "unit": "ml"
+      },
+      {
+        "name": "ceapă",
+        "qty": 1,
+        "unit": "bucată"
+      },
+      {
+        "name": "usturoi",
+        "qty": 2,
+        "unit": "cățel"
+      },
+      {
+        "name": "ulei",
+        "qty": 2,
+        "unit": "lingură"
+      },
+      {
+        "name": "sare",
+        "qty": 1,
+        "unit": "linguriță"
+      },
+      {
+        "name": "piper",
+        "qty": 1,
+        "unit": "praf"
+      },
+      {
+        "name": "pătrunjel",
+        "qty": 1,
+        "unit": "legătură",
+        "optional": true
+      }
+    ],
+    "steps": [
+      "Taie pieptul de pui fâșii și ciupercile felii.",
+      "Rumenește carnea în ulei încins 5 minute și scoate-o din tigaie.",
+      "În același loc călește ceapa tăiată mărunt și ciupercile 6-7 minute, până scad și se rumenesc.",
+      "Adaugă usturoiul tocat, apoi pune carnea la loc.",
+      "Toarnă smântâna, sare și piper și fierbe la foc mic 7 minute.",
+      "Servește presărat cu pătrunjel."
+    ]
+  },
+  {
+    "key": "chiftele-la-tigaie",
+    "title": "Chiftele la tigaie",
+    "category": "Feluri principale cu carne",
+    "description": "Chiftelele de casă, rumenite în tigaie și aromate cu ceapă și pătrunjel. Se mănâncă calde cu piure sau reci în sandviș.",
+    "prepMinutes": 30,
+    "difficulty": 1,
+    "cost": 1,
+    "servings": 4,
+    "ingredients": [
+      {
+        "name": "carne tocată mixtă",
+        "qty": 500,
+        "unit": "g"
+      },
+      {
+        "name": "ceapă",
+        "qty": 1,
+        "unit": "bucată"
+      },
+      {
+        "name": "usturoi",
+        "qty": 2,
+        "unit": "cățel"
+      },
+      {
+        "name": "ouă",
+        "qty": 1,
+        "unit": "bucată"
+      },
+      {
+        "name": "pâine",
+        "qty": 2,
+        "unit": "felie"
+      },
+      {
+        "name": "lapte",
+        "qty": 50,
+        "unit": "ml"
+      },
+      {
+        "name": "pătrunjel",
+        "qty": 1,
+        "unit": "legătură"
+      },
+      {
+        "name": "sare",
+        "qty": 1,
+        "unit": "linguriță"
+      },
+      {
+        "name": "piper",
+        "qty": 1,
+        "unit": "praf"
+      },
+      {
+        "name": "ulei",
+        "qty": 150,
+        "unit": "ml"
+      }
+    ],
+    "steps": [
+      "Înmoaie pâinea în lapte și stoarc-o bine.",
+      "Amestecă în castron carnea tocată cu pâinea, ceapa rasă, usturoiul, oul, pătrunjelul tocat, sare și piper.",
+      "Frământă compoziția 2 minute și formează chiftele aplatizate.",
+      "Încinge uleiul într-o tigaie și prăjește chiftelele 4-5 minute pe fiecare parte, până sunt rumene și coapte în interior.",
+      "Scoate-le pe hârtie absorbantă și servește calde."
+    ]
+  },
+  {
+    "key": "burger-de-casa",
+    "title": "Burger de casă",
+    "category": "Feluri principale cu carne",
+    "description": "Burger suculent din carne tocată de vită, cu cașcaval topit, roșii și salată în chiflă. Mai bun decât la fast-food.",
+    "prepMinutes": 30,
+    "difficulty": 1,
+    "cost": 2,
+    "servings": 4,
+    "ingredients": [
+      {
+        "name": "carne tocată de vită",
+        "qty": 600,
+        "unit": "g"
+      },
+      {
+        "name": "chifle",
+        "qty": 4,
+        "unit": "bucată"
+      },
+      {
+        "name": "cașcaval",
+        "qty": 4,
+        "unit": "felie"
+      },
+      {
+        "name": "roșii",
+        "qty": 1,
+        "unit": "bucată"
+      },
+      {
+        "name": "salată verde",
+        "qty": 4,
+        "unit": "felie"
+      },
+      {
+        "name": "ceapă roșie",
+        "qty": 1,
+        "unit": "bucată"
+      },
+      {
+        "name": "ketchup",
+        "qty": 2,
+        "unit": "lingură"
+      },
+      {
+        "name": "muștar",
+        "qty": 1,
+        "unit": "lingură"
+      },
+      {
+        "name": "sare",
+        "qty": 1,
+        "unit": "linguriță"
+      },
+      {
+        "name": "piper",
+        "qty": 1,
+        "unit": "praf"
+      },
+      {
+        "name": "ulei",
+        "qty": 1,
+        "unit": "lingură"
+      }
+    ],
+    "steps": [
+      "Amestecă carnea cu sare și piper și formează 4 burgeri de aproximativ 2 cm grosime, făcând câte o adâncitură în mijloc.",
+      "Taie roșia și ceapa roșie felii, iar chiflele pe jumătate.",
+      "Încinge uleiul într-o tigaie și prăjește burgerii 4-5 minute pe fiecare parte.",
+      "Pune pe fiecare câte o felie de cașcaval în ultimul minut și acoperă tigaia până se topește.",
+      "Încălzește chiflele în tigaie sau la cuptor, ungele cu ketchup și muștar.",
+      "Asamblează burgerii cu salată, roșii și ceapă și servește imediat."
+    ]
+  },
+  {
+    "key": "quesadilla-cu-pui",
+    "title": "Quesadilla cu pui",
+    "category": "Feluri principale cu carne",
+    "description": "Lipii crocante umplute cu pui, cașcaval și ardei, rumenite în tigaie. Rapide și ideale pentru o cină ușoară.",
+    "prepMinutes": 25,
+    "difficulty": 1,
+    "cost": 2,
+    "servings": 2,
+    "ingredients": [
+      {
+        "name": "lipie",
+        "qty": 4,
+        "unit": "bucată"
+      },
+      {
+        "name": "piept de pui",
+        "qty": 300,
+        "unit": "g"
+      },
+      {
+        "name": "cașcaval",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "name": "ardei gras",
+        "qty": 1,
+        "unit": "bucată"
+      },
+      {
+        "name": "ceapă",
+        "qty": 1,
+        "unit": "bucată"
+      },
+      {
+        "name": "boia afumată",
+        "qty": 1,
+        "unit": "linguriță"
+      },
+      {
+        "name": "ulei",
+        "qty": 2,
+        "unit": "lingură"
+      },
+      {
+        "name": "sare",
+        "qty": 1,
+        "unit": "praf"
+      },
+      {
+        "name": "smântână",
+        "qty": 3,
+        "unit": "lingură",
+        "optional": true
+      }
+    ],
+    "steps": [
+      "Taie pieptul de pui fâșii subțiri și condimentează-l cu boia afumată și sare.",
+      "Sotează puiul în 1 lingură de ulei 5-6 minute, apoi adaugă ardeiul și ceapa tăiate fâșii și gătește încă 3 minute.",
+      "Rade cașcavalul.",
+      "Pe jumătate din fiecare lipie pune cașcaval, amestecul de pui și din nou cașcaval, apoi îndoaie lipia.",
+      "Rumenește quesadillele în tigaie cu puțin ulei 2 minute pe fiecare parte, până cașcavalul se topește.",
+      "Taie-le triunghiuri și servește cu smântână, dacă dorești."
+    ]
+  },
+  {
+    "key": "wrap-cu-pui",
+    "title": "Wrap cu pui",
+    "category": "Feluri principale cu carne",
+    "description": "Lipie rulată cu pui la tigaie, legume crocante și sos de iaurt cu usturoi. Merge la pachet sau la o cină rapidă.",
+    "prepMinutes": 20,
+    "difficulty": 1,
+    "cost": 1,
+    "servings": 2,
+    "ingredients": [
+      {
+        "name": "lipie",
+        "qty": 2,
+        "unit": "bucată"
+      },
+      {
+        "name": "piept de pui",
+        "qty": 300,
+        "unit": "g"
+      },
+      {
+        "name": "castraveți",
+        "qty": 1,
+        "unit": "bucată"
+      },
+      {
+        "name": "roșii",
+        "qty": 1,
+        "unit": "bucată"
+      },
+      {
+        "name": "salată verde",
+        "qty": 4,
+        "unit": "felie"
+      },
+      {
+        "name": "iaurt",
+        "qty": 100,
+        "unit": "g"
+      },
+      {
+        "name": "usturoi",
+        "qty": 1,
+        "unit": "cățel"
+      },
+      {
+        "name": "ulei",
+        "qty": 1,
+        "unit": "lingură"
+      },
+      {
+        "name": "sare",
+        "qty": 1,
+        "unit": "praf"
+      },
+      {
+        "name": "piper",
+        "qty": 1,
+        "unit": "praf"
+      }
+    ],
+    "steps": [
+      "Taie pieptul de pui fâșii, sărează-l și piperează-l.",
+      "Rumenește fâșiile în ulei încins 6-7 minute, până sunt bine coapte.",
+      "Amestecă iaurtul cu usturoiul pisat și puțină sare pentru sos.",
+      "Taie castravetele și roșia felii subțiri.",
+      "Unge lipiile cu sos, așază salata, legumele și puiul, apoi rulează strâns.",
+      "Taie wrap-urile în două și servește."
+    ]
+  },
+  {
+    "key": "cotlet-de-porc-la-gratar",
+    "title": "Cotlet de porc la grătar",
+    "category": "Feluri principale cu carne",
+    "description": "Cotlete de porc marinate scurt în usturoi și boia, făcute la grătar sau la tigaia grill. Suculente și gata repede.",
+    "prepMinutes": 30,
+    "difficulty": 1,
+    "cost": 2,
+    "servings": 4,
+    "ingredients": [
+      {
+        "name": "cotlet de porc",
+        "qty": 4,
+        "unit": "bucată"
+      },
+      {
+        "name": "usturoi",
+        "qty": 3,
+        "unit": "cățel"
+      },
+      {
+        "name": "boia dulce",
+        "qty": 1,
+        "unit": "linguriță"
+      },
+      {
+        "name": "ulei",
+        "qty": 3,
+        "unit": "lingură"
+      },
+      {
+        "name": "cimbru",
+        "qty": 1,
+        "unit": "linguriță"
+      },
+      {
+        "name": "sare",
+        "qty": 1,
+        "unit": "linguriță"
+      },
+      {
+        "name": "piper",
+        "qty": 1,
+        "unit": "linguriță"
+      }
+    ],
+    "steps": [
+      "Bate ușor cotletele ca să nu se strângă la gătit.",
+      "Amestecă uleiul cu usturoiul pisat, boia, cimbru, sare și piper.",
+      "Unge cotletele cu marinada și lasă-le 10 minute la temperatura camerei.",
+      "Încinge bine grătarul sau tigaia grill și coace cotletele 5-6 minute pe fiecare parte.",
+      "Lasă carnea 3 minute să se odihnească înainte de servire."
+    ]
+  },
+  {
+    "key": "pui-teriyaki",
+    "title": "Pui teriyaki",
+    "category": "Feluri principale cu carne",
+    "description": "Cuburi de piept de pui lăcuite într-un sos dulce-sărat de soia cu miere și ghimbir. Se servește cu orez fiert.",
+    "prepMinutes": 25,
+    "difficulty": 1,
+    "cost": 2,
+    "servings": 4,
+    "ingredients": [
+      {
+        "name": "piept de pui",
+        "qty": 600,
+        "unit": "g"
+      },
+      {
+        "name": "sos de soia",
+        "qty": 4,
+        "unit": "lingură"
+      },
+      {
+        "name": "miere",
+        "qty": 2,
+        "unit": "lingură"
+      },
+      {
+        "name": "ghimbir",
+        "qty": 1,
+        "unit": "linguriță"
+      },
+      {
+        "name": "usturoi",
+        "qty": 2,
+        "unit": "cățel"
+      },
+      {
+        "name": "ulei",
+        "qty": 2,
+        "unit": "lingură"
+      },
+      {
+        "name": "amidon",
+        "qty": 1,
+        "unit": "linguriță"
+      },
+      {
+        "name": "apă",
+        "qty": 100,
+        "unit": "ml"
+      },
+      {
+        "name": "susan",
+        "qty": 1,
+        "unit": "lingură",
+        "optional": true
+      },
+      {
+        "name": "orez",
+        "qty": 200,
+        "unit": "g",
+        "optional": true
+      }
+    ],
+    "steps": [
+      "Taie pieptul de pui cubulețe.",
+      "Amestecă sosul de soia cu mierea, ghimbirul ras, usturoiul pisat, amidonul și apa.",
+      "Rumenește carnea în ulei încins 6 minute.",
+      "Toarnă sosul peste carne și fierbe 3-4 minute, până se îngroașă și lăcuiește bucățile.",
+      "Presară susan și servește cu orez fiert."
+    ]
+  },
+  {
+    "key": "tigaie-greceasca",
+    "title": "Tigaie grecească cu pui",
+    "category": "Feluri principale cu carne",
+    "description": "Pui sotat cu ardei, roșii, măsline și feta, aromat cu oregano. Un fel sățios într-o singură tigaie.",
+    "prepMinutes": 30,
+    "difficulty": 1,
+    "cost": 2,
+    "servings": 4,
+    "ingredients": [
+      {
+        "name": "piept de pui",
+        "qty": 600,
+        "unit": "g"
+      },
+      {
+        "name": "ardei gras",
+        "qty": 2,
+        "unit": "bucată"
+      },
+      {
+        "name": "roșii",
+        "qty": 2,
+        "unit": "bucată"
+      },
+      {
+        "name": "ceapă roșie",
+        "qty": 1,
+        "unit": "bucată"
+      },
+      {
+        "name": "măsline",
+        "qty": 100,
+        "unit": "g"
+      },
+      {
+        "name": "feta",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "name": "oregano",
+        "qty": 1,
+        "unit": "linguriță"
+      },
+      {
+        "name": "ulei de măsline",
+        "qty": 3,
+        "unit": "lingură"
+      },
+      {
+        "name": "sare",
+        "qty": 1,
+        "unit": "linguriță"
+      },
+      {
+        "name": "piper",
+        "qty": 1,
+        "unit": "praf"
+      }
+    ],
+    "steps": [
+      "Taie puiul cuburi, iar ardeii, roșiile și ceapa în bucăți mari.",
+      "Rumenește puiul în ulei de măsline 6 minute, cu sare, piper și oregano.",
+      "Adaugă ceapa și ardeii și gătește 5 minute, amestecând.",
+      "Pune roșiile și măslinele, acoperă și fierbe 8 minute la foc mediu.",
+      "Sfărâmă feta deasupra și servește imediat."
+    ]
+  },
+  {
+    "key": "muschi-de-porc-cu-sos-de-mustar",
+    "title": "Mușchi de porc cu sos de muștar",
+    "category": "Feluri principale cu carne",
+    "description": "Medalioane de mușchi de porc rumenite, într-un sos cremos de muștar și smântână. Elegant și foarte rapid.",
+    "prepMinutes": 30,
+    "difficulty": 2,
+    "cost": 3,
+    "servings": 4,
+    "ingredients": [
+      {
+        "name": "mușchi de porc",
+        "qty": 600,
+        "unit": "g"
+      },
+      {
+        "name": "muștar",
+        "qty": 2,
+        "unit": "lingură"
+      },
+      {
+        "name": "smântână pentru gătit",
+        "qty": 150,
+        "unit": "ml"
+      },
+      {
+        "name": "ceapă",
+        "qty": 1,
+        "unit": "bucată"
+      },
+      {
+        "name": "ulei",
+        "qty": 2,
+        "unit": "lingură"
+      },
+      {
+        "name": "vin alb",
+        "qty": 50,
+        "unit": "ml"
+      },
+      {
+        "name": "sare",
+        "qty": 1,
+        "unit": "linguriță"
+      },
+      {
+        "name": "piper",
+        "qty": 1,
+        "unit": "praf"
+      }
+    ],
+    "steps": [
+      "Taie mușchiul în medalioane de 2 cm și presară sare și piper.",
+      "Rumenește medalioanele în ulei încins 3 minute pe fiecare parte și scoate-le din tigaie.",
+      "Căleste ceapa tocată mărunt în același ulei 3 minute.",
+      "Toarnă vinul, lasă-l să scadă puțin, apoi adaugă smântâna și muștarul.",
+      "Pune carnea înapoi în sos și mai fierbe 4 minute la foc mic.",
+      "Servește cu piure sau paste."
+    ]
+  },
+  {
+    "key": "carnati-la-tigaie-cu-ceapa-si-ardei",
+    "title": "Cârnați la tigaie cu ceapă și ardei",
+    "category": "Feluri principale cu carne",
+    "description": "Cârnați rumeniți cu ceapă și ardei gras, un fel simplu și gustos pentru zilele grăbite. Se mănâncă cu pâine sau cartofi.",
+    "prepMinutes": 25,
+    "difficulty": 1,
+    "cost": 1,
+    "servings": 4,
+    "ingredients": [
+      {
+        "name": "cârnați",
+        "qty": 500,
+        "unit": "g"
+      },
+      {
+        "name": "ceapă",
+        "qty": 2,
+        "unit": "bucată"
+      },
+      {
+        "name": "ardei gras",
+        "qty": 2,
+        "unit": "bucată"
+      },
+      {
+        "name": "usturoi",
+        "qty": 2,
+        "unit": "cățel"
+      },
+      {
+        "name": "ulei",
+        "qty": 2,
+        "unit": "lingură"
+      },
+      {
+        "name": "boia dulce",
+        "qty": 1,
+        "unit": "linguriță"
+      },
+      {
+        "name": "sare",
+        "qty": 1,
+        "unit": "praf"
+      },
+      {
+        "name": "piper",
+        "qty": 1,
+        "unit": "praf"
+      }
+    ],
+    "steps": [
+      "Taie cârnații felii groase, ceapa fâșii și ardeii cuburi.",
+      "Rumenește cârnații în ulei 5 minute și scoate-i.",
+      "În grăsimea rămasă călește ceapa 4 minute, apoi adaugă ardeii și usturoiul.",
+      "Gătește 6 minute, apoi adaugă boiaua, sare și piper.",
+      "Pune cârnații la loc, amestecă și mai ține pe foc 3 minute."
+    ]
+  },
+  {
+    "key": "pui-cu-lamaie-si-usturoi",
+    "title": "Pui cu lămâie și usturoi",
+    "category": "Feluri principale cu carne",
+    "description": "Piept de pui rumenit într-un sos proaspăt de lămâie, usturoi și unt. Un fel ușor și aromat.",
+    "prepMinutes": 25,
+    "difficulty": 1,
+    "cost": 1,
+    "servings": 4,
+    "ingredients": [
+      {
+        "name": "piept de pui",
+        "qty": 600,
+        "unit": "g"
+      },
+      {
+        "name": "lămâie",
+        "qty": 1,
+        "unit": "bucată"
+      },
+      {
+        "name": "usturoi",
+        "qty": 4,
+        "unit": "cățel"
+      },
+      {
+        "name": "unt",
+        "qty": 30,
+        "unit": "g"
+      },
+      {
+        "name": "făină",
+        "qty": 2,
+        "unit": "lingură"
+      },
+      {
+        "name": "ulei",
+        "qty": 2,
+        "unit": "lingură"
+      },
+      {
+        "name": "apă",
+        "qty": 100,
+        "unit": "ml"
+      },
+      {
+        "name": "sare",
+        "qty": 1,
+        "unit": "linguriță"
+      },
+      {
+        "name": "piper",
+        "qty": 1,
+        "unit": "praf"
+      },
+      {
+        "name": "pătrunjel",
+        "qty": 1,
+        "unit": "legătură",
+        "optional": true
+      }
+    ],
+    "steps": [
+      "Taie pieptul în felii subțiri și tăvălește-le prin făină amestecată cu sare și piper.",
+      "Rumenește feliile în ulei 3 minute pe fiecare parte și scoate-le.",
+      "În aceeași tigaie topește untul și călește usturoiul felii 30 de secunde.",
+      "Adaugă sucul de la lămâie și apa și fierbe 2 minute, până se leagă sosul.",
+      "Pune carnea înapoi în sos, mai ține 2 minute și presară pătrunjel."
+    ]
+  },
+  {
+    "key": "papricas-de-pui",
+    "title": "Papricaș de pui",
+    "category": "Feluri principale cu carne",
+    "description": "Papricaș cremos de pui cu multă boia și smântână, servit cu găluște sau tăiței. Un fel de familie, parfumat și satisfăcător.",
+    "prepMinutes": 45,
+    "difficulty": 2,
+    "cost": 1,
+    "servings": 4,
+    "ingredients": [
+      {
+        "name": "pulpe de pui",
+        "qty": 1,
+        "unit": "kg"
+      },
+      {
+        "name": "ceapă",
+        "qty": 2,
+        "unit": "bucată"
+      },
+      {
+        "name": "boia dulce",
+        "qty": 1,
+        "unit": "lingură"
+      },
+      {
+        "name": "pastă de tomate",
+        "qty": 1,
+        "unit": "lingură"
+      },
+      {
+        "name": "smântână",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "name": "ulei",
+        "qty": 3,
+        "unit": "lingură"
+      },
+      {
+        "name": "apă",
+        "qty": 400,
+        "unit": "ml"
+      },
+      {
+        "name": "sare",
+        "qty": 1,
+        "unit": "linguriță"
+      },
+      {
+        "name": "piper",
+        "qty": 1,
+        "unit": "praf"
+      }
+    ],
+    "steps": [
+      "Taie pulpele în bucăți și sărează-le.",
+      "Căleste ceapa tocată mărunt în ulei 5 minute, apoi ia oala de pe foc și amestecă boiaua.",
+      "Adaugă pasta de tomate și carnea și rumenește 5 minute.",
+      "Toarnă apa, acoperă și fierbe 25 de minute, până carnea e fragedă.",
+      "Amestecă smântâna cu puțin sos fierbinte și toarn-o în oală.",
+      "Mai fierbe 3 minute fără să dea în clocot și servește cu găluște sau tăiței."
+    ]
+  },
+  {
+    "key": "ostropel-de-pui",
+    "title": "Ostropel de pui",
+    "category": "Feluri principale cu carne",
+    "description": "Ostropel de pui cu sos de roșii și mult usturoi, specific bucătăriei românești. Se servește cu mămăligă.",
+    "prepMinutes": 50,
+    "difficulty": 2,
+    "cost": 1,
+    "servings": 4,
+    "ingredients": [
+      {
+        "name": "pulpe de pui",
+        "qty": 1,
+        "unit": "kg"
+      },
+      {
+        "name": "ceapă",
+        "qty": 2,
+        "unit": "bucată"
+      },
+      {
+        "name": "usturoi",
+        "qty": 6,
+        "unit": "cățel"
+      },
+      {
+        "name": "roșii din conservă",
+        "qty": 400,
+        "unit": "g"
+      },
+      {
+        "name": "ulei",
+        "qty": 3,
+        "unit": "lingură"
+      },
+      {
+        "name": "pastă de tomate",
+        "qty": 1,
+        "unit": "lingură"
+      },
+      {
+        "name": "apă",
+        "qty": 200,
+        "unit": "ml"
+      },
+      {
+        "name": "sare",
+        "qty": 1,
+        "unit": "linguriță"
+      },
+      {
+        "name": "piper",
+        "qty": 1,
+        "unit": "praf"
+      },
+      {
+        "name": "pătrunjel",
+        "qty": 1,
+        "unit": "legătură",
+        "optional": true
+      }
+    ],
+    "steps": [
+      "Taie pulpele în bucăți mai mici și sărează-le.",
+      "Rumenește puiul în ulei într-o cratiță 8 minute și scoate-l.",
+      "Căleste ceapa tocată 4 minute, adaugă pasta de tomate și roșiile și fierbe 5 minute.",
+      "Pune puiul înapoi, adaugă apa și acoperă.",
+      "Fierbe la foc mic 25 de minute, până carnea e fragedă.",
+      "Adaugă usturoiul pisat, piperul și pătrunjelul tocat și mai ține 2 minute pe foc."
+    ]
+  },
+  {
+    "key": "ciulama-de-pui",
+    "title": "Ciulama de pui",
+    "category": "Feluri principale cu carne",
+    "description": "Ciulama cremoasă de pui, într-un sos alb ușor, servită cu mămăligă. Un fel clasic, bun pentru zilele reci.",
+    "prepMinutes": 40,
+    "difficulty": 2,
+    "cost": 1,
+    "servings": 4,
+    "ingredients": [
+      {
+        "name": "piept de pui",
+        "qty": 700,
+        "unit": "g"
+      },
+      {
+        "name": "ceapă",
+        "qty": 1,
+        "unit": "bucată"
+      },
+      {
+        "name": "morcovi",
+        "qty": 1,
+        "unit": "bucată"
+      },
+      {
+        "name": "făină",
+        "qty": 3,
+        "unit": "lingură"
+      },
+      {
+        "name": "unt",
+        "qty": 2,
+        "unit": "lingură"
+      },
+      {
+        "name": "smântână",
+        "qty": 100,
+        "unit": "g"
+      },
+      {
+        "name": "apă",
+        "qty": 700,
+        "unit": "ml"
+      },
+      {
+        "name": "sare",
+        "qty": 1,
+        "unit": "linguriță"
+      },
+      {
+        "name": "piper",
+        "qty": 1,
+        "unit": "praf"
+      },
+      {
+        "name": "pătrunjel",
+        "qty": 1,
+        "unit": "legătură",
+        "optional": true
+      }
+    ],
+    "steps": [
+      "Pune puiul la fiert în apă cu ceapa, morcovul, sare și piper timp de 25 de minute.",
+      "Scoate carnea, lasă-o să se răcească puțin și taie-o în bucăți, iar supa o strecoară.",
+      "Topește untul într-o oală, adaugă făina și prăjește 1 minut fără să se rumenească.",
+      "Toarnă treptat 400 ml de supă de pui, amestecând continuu, până se îngroașă sosul.",
+      "Adaugă puiul și smântâna și fierbe 3 minute.",
+      "Servește cu mămăligă și pătrunjel."
+    ]
+  },
+  {
+    "key": "sarmale-in-foi-de-varza",
+    "title": "Sarmale în foi de varză",
+    "category": "Feluri principale cu carne",
+    "description": "Sarmale tradiționale cu carne și orez în foi de varză murată, fierte încet cu afumătură. Nelipsite de la masa de sărbătoare.",
+    "prepMinutes": 180,
+    "difficulty": 3,
+    "cost": 2,
+    "servings": 8,
+    "ingredients": [
+      {
+        "name": "varză murată",
+        "qty": 1,
+        "unit": "kg"
+      },
+      {
+        "name": "carne tocată de porc",
+        "qty": 800,
+        "unit": "g"
+      },
+      {
+        "name": "orez",
+        "qty": 100,
+        "unit": "g"
+      },
+      {
+        "name": "ceapă",
+        "qty": 2,
+        "unit": "bucată"
+      },
+      {
+        "name": "ulei",
+        "qty": 3,
+        "unit": "lingură"
+      },
+      {
+        "name": "pastă de tomate",
+        "qty": 2,
+        "unit": "lingură"
+      },
+      {
+        "name": "afumătură",
+        "qty": 300,
+        "unit": "g"
+      },
+      {
+        "name": "boia dulce",
+        "qty": 1,
+        "unit": "linguriță"
+      },
+      {
+        "name": "dafin",
+        "qty": 3,
+        "unit": "bucată"
+      },
+      {
+        "name": "sare",
+        "qty": 1,
+        "unit": "linguriță"
+      },
+      {
+        "name": "piper",
+        "qty": 1,
+        "unit": "linguriță"
+      },
+      {
+        "name": "mărar",
+        "qty": 1,
+        "unit": "legătură",
+        "optional": true
+      }
+    ],
+    "steps": [
+      "Desprinde foile de varză murată, taie nervurile groase și clătește-le dacă sunt prea acre.",
+      "Căleste ceapa tocată în ulei 5 minute și lasă-o să se răcească.",
+      "Amestecă carnea cu orezul spălat, ceapa, boia, sare și piper.",
+      "Pune o lingură de compoziție pe fiecare foaie și rulează, îndoind marginile.",
+      "Așază într-o oală pe un pat de varză tocată sarmalele și afumătura, adaugă pasta de tomate diluată cu apă și dafinul.",
+      "Acoperă cu apă și fierbe la foc mic 2 ore și jumătate.",
+      "Servește cu smântână, mămăligă și ardei iute, cu mărar deasupra."
+    ]
+  },
+  {
+    "key": "mici-la-gratar",
+    "title": "Mici la grătar",
+    "category": "Feluri principale cu carne",
+    "description": "Micii de casă, cu usturoi, boia și bicarbonat pentru textura clasică. Se fac la grătar și se mănâncă cu muștar și pâine.",
+    "prepMinutes": 60,
+    "difficulty": 2,
+    "cost": 1,
+    "servings": 6,
+    "ingredients": [
+      {
+        "name": "carne tocată mixtă",
+        "qty": 1,
+        "unit": "kg"
+      },
+      {
+        "name": "usturoi",
+        "qty": 6,
+        "unit": "cățel"
+      },
+      {
+        "name": "bicarbonat de sodiu",
+        "qty": 1,
+        "unit": "linguriță"
+      },
+      {
+        "name": "boia dulce",
+        "qty": 1,
+        "unit": "linguriță"
+      },
+      {
+        "name": "piper",
+        "qty": 1,
+        "unit": "linguriță"
+      },
+      {
+        "name": "sare",
+        "qty": 2,
+        "unit": "linguriță"
+      },
+      {
+        "name": "apă",
+        "qty": 100,
+        "unit": "ml"
+      },
+      {
+        "name": "chimion",
+        "qty": 1,
+        "unit": "linguriță",
+        "optional": true
+      },
+      {
+        "name": "muștar",
+        "qty": 2,
+        "unit": "lingură",
+        "optional": true
+      }
+    ],
+    "steps": [
+      "Pisează usturoiul cu sarea și amestecă-l cu apa.",
+      "Pune carnea într-un castron și adaugă boiaua, piperul, bicarbonatul și chimionul.",
+      "Toarnă apa cu usturoi treptat, frământând 10 minute până compoziția devine lipicioasă.",
+      "Acoperă și lasă la frigider cel puțin 30 de minute.",
+      "Formează rulouri de aproximativ 8 cm cu mâinile umede.",
+      "Coace micii pe grătar încins 10-12 minute, întorcându-i des, până se rumenesc uniform.",
+      "Servește cu muștar și pâine."
+    ]
+  },
+  {
+    "key": "tochitura-moldoveneasca",
+    "title": "Tochitură moldovenească",
+    "category": "Feluri principale cu carne",
+    "description": "Tochitură cu carne de porc și cârnați, gătită în sos cu vin și servită cu mămăligă și ou ochi. Un fel consistent din Moldova.",
+    "prepMinutes": 60,
+    "difficulty": 2,
+    "cost": 2,
+    "servings": 4,
+    "ingredients": [
+      {
+        "name": "carne de porc",
+        "qty": 600,
+        "unit": "g"
+      },
+      {
+        "name": "cârnați",
+        "qty": 300,
+        "unit": "g"
+      },
+      {
+        "name": "ceapă",
+        "qty": 1,
+        "unit": "bucată"
+      },
+      {
+        "name": "usturoi",
+        "qty": 4,
+        "unit": "cățel"
+      },
+      {
+        "name": "vin alb",
+        "qty": 100,
+        "unit": "ml"
+      },
+      {
+        "name": "ulei",
+        "qty": 2,
+        "unit": "lingură"
+      },
+      {
+        "name": "sare",
+        "qty": 1,
+        "unit": "linguriță"
+      },
+      {
+        "name": "piper",
+        "qty": 1,
+        "unit": "praf"
+      },
+      {
+        "name": "ouă",
+        "qty": 4,
+        "unit": "bucată"
+      },
+      {
+        "name": "brânză",
+        "qty": 100,
+        "unit": "g",
+        "optional": true
+      }
+    ],
+    "steps": [
+      "Taie carnea de porc cuburi și cârnații felii.",
+      "Rumenește carnea de porc în ulei încins 10 minute.",
+      "Adaugă ceapa tăiată și usturoiul și călește încă 5 minute.",
+      "Toarnă vinul, adaugă sare și piper, acoperă și fierbe la foc mic 25 de minute.",
+      "Adaugă cârnații și fierbe încă 10 minute, până sosul se leagă.",
+      "Prăjește ouă ochiuri și servește tochitura cu mămăligă, ou și brânză."
+    ]
+  },
+  {
+    "key": "friptura-de-porc-la-cuptor",
+    "title": "Friptură de porc la cuptor",
+    "category": "Feluri principale cu carne",
+    "description": "Friptură suculentă de porc cu usturoi, boia și cimbru, coaptă lent la cuptor până se rumenește frumos.",
+    "prepMinutes": 120,
+    "difficulty": 2,
+    "cost": 2,
+    "servings": 6,
+    "ingredients": [
+      {
+        "name": "ceafă de porc",
+        "qty": 1.5,
+        "unit": "kg"
+      },
+      {
+        "name": "usturoi",
+        "qty": 6,
+        "unit": "cățel"
+      },
+      {
+        "name": "boia dulce",
+        "qty": 1,
+        "unit": "lingură"
+      },
+      {
+        "name": "cimbru",
+        "qty": 1,
+        "unit": "linguriță"
+      },
+      {
+        "name": "ulei",
+        "qty": 3,
+        "unit": "lingură"
+      },
+      {
+        "name": "sare",
+        "qty": 2,
+        "unit": "linguriță"
+      },
+      {
+        "name": "piper",
+        "qty": 1,
+        "unit": "linguriță"
+      },
+      {
+        "name": "apă",
+        "qty": 200,
+        "unit": "ml"
+      },
+      {
+        "name": "cartofi",
+        "qty": 800,
+        "unit": "g",
+        "optional": true
+      }
+    ],
+    "steps": [
+      "Înțeapă carnea cu un cuțit și introdu felii de usturoi în tăieturi.",
+      "Freacă bucata de carne cu sare, piper, boia, cimbru și ulei.",
+      "Lasă carnea la marinat cel puțin 30 de minute.",
+      "Pune carnea într-o tavă cu apă, acoperită cu folie, și coace la 180°C timp de o oră jumătate.",
+      "Scoate folia, adaugă cartofii dacă folosești, și rumenește încă 20 de minute, ungând carnea cu sucul din tavă.",
+      "Lasă fripturea 10 minute să se odihnească și taie-o felii."
+    ]
+  },
+  {
+    "key": "mancare-de-mazare-cu-pui",
+    "title": "Mâncare de mazăre cu pui",
+    "category": "Feluri principale cu carne",
+    "description": "Mâncare de mazăre cu pulpe de pui, într-un sos ușor de roșii și mărar. Un clasic de casă, dulceag și aromat.",
+    "prepMinutes": 60,
+    "difficulty": 1,
+    "cost": 1,
+    "servings": 4,
+    "ingredients": [
+      {
+        "name": "pulpe de pui",
+        "qty": 800,
+        "unit": "g"
+      },
+      {
+        "name": "mazăre",
+        "qty": 500,
+        "unit": "g"
+      },
+      {
+        "name": "ceapă",
+        "qty": 1,
+        "unit": "bucată"
+      },
+      {
+        "name": "morcovi",
+        "qty": 1,
+        "unit": "bucată"
+      },
+      {
+        "name": "pastă de tomate",
+        "qty": 1,
+        "unit": "lingură"
+      },
+      {
+        "name": "ulei",
+        "qty": 3,
+        "unit": "lingură"
+      },
+      {
+        "name": "apă",
+        "qty": 600,
+        "unit": "ml"
+      },
+      {
+        "name": "sare",
+        "qty": 1,
+        "unit": "linguriță"
+      },
+      {
+        "name": "piper",
+        "qty": 1,
+        "unit": "praf"
+      },
+      {
+        "name": "mărar",
+        "qty": 1,
+        "unit": "legătură"
+      }
+    ],
+    "steps": [
+      "Taie pulpele în bucăți și rumenește-le în ulei 8 minute.",
+      "Adaugă ceapa tocată și morcovul ras și călește 4 minute.",
+      "Pune pasta de tomate și amestecă un minut.",
+      "Adaugă mazărea, apa, sare și piper și fierbe 30 de minute la foc mic.",
+      "Presară mărarul tocat și mai ține pe foc 3 minute."
+    ]
+  },
+  {
+    "key": "tocana-de-vita",
+    "title": "Tocană de vită",
+    "category": "Feluri principale cu carne",
+    "description": "Tocană de vită fragedă, gătită încet cu ceapă, morcovi și boia, în sos consistent. Se servește cu mămăligă sau cartofi.",
+    "prepMinutes": 120,
+    "difficulty": 2,
+    "cost": 2,
+    "servings": 6,
+    "ingredients": [
+      {
+        "name": "carne de vită",
+        "qty": 1,
+        "unit": "kg"
+      },
+      {
+        "name": "ceapă",
+        "qty": 3,
+        "unit": "bucată"
+      },
+      {
+        "name": "morcovi",
+        "qty": 2,
+        "unit": "bucată"
+      },
+      {
+        "name": "pastă de tomate",
+        "qty": 2,
+        "unit": "lingură"
+      },
+      {
+        "name": "boia dulce",
+        "qty": 1,
+        "unit": "lingură"
+      },
+      {
+        "name": "usturoi",
+        "qty": 3,
+        "unit": "cățel"
+      },
+      {
+        "name": "ulei",
+        "qty": 3,
+        "unit": "lingură"
+      },
+      {
+        "name": "apă",
+        "qty": 700,
+        "unit": "ml"
+      },
+      {
+        "name": "dafin",
+        "qty": 2,
+        "unit": "bucată"
+      },
+      {
+        "name": "sare",
+        "qty": 1,
+        "unit": "linguriță"
+      },
+      {
+        "name": "piper",
+        "qty": 1,
+        "unit": "praf"
+      }
+    ],
+    "steps": [
+      "Taie carnea de vită în cuburi de 3 cm.",
+      "Rumenește carnea în ulei încins, pe loturi, apoi pune-o deoparte.",
+      "Căleste ceapa tocată 6 minute, adaugă usturoiul, boiaua și pasta de tomate.",
+      "Pune carnea la loc, adaugă morcovii, dafinul, sare, piper și apa.",
+      "Fierbe acoperit la foc mic 90 de minute, până carnea e foarte fragedă.",
+      "Servește cu mămăligă."
+    ]
+  },
+  {
+    "key": "musaca-de-cartofi",
+    "title": "Musaca de cartofi",
+    "category": "Feluri principale cu carne",
+    "description": "Musaca de cartofi cu carne tocată și sos alb gratinat. Un fel la cuptor, consistent, cu multă aromă.",
+    "prepMinutes": 90,
+    "difficulty": 2,
+    "cost": 1,
+    "servings": 6,
+    "ingredients": [
+      {
+        "name": "cartofi",
+        "qty": 1,
+        "unit": "kg"
+      },
+      {
+        "name": "carne tocată de porc",
+        "qty": 500,
+        "unit": "g"
+      },
+      {
+        "name": "ceapă",
+        "qty": 1,
+        "unit": "bucată"
+      },
+      {
+        "name": "roșii",
+        "qty": 2,
+        "unit": "bucată"
+      },
+      {
+        "name": "ouă",
+        "qty": 2,
+        "unit": "bucată"
+      },
+      {
+        "name": "lapte",
+        "qty": 300,
+        "unit": "ml"
+      },
+      {
+        "name": "făină",
+        "qty": 2,
+        "unit": "lingură"
+      },
+      {
+        "name": "ulei",
+        "qty": 3,
+        "unit": "lingură"
+      },
+      {
+        "name": "sare",
+        "qty": 1,
+        "unit": "linguriță"
+      },
+      {
+        "name": "piper",
+        "qty": 1,
+        "unit": "praf"
+      },
+      {
+        "name": "pătrunjel",
+        "qty": 1,
+        "unit": "legătură",
+        "optional": true
+      }
+    ],
+    "steps": [
+      "Fierbe cartofii 15 minute, cojește-i și taie-i felii.",
+      "Căleste ceapa în ulei, adaugă carnea și rumenește 10 minute, apoi adaugă roșiile rase, sare și piper.",
+      "Pune în tavă jumătate din cartofi, peste ei compoziția de carne, apoi restul de cartofi.",
+      "Pentru sos, amestecă laptele cu făina și ouăle, apoi toarnă peste cartofi.",
+      "Coace la 190°C timp de 40 de minute, până se rumenește.",
+      "Lasă 10 minute să se odihnească, apoi taie porții."
+    ]
+  },
+  {
+    "key": "ardei-umpluti",
+    "title": "Ardei umpluți",
+    "category": "Feluri principale cu carne",
+    "description": "Ardei grași umpluți cu carne și orez, fierți în sos de roșii. Un preparat de vară, aromat și sățios.",
+    "prepMinutes": 90,
+    "difficulty": 2,
+    "cost": 2,
+    "servings": 6,
+    "ingredients": [
+      {
+        "name": "ardei gras",
+        "qty": 8,
+        "unit": "bucată"
+      },
+      {
+        "name": "carne tocată de porc",
+        "qty": 500,
+        "unit": "g"
+      },
+      {
+        "name": "orez",
+        "qty": 80,
+        "unit": "g"
+      },
+      {
+        "name": "ceapă",
+        "qty": 1,
+        "unit": "bucată"
+      },
+      {
+        "name": "roșii din conservă",
+        "qty": 400,
+        "unit": "g"
+      },
+      {
+        "name": "ulei",
+        "qty": 2,
+        "unit": "lingură"
+      },
+      {
+        "name": "pastă de tomate",
+        "qty": 1,
+        "unit": "lingură"
+      },
+      {
+        "name": "pătrunjel",
+        "qty": 1,
+        "unit": "legătură"
+      },
+      {
+        "name": "sare",
+        "qty": 1,
+        "unit": "linguriță"
+      },
+      {
+        "name": "piper",
+        "qty": 1,
+        "unit": "praf"
+      },
+      {
+        "name": "smântână",
+        "qty": 100,
+        "unit": "g",
+        "optional": true
+      }
+    ],
+    "steps": [
+      "Taie capacele ardeilor și curăță semințele.",
+      "Amestecă carnea cu orezul spălat, ceapa tocată, pătrunjelul, sare și piper.",
+      "Umple ardeii cu compoziția, nu prea strâns.",
+      "Așază ardeii în oală, adaugă roșiile, pasta de tomate și suficientă apă cât să-i acopere pe jumătate.",
+      "Fierbe la foc mic 50 de minute, acoperit.",
+      "Servește cu smântână."
+    ]
+  },
+  {
+    "key": "varza-calita-cu-carnati",
+    "title": "Varză călită cu cârnați",
+    "category": "Feluri principale cu carne",
+    "description": "Varză călită, dulce-acrișoară, cu cârnați afumați și boia. Un fel simplu de iarnă, bun cu mămăligă.",
+    "prepMinutes": 60,
+    "difficulty": 1,
+    "cost": 1,
+    "servings": 4,
+    "ingredients": [
+      {
+        "name": "varză",
+        "qty": 1,
+        "unit": "kg"
+      },
+      {
+        "name": "cârnați afumați",
+        "qty": 400,
+        "unit": "g"
+      },
+      {
+        "name": "ceapă",
+        "qty": 1,
+        "unit": "bucată"
+      },
+      {
+        "name": "ulei",
+        "qty": 3,
+        "unit": "lingură"
+      },
+      {
+        "name": "boia dulce",
+        "qty": 1,
+        "unit": "linguriță"
+      },
+      {
+        "name": "pastă de tomate",
+        "qty": 1,
+        "unit": "lingură"
+      },
+      {
+        "name": "apă",
+        "qty": 100,
+        "unit": "ml"
+      },
+      {
+        "name": "sare",
+        "qty": 1,
+        "unit": "linguriță"
+      },
+      {
+        "name": "piper",
+        "qty": 1,
+        "unit": "praf"
+      },
+      {
+        "name": "chimen",
+        "qty": 1,
+        "unit": "linguriță",
+        "optional": true
+      }
+    ],
+    "steps": [
+      "Taie varza fâșii subțiri, ceapa mărunt și cârnații felii.",
+      "Rumenește cârnații în ulei 5 minute și scoate-i.",
+      "Căleste ceapa 4 minute, adaugă varza și un praf de sare și gătește 10 minute, amestecând.",
+      "Adaugă boiaua, pasta de tomate, apa și chimenul.",
+      "Acoperă și fierbe la foc mic 25 de minute.",
+      "Pune cârnații la loc, mai fierbe 5 minute și servește."
+    ]
+  },
+  {
+    "key": "drob-de-miel",
+    "title": "Drob de miel",
+    "category": "Feluri principale cu carne",
+    "description": "Drob de miel de Paște, cu ouă fierte, verdeață și ficat. Un preparat festiv, copt la cuptor.",
+    "prepMinutes": 90,
+    "difficulty": 3,
+    "cost": 3,
+    "servings": 8,
+    "ingredients": [
+      {
+        "name": "drob de miel",
+        "qty": 600,
+        "unit": "g"
+      },
+      {
+        "name": "ouă",
+        "qty": 4,
+        "unit": "bucată"
+      },
+      {
+        "name": "ceapă verde",
+        "qty": 2,
+        "unit": "legătură"
+      },
+      {
+        "name": "mărar",
+        "qty": 1,
+        "unit": "legătură"
+      },
+      {
+        "name": "pătrunjel",
+        "qty": 1,
+        "unit": "legătură"
+      },
+      {
+        "name": "pâine",
+        "qty": 2,
+        "unit": "felie"
+      },
+      {
+        "name": "lapte",
+        "qty": 50,
+        "unit": "ml"
+      },
+      {
+        "name": "sare",
+        "qty": 1,
+        "unit": "linguriță"
+      },
+      {
+        "name": "piper",
+        "qty": 1,
+        "unit": "linguriță"
+      }
+    ],
+    "steps": [
+      "Fierbe drobul 10 minute în apă cu sare, apoi taie-l mărunt.",
+      "Înmoaie pâinea în lapte și stoarc-o.",
+      "Fierbe 2 ouă tari și taie-le jumătăți.",
+      "Amestecă drobul cu verdeața tocată, pâinea, 2 ouă crude, sare și piper.",
+      "Întinde jumătate din compoziție într-o tavă, așază ouăle fierte, apoi acoperă cu restul.",
+      "Coace la 180°C timp de 40 de minute, până se rumenește. Lasă să se răcească înainte de tăiat felii."
+    ]
+  },
+  {
+    "key": "pulpe-de-pui-la-cuptor-cu-cartofi",
+    "title": "Pulpe de pui la cuptor cu cartofi",
+    "category": "Feluri principale cu carne",
+    "description": "Pulpe de pui crocante, coapte împreună cu cartofi aurii, usturoi și boia. Simplu și mereu apreciat.",
+    "prepMinutes": 75,
+    "difficulty": 1,
+    "cost": 1,
+    "servings": 4,
+    "ingredients": [
+      {
+        "name": "pulpe de pui",
+        "qty": 1,
+        "unit": "kg"
+      },
+      {
+        "name": "cartofi",
+        "qty": 1,
+        "unit": "kg"
+      },
+      {
+        "name": "usturoi",
+        "qty": 5,
+        "unit": "cățel"
+      },
+      {
+        "name": "boia dulce",
+        "qty": 1,
+        "unit": "lingură"
+      },
+      {
+        "name": "ulei",
+        "qty": 3,
+        "unit": "lingură"
+      },
+      {
+        "name": "cimbru",
+        "qty": 1,
+        "unit": "linguriță"
+      },
+      {
+        "name": "sare",
+        "qty": 2,
+        "unit": "linguriță"
+      },
+      {
+        "name": "piper",
+        "qty": 1,
+        "unit": "linguriță"
+      }
+    ],
+    "steps": [
+      "Curăță și taie cartofii în sferturi.",
+      "Amestecă uleiul cu usturoiul pisat, boia, cimbru, sare și piper.",
+      "Unge pulpele și cartofii cu amestecul și lasă-i 15 minute.",
+      "Pune totul într-o tavă și coace la 200°C timp de 50 de minute.",
+      "Întoarce-le o dată la jumătate și servește fierbinte."
+    ]
+  },
+  {
+    "key": "chiftele-marinate",
+    "title": "Chiftele marinate",
+    "category": "Feluri principale cu carne",
+    "description": "Chiftele de casă prăjite și apoi lăsate în sos de roșii. Se mănâncă calde sau reci, cu pâine.",
+    "prepMinutes": 60,
+    "difficulty": 2,
+    "cost": 1,
+    "servings": 6,
+    "ingredients": [
+      {
+        "name": "carne tocată mixtă",
+        "qty": 700,
+        "unit": "g"
+      },
+      {
+        "name": "ceapă",
+        "qty": 2,
+        "unit": "bucată"
+      },
+      {
+        "name": "ouă",
+        "qty": 1,
+        "unit": "bucată"
+      },
+      {
+        "name": "pâine",
+        "qty": 2,
+        "unit": "felie"
+      },
+      {
+        "name": "pastă de tomate",
+        "qty": 2,
+        "unit": "lingură"
+      },
+      {
+        "name": "usturoi",
+        "qty": 3,
+        "unit": "cățel"
+      },
+      {
+        "name": "ulei",
+        "qty": 150,
+        "unit": "ml"
+      },
+      {
+        "name": "sare",
+        "qty": 1,
+        "unit": "linguriță"
+      },
+      {
+        "name": "piper",
+        "qty": 1,
+        "unit": "linguriță"
+      },
+      {
+        "name": "oțet",
+        "qty": 1,
+        "unit": "lingură"
+      },
+      {
+        "name": "apă",
+        "qty": 300,
+        "unit": "ml"
+      }
+    ],
+    "steps": [
+      "Amestecă carnea cu o ceapă rasă, oul, pâinea înmuiată, sare și piper.",
+      "Formează chiftele și prăjește-le în ulei 4 minute pe fiecare parte.",
+      "Căleste a doua ceapă tocată, adaugă pasta de tomate, apa, oțetul și usturoiul.",
+      "Fierbe sosul 10 minute, apoi pune chiftelele în el.",
+      "Lasă la foc mic 15 minute, apoi servește cu pâine."
+    ]
+  },
+  {
+    "key": "stufat-de-miel",
+    "title": "Stufat de miel",
+    "category": "Feluri principale cu carne",
+    "description": "Stufat de miel cu ceapă verde, usturoi verde și mărar, o mâncare proaspătă de primăvară.",
+    "prepMinutes": 90,
+    "difficulty": 2,
+    "cost": 3,
+    "servings": 6,
+    "ingredients": [
+      {
+        "name": "carne de miel",
+        "qty": 1,
+        "unit": "kg"
+      },
+      {
+        "name": "ceapă verde",
+        "qty": 3,
+        "unit": "legătură"
+      },
+      {
+        "name": "usturoi verde",
+        "qty": 3,
+        "unit": "bucată"
+      },
+      {
+        "name": "mărar",
+        "qty": 1,
+        "unit": "legătură"
+      },
+      {
+        "name": "pătrunjel",
+        "qty": 1,
+        "unit": "legătură"
+      },
+      {
+        "name": "ulei",
+        "qty": 3,
+        "unit": "lingură"
+      },
+      {
+        "name": "apă",
+        "qty": 500,
+        "unit": "ml"
+      },
+      {
+        "name": "sare",
+        "qty": 1,
+        "unit": "linguriță"
+      },
+      {
+        "name": "piper",
+        "qty": 1,
+        "unit": "linguriță"
+      },
+      {
+        "name": "ouă",
+        "qty": 2,
+        "unit": "bucată",
+        "optional": true
+      }
+    ],
+    "steps": [
+      "Taie carnea de miel în bucăți și rumenește-o în ulei 10 minute.",
+      "Adaugă ceapa verde și usturoiul verde tocate și călește 5 minute.",
+      "Toarnă apa, sare și piper și fierbe acoperit 50 de minute.",
+      "Adaugă mărarul și pătrunjelul tocate.",
+      "Dacă dorești, bate ouăle și toarnă-le în stufat, amestecând, și servește cu pâine."
+    ]
+  },
+  {
+    "key": "iahnie-de-fasole-cu-carnati",
+    "title": "Iahnie de fasole cu cârnați",
+    "category": "Feluri principale cu carne",
+    "description": "Iahnie de fasole albă cu cârnați afumați, gătită încet cu ceapă și boia. Un fel țărănesc, bun în zilele reci.",
+    "prepMinutes": 90,
+    "difficulty": 1,
+    "cost": 1,
+    "servings": 6,
+    "ingredients": [
+      {
+        "name": "fasole albă",
+        "qty": 500,
+        "unit": "g"
+      },
+      {
+        "name": "cârnați afumați",
+        "qty": 400,
+        "unit": "g"
+      },
+      {
+        "name": "ceapă",
+        "qty": 2,
+        "unit": "bucată"
+      },
+      {
+        "name": "usturoi",
+        "qty": 3,
+        "unit": "cățel"
+      },
+      {
+        "name": "ulei",
+        "qty": 3,
+        "unit": "lingură"
+      },
+      {
+        "name": "boia dulce",
+        "qty": 1,
+        "unit": "lingură"
+      },
+      {
+        "name": "pastă de tomate",
+        "qty": 1,
+        "unit": "lingură"
+      },
+      {
+        "name": "dafin",
+        "qty": 2,
+        "unit": "bucată"
+      },
+      {
+        "name": "sare",
+        "qty": 1,
+        "unit": "linguriță"
+      },
+      {
+        "name": "apă",
+        "qty": 1,
+        "unit": "l"
+      }
+    ],
+    "steps": [
+      "Înmoaie fasolea peste noapte, apoi fierbe-o 40 de minute și scurge-o păstrând apa.",
+      "Căleste ceapa în ulei 6 minute, adaugă usturoiul, boiaua și pasta de tomate.",
+      "Adaugă fasolea, dafinul și cârnații felii cu 500 ml din apa de fiert.",
+      "Fierbe la foc mic 30 de minute, până se îngroașă.",
+      "Sărează după gust și servește cu ceapă crudă."
+    ]
+  },
+  {
+    "key": "gulas-de-vita",
+    "title": "Gulaș de vită",
+    "category": "Feluri principale cu carne",
+    "description": "Gulaș cu carne de vită, cartofi și mult ardei dulce, un fel consistent, cu sos bogat.",
+    "prepMinutes": 120,
+    "difficulty": 2,
+    "cost": 2,
+    "servings": 6,
+    "ingredients": [
+      {
+        "name": "carne de vită",
+        "qty": 1,
+        "unit": "kg"
+      },
+      {
+        "name": "cartofi",
+        "qty": 500,
+        "unit": "g"
+      },
+      {
+        "name": "ceapă",
+        "qty": 3,
+        "unit": "bucată"
+      },
+      {
+        "name": "ardei gras",
+        "qty": 2,
+        "unit": "bucată"
+      },
+      {
+        "name": "boia dulce",
+        "qty": 2,
+        "unit": "lingură"
+      },
+      {
+        "name": "pastă de tomate",
+        "qty": 2,
+        "unit": "lingură"
+      },
+      {
+        "name": "usturoi",
+        "qty": 3,
+        "unit": "cățel"
+      },
+      {
+        "name": "ulei",
+        "qty": 3,
+        "unit": "lingură"
+      },
+      {
+        "name": "apă",
+        "qty": 1,
+        "unit": "l"
+      },
+      {
+        "name": "sare",
+        "qty": 1,
+        "unit": "linguriță"
+      },
+      {
+        "name": "piper",
+        "qty": 1,
+        "unit": "praf"
+      }
+    ],
+    "steps": [
+      "Taie carnea cuburi și ceapa mărunt.",
+      "Căleste ceapa în ulei 8 minute, apoi adaugă carnea și rumenește 10 minute.",
+      "Adaugă boiaua, pasta de tomate și usturoiul și amestecă un minut.",
+      "Toarnă apa, sare și piper și fierbe acoperit 75 de minute.",
+      "Adaugă cartofii și ardeii cuburi și mai fierbe 20 de minute.",
+      "Servește cald."
+    ]
+  },
+  {
+    "key": "ciolan-cu-varza",
+    "title": "Ciolan cu varză",
+    "category": "Feluri principale cu carne",
+    "description": "Ciolan de porc fiert și apoi rumenit, servit peste varză călită. Un fel de iarnă, sățios și aromat.",
+    "prepMinutes": 150,
+    "difficulty": 2,
+    "cost": 2,
+    "servings": 4,
+    "ingredients": [
+      {
+        "name": "ciolan de porc",
+        "qty": 1.2,
+        "unit": "kg"
+      },
+      {
+        "name": "varză murată",
+        "qty": 800,
+        "unit": "g"
+      },
+      {
+        "name": "ceapă",
+        "qty": 1,
+        "unit": "bucată"
+      },
+      {
+        "name": "usturoi",
+        "qty": 4,
+        "unit": "cățel"
+      },
+      {
+        "name": "boia dulce",
+        "qty": 1,
+        "unit": "lingură"
+      },
+      {
+        "name": "ulei",
+        "qty": 2,
+        "unit": "lingură"
+      },
+      {
+        "name": "dafin",
+        "qty": 2,
+        "unit": "bucată"
+      },
+      {
+        "name": "sare",
+        "qty": 1,
+        "unit": "linguriță"
+      },
+      {
+        "name": "piper boabe",
+        "qty": 1,
+        "unit": "linguriță"
+      }
+    ],
+    "steps": [
+      "Fierbe ciolanul 90 de minute în apă cu sare, dafin și piper boabe.",
+      "Scoate ciolanul și așază-l într-o tavă; păstrează 200 ml din zeamă.",
+      "Căleste ceapa în ulei, adaugă varza, usturoiul, boiaua și zeama păstrată.",
+      "Gătește varza 20 de minute.",
+      "Rumenește ciolanul la cuptor 25 de minute la 220°C.",
+      "Servește ciolanul peste varză."
+    ]
+  }
+]

@@ -1,0 +1,476 @@
+[
+  {
+    "key": "musaca-de-vinete-ioana",
+    "author": "ioana",
+    "title": "Musaca de vinete ca la bunica",
+    "category": "Feluri principale cu carne",
+    "description": "Straturi de vinete prăjite și carne tocată cu roșii, acoperite cu un sos alb gratinat. Rețeta de duminică a bunicii mele.",
+    "prepMinutes": 45,
+    "difficulty": 2,
+    "cost": 2,
+    "servings": 6,
+    "ingredients": [
+      {
+        "name": "vinete",
+        "qty": 3,
+        "unit": "bucată"
+      },
+      {
+        "name": "carne tocată mixtă",
+        "qty": 500,
+        "unit": "g"
+      },
+      {
+        "name": "ceapă roșie",
+        "qty": 1,
+        "unit": "bucată"
+      },
+      {
+        "name": "roșii",
+        "qty": 3,
+        "unit": "bucată"
+      },
+      {
+        "name": "ouă",
+        "qty": 2,
+        "unit": "bucată"
+      },
+      {
+        "name": "lapte",
+        "qty": 300,
+        "unit": "ml"
+      },
+      {
+        "name": "făină",
+        "qty": 2,
+        "unit": "lingură"
+      },
+      {
+        "name": "unt",
+        "qty": 30,
+        "unit": "g"
+      },
+      {
+        "name": "cașcaval",
+        "qty": 100,
+        "unit": "g"
+      },
+      {
+        "name": "ulei",
+        "qty": 4,
+        "unit": "lingură"
+      },
+      {
+        "name": "sare",
+        "qty": 1,
+        "unit": "praf"
+      },
+      {
+        "name": "piper",
+        "qty": 1,
+        "unit": "praf"
+      },
+      {
+        "name": "pătrunjel",
+        "qty": 1,
+        "unit": "legătură",
+        "optional": true
+      }
+    ],
+    "steps": [
+      "Taie vinetele felii de 1 cm, sărează-le și lasă-le 10 minute, apoi șterge-le de apă.",
+      "Prăjește feliile de vinete în ulei încins, pe ambele părți, și pune-le pe hârtie absorbantă.",
+      "Călește ceapa tocată, adaugă carnea tocată și roșiile tăiate cubulețe; gătește 10 minute, cu sare și piper.",
+      "Pentru sos topește untul, adaugă făina, apoi laptele treptat, amestecând până se îngroașă; ia de pe foc și încorporează ouăle.",
+      "Așază într-o tavă straturi alternative de vinete și carne, încheind cu vinete.",
+      "Toarnă sosul alb deasupra, presară cașcavalul ras și coace 20 de minute la 190°C, până se rumenește."
+    ]
+  },
+  {
+    "key": "placinta-cu-dovleac-ioana",
+    "author": "ioana",
+    "title": "Plăcintă cu dovleac și scorțișoară",
+    "category": "Deserturi",
+    "description": "Plăcintă în foi subțiri, cu umplutură de dovleac copt, nucă și scorțișoară. Miroase a toamnă în toată casa.",
+    "prepMinutes": 70,
+    "difficulty": 2,
+    "cost": 1,
+    "servings": 8,
+    "ingredients": [
+      {
+        "name": "dovleac",
+        "qty": 1,
+        "unit": "kg"
+      },
+      {
+        "name": "foi de plăcintă",
+        "qty": 400,
+        "unit": "g"
+      },
+      {
+        "name": "nuci",
+        "qty": 100,
+        "unit": "g"
+      },
+      {
+        "name": "scorțișoară",
+        "qty": 2,
+        "unit": "linguriță"
+      },
+      {
+        "name": "zahăr",
+        "qty": 120,
+        "unit": "g"
+      },
+      {
+        "name": "unt",
+        "qty": 80,
+        "unit": "g"
+      },
+      {
+        "name": "zahăr pudră",
+        "qty": 2,
+        "unit": "lingură",
+        "optional": true
+      }
+    ],
+    "steps": [
+      "Curăță dovleacul de coajă și semințe și dă-l pe răzătoarea mare.",
+      "Înăbușă dovleacul ras într-o tigaie, 10 minute, până lasă zeama, apoi scurge-l bine.",
+      "Amestecă dovleacul cu zahărul, scorțișoara și nucile măcinate.",
+      "Unge foile cu unt topit, presară umplutură pe fiecare și rulează-le sub formă de sul.",
+      "Așază rulourile în tavă, unge-le cu unt și coace 35 de minute la 180°C.",
+      "Lasă plăcinta să se răcească puțin și pudreaz-o cu zahăr pudră înainte de servire."
+    ]
+  },
+  {
+    "key": "langosi-cu-branza",
+    "title": "Langoși cu brânză",
+    "category": "Aperitive și gustări",
+    "description": "Langoși pufoși, prăjiți în ulei, umpluți cu telemea sărată. Gustarea preferată de la târg, făcută acasă.",
+    "prepMinutes": 90,
+    "difficulty": 2,
+    "cost": 1,
+    "servings": 6,
+    "ingredients": [
+      {
+        "name": "făină",
+        "qty": 500,
+        "unit": "g"
+      },
+      {
+        "name": "drojdie",
+        "qty": 20,
+        "unit": "g"
+      },
+      {
+        "name": "lapte",
+        "qty": 250,
+        "unit": "ml"
+      },
+      {
+        "name": "telemea",
+        "qty": 300,
+        "unit": "g"
+      },
+      {
+        "name": "brânză de oi sărată",
+        "qty": 100,
+        "unit": "g",
+        "freeText": true,
+        "optional": true
+      },
+      {
+        "name": "zahăr",
+        "qty": 1,
+        "unit": "linguriță"
+      },
+      {
+        "name": "sare",
+        "qty": 1,
+        "unit": "linguriță"
+      },
+      {
+        "name": "ulei",
+        "qty": 500,
+        "unit": "ml"
+      },
+      {
+        "name": "mărar",
+        "qty": 1,
+        "unit": "legătură",
+        "optional": true
+      }
+    ],
+    "steps": [
+      "Dizolvă drojdia în laptele călduț cu zahărul și lasă 10 minute să se activeze.",
+      "Adaugă făina și sarea și frământă un aluat moale; lasă-l să crească acoperit o oră.",
+      "Sfărâmă telemeaua și amestec-o cu mărarul tocat.",
+      "Împarte aluatul în 12 bucăți, întinde fiecare bucată, pune brânză la mijloc și închide marginile.",
+      "Aplatizează ușor langoșii și prăjește-i în ulei încins, câte 2 minute pe fiecare parte.",
+      "Scoate-i pe hârtie absorbantă și servește-i calzi."
+    ]
+  },
+  {
+    "key": "placinta-cu-varza-aluat-dospit",
+    "title": "Plăcintă cu varză în aluat dospit",
+    "category": "Aperitive și gustări",
+    "description": "Plăcintă rumenă, cu aluat pufos și umplutură de varză călită cu ceapă și piper. Merge și în post.",
+    "prepMinutes": 120,
+    "difficulty": 2,
+    "cost": 1,
+    "servings": 8,
+    "ingredients": [
+      {
+        "name": "făină",
+        "qty": 600,
+        "unit": "g"
+      },
+      {
+        "name": "drojdie",
+        "qty": 25,
+        "unit": "g"
+      },
+      {
+        "name": "varză",
+        "qty": 1,
+        "unit": "kg"
+      },
+      {
+        "name": "ceapă",
+        "qty": 2,
+        "unit": "bucată"
+      },
+      {
+        "name": "apă",
+        "qty": 300,
+        "unit": "ml"
+      },
+      {
+        "name": "ulei",
+        "qty": 100,
+        "unit": "ml"
+      },
+      {
+        "name": "sare",
+        "qty": 1,
+        "unit": "linguriță"
+      },
+      {
+        "name": "piper",
+        "qty": 1,
+        "unit": "praf"
+      },
+      {
+        "name": "mărar",
+        "qty": 1,
+        "unit": "legătură",
+        "optional": true
+      }
+    ],
+    "steps": [
+      "Dizolvă drojdia în apa călduță, adaugă făina, sarea și jumătate din ulei și frământă un aluat elastic.",
+      "Lasă aluatul să crească acoperit 45 de minute.",
+      "Taie varza fideluță și ceapa mărunt și călește-le în uleiul rămas 25 de minute, cu sare și piper.",
+      "Împarte aluatul în două și întinde o foaie pe fundul tăvii unse.",
+      "Întinde umplutura răcită, presară mărar și acoperă cu a doua foaie de aluat.",
+      "Coace plăcinta 35 de minute la 180°C, până se rumenește frumos."
+    ]
+  },
+  {
+    "key": "perisoare-la-cuptor-sos-rosii",
+    "title": "Perișoare la cuptor cu sos de roșii",
+    "category": "Feluri principale cu carne",
+    "description": "Perișoare fragede din carne și orez, coapte într-un sos gros de roșii cu cimbru.",
+    "prepMinutes": 60,
+    "difficulty": 1,
+    "cost": 2,
+    "servings": 4,
+    "ingredients": [
+      {
+        "name": "carne tocată mixtă",
+        "qty": 600,
+        "unit": "g"
+      },
+      {
+        "name": "orez",
+        "qty": 80,
+        "unit": "g"
+      },
+      {
+        "name": "ceapă",
+        "qty": 1,
+        "unit": "bucată"
+      },
+      {
+        "name": "ouă",
+        "qty": 1,
+        "unit": "bucată"
+      },
+      {
+        "name": "roșii din conservă",
+        "qty": 400,
+        "unit": "g"
+      },
+      {
+        "name": "cimbru",
+        "qty": 1,
+        "unit": "linguriță"
+      },
+      {
+        "name": "sare",
+        "qty": 1,
+        "unit": "linguriță"
+      },
+      {
+        "name": "piper",
+        "qty": 1,
+        "unit": "praf"
+      },
+      {
+        "name": "pătrunjel",
+        "qty": 1,
+        "unit": "legătură",
+        "optional": true
+      }
+    ],
+    "steps": [
+      "Spală orezul și amestecă-l cu carnea, ceapa rasă, oul, sare și piper.",
+      "Formează perișoare cât o nucă și așază-le într-o tavă.",
+      "Amestecă roșiile din conservă cu cimbrul, o cană de apă și puțină sare.",
+      "Toarnă sosul peste perișoare, acoperă tava cu folie și coace 30 de minute la 190°C.",
+      "Scoate folia și mai lasă 15 minute, apoi presară pătrunjel tocat."
+    ]
+  },
+  {
+    "key": "salata-de-fasole-rosie-ceapa-rosie",
+    "title": "Salată de fasole roșie cu ceapă roșie și porumb",
+    "category": "Salate",
+    "description": "Salată colorată, gata în 10 minute, cu fasole roșie, porumb dulce și ceapă roșie. Este de post.",
+    "prepMinutes": 10,
+    "difficulty": 1,
+    "cost": 1,
+    "servings": 2,
+    "ingredients": [
+      {
+        "name": "fasole din conservă",
+        "qty": 400,
+        "unit": "g"
+      },
+      {
+        "name": "porumb din conservă",
+        "qty": 200,
+        "unit": "g"
+      },
+      {
+        "name": "ceapă roșie",
+        "qty": 1,
+        "unit": "bucată"
+      },
+      {
+        "name": "ulei de măsline",
+        "qty": 3,
+        "unit": "lingură"
+      },
+      {
+        "name": "oțet",
+        "qty": 1,
+        "unit": "lingură"
+      },
+      {
+        "name": "sare",
+        "qty": 1,
+        "unit": "praf"
+      },
+      {
+        "name": "pătrunjel",
+        "qty": 1,
+        "unit": "legătură",
+        "optional": true
+      }
+    ],
+    "steps": [
+      "Scurge și clătește fasolea și porumbul din conservă.",
+      "Taie ceapa roșie în semicercuri subțiri.",
+      "Amestecă uleiul de măsline cu oțetul și sarea într-un dressing.",
+      "Combină toate ingredientele, toarnă dressingul și presară pătrunjel tocat."
+    ]
+  },
+  {
+    "key": "tacos-cu-carne-tocata",
+    "title": "Tacos cu carne tocată și ceapă roșie",
+    "category": "Feluri principale cu carne",
+    "description": "Cină rapidă: lipii calde umplute cu carne tocată condimentată, roșii, ceapă roșie și cașcaval.",
+    "prepMinutes": 25,
+    "difficulty": 1,
+    "cost": 2,
+    "servings": 4,
+    "ingredients": [
+      {
+        "name": "carne tocată mixtă",
+        "qty": 500,
+        "unit": "g"
+      },
+      {
+        "name": "lipie",
+        "qty": 8,
+        "unit": "bucată"
+      },
+      {
+        "name": "ceapă roșie",
+        "qty": 1,
+        "unit": "bucată"
+      },
+      {
+        "name": "roșii",
+        "qty": 2,
+        "unit": "bucată"
+      },
+      {
+        "name": "cașcaval",
+        "qty": 100,
+        "unit": "g"
+      },
+      {
+        "name": "boia dulce",
+        "qty": 1,
+        "unit": "linguriță"
+      },
+      {
+        "name": "chimion",
+        "qty": 1,
+        "unit": "linguriță"
+      },
+      {
+        "name": "ulei",
+        "qty": 1,
+        "unit": "lingură"
+      },
+      {
+        "name": "sare",
+        "qty": 1,
+        "unit": "praf"
+      },
+      {
+        "name": "smântână",
+        "qty": 100,
+        "unit": "g",
+        "optional": true
+      },
+      {
+        "name": "sos chipotle",
+        "qty": 2,
+        "unit": "lingură",
+        "freeText": true,
+        "optional": true
+      }
+    ],
+    "steps": [
+      "Rumenește carnea tocată în ulei, 8 minute, sfărâmând-o cu o lingură de lemn.",
+      "Adaugă boia, chimion și sare și mai gătește 2 minute.",
+      "Taie roșiile cubulețe și ceapa roșie mărunt; rade cașcavalul.",
+      "Încălzește lipiile într-o tigaie uscată, câte 30 de secunde pe fiecare parte.",
+      "Umple lipiile cu carne, roșii, ceapă și cașcaval și servește cu smântână."
+    ]
+  }
+]

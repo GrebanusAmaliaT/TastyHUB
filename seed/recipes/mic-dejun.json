@@ -1,0 +1,798 @@
+[
+  {
+    "key": "omleta-cu-branza",
+    "title": "Omletă cu brânză",
+    "category": "Mic dejun",
+    "description": "O omletă pufoasă cu brânză topită, gata în câteva minute. Perfectă pentru o dimineață grăbită.",
+    "prepMinutes": 10,
+    "difficulty": 1,
+    "cost": 1,
+    "servings": 2,
+    "ingredients": [
+      {
+        "name": "ouă",
+        "qty": 4,
+        "unit": "bucată"
+      },
+      {
+        "name": "brânză",
+        "qty": 80,
+        "unit": "g"
+      },
+      {
+        "name": "lapte",
+        "qty": 2,
+        "unit": "lingură"
+      },
+      {
+        "name": "unt",
+        "qty": 1,
+        "unit": "lingură"
+      },
+      {
+        "name": "sare",
+        "qty": 1,
+        "unit": "praf"
+      },
+      {
+        "name": "piper",
+        "qty": 1,
+        "unit": "praf"
+      },
+      {
+        "name": "pătrunjel",
+        "qty": 1,
+        "unit": "lingură",
+        "optional": true
+      }
+    ],
+    "steps": [
+      "Bate ouăle cu laptele, sarea și piperul într-un bol până se omogenizează.",
+      "Rade sau mărunțește brânza.",
+      "Topește untul într-o tigaie antiaderentă la foc mediu.",
+      "Toarnă compoziția de ouă și lasă-o 1-2 minute, până începe să se închege la margini.",
+      "Presară brânza pe jumătate din omletă și îndoaie-o în două.",
+      "Mai ține 1 minut pe foc, apoi servește presărată cu pătrunjel."
+    ]
+  },
+  {
+    "key": "ochiuri-romanesti",
+    "title": "Ochiuri românești cu ceapă verde",
+    "category": "Mic dejun",
+    "description": "Ochiuri crocante la margini, cu gălbenușul fluid, servite cu ceapă verde și pâine proaspătă.",
+    "prepMinutes": 10,
+    "difficulty": 1,
+    "cost": 1,
+    "servings": 2,
+    "ingredients": [
+      {
+        "name": "ouă",
+        "qty": 4,
+        "unit": "bucată"
+      },
+      {
+        "name": "ulei",
+        "qty": 2,
+        "unit": "lingură"
+      },
+      {
+        "name": "sare",
+        "qty": 1,
+        "unit": "praf"
+      },
+      {
+        "name": "piper",
+        "qty": 1,
+        "unit": "praf"
+      },
+      {
+        "name": "ceapă verde",
+        "qty": 2,
+        "unit": "bucată",
+        "optional": true
+      },
+      {
+        "name": "pâine",
+        "qty": 4,
+        "unit": "felie"
+      }
+    ],
+    "steps": [
+      "Încinge uleiul într-o tigaie la foc mediu.",
+      "Sparge ouăle cu grijă în tigaie, fără să rupi gălbenușurile.",
+      "Sărează și piperează, apoi acoperă tigaia cu un capac 2-3 minute, până se albește albușul.",
+      "Taie ceapa verde mărunt.",
+      "Servește ochiurile cu pâine și ceapă verde."
+    ]
+  },
+  {
+    "key": "mamaliga-cu-branza-si-smantana",
+    "title": "Mămăligă cu brânză și smântână",
+    "category": "Mic dejun",
+    "description": "Mămăligă caldă, cremoasă, cu brânză sărată și smântână groasă. Simplu, hrănitor și foarte românesc.",
+    "prepMinutes": 30,
+    "difficulty": 1,
+    "cost": 1,
+    "servings": 4,
+    "ingredients": [
+      {
+        "name": "mălai",
+        "qty": 200,
+        "unit": "g"
+      },
+      {
+        "name": "apă",
+        "qty": 800,
+        "unit": "ml"
+      },
+      {
+        "name": "sare",
+        "qty": 1,
+        "unit": "linguriță"
+      },
+      {
+        "name": "brânză",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "name": "smântână",
+        "qty": 200,
+        "unit": "g"
+      },
+      {
+        "name": "unt",
+        "qty": 1,
+        "unit": "lingură",
+        "optional": true
+      }
+    ],
+    "steps": [
+      "Fierbe apa cu sarea într-o oală cu fundul gros.",
+      "Toarnă mălaiul în ploaie, amestecând continuu cu un tel.",
+      "Coboară focul și fierbe 15-20 minute, amestecând des, până se desprinde de pe pereți.",
+      "Adaugă untul, dacă folosești, și amestecă.",
+      "Pune mămăliga în farfurii, adaugă brânza mărunțită și smântâna.",
+      "Servește imediat, cât e fierbinte."
+    ]
+  },
+  {
+    "key": "oua-cu-jumari",
+    "title": "Ouă cu jumări",
+    "category": "Mic dejun",
+    "description": "Ouă ochiuri făcute în jumări rumenite, un mic dejun consistent de la țară.",
+    "prepMinutes": 15,
+    "difficulty": 1,
+    "cost": 1,
+    "servings": 2,
+    "ingredients": [
+      {
+        "name": "jumări",
+        "qty": 100,
+        "unit": "g"
+      },
+      {
+        "name": "ouă",
+        "qty": 4,
+        "unit": "bucată"
+      },
+      {
+        "name": "ceapă",
+        "qty": 1,
+        "unit": "bucată"
+      },
+      {
+        "name": "sare",
+        "qty": 1,
+        "unit": "praf"
+      },
+      {
+        "name": "piper",
+        "qty": 1,
+        "unit": "praf"
+      },
+      {
+        "name": "pâine",
+        "qty": 2,
+        "unit": "felie",
+        "optional": true
+      }
+    ],
+    "steps": [
+      "Taie ceapa mărunt.",
+      "Încălzește jumările într-o tigaie la foc mic, până se topește puțin grăsimea.",
+      "Adaugă ceapa și călește 3 minute, până se înmoaie.",
+      "Sparge ouăle peste jumări și sărează ușor, jumările fiind deja sărate.",
+      "Acoperă și gătește 3-4 minute, până se închid albușurile.",
+      "Piperează și servește cu pâine."
+    ]
+  },
+  {
+    "key": "sandvis-cu-sunca-si-cascaval",
+    "title": "Sandviș cu șuncă și cașcaval",
+    "category": "Mic dejun",
+    "description": "Sandviș rapid, cu pâine rumenită, șuncă fină și cașcaval topit.",
+    "prepMinutes": 10,
+    "difficulty": 1,
+    "cost": 1,
+    "servings": 2,
+    "ingredients": [
+      {
+        "name": "pâine",
+        "qty": 4,
+        "unit": "felie"
+      },
+      {
+        "name": "șuncă",
+        "qty": 4,
+        "unit": "felie"
+      },
+      {
+        "name": "cașcaval",
+        "qty": 4,
+        "unit": "felie"
+      },
+      {
+        "name": "unt",
+        "qty": 1,
+        "unit": "lingură"
+      },
+      {
+        "name": "roșii",
+        "qty": 1,
+        "unit": "bucată",
+        "optional": true
+      },
+      {
+        "name": "muștar",
+        "qty": 1,
+        "unit": "linguriță",
+        "optional": true
+      }
+    ],
+    "steps": [
+      "Unge feliile de pâine cu unt.",
+      "Pe două felii pune șunca, cașcavalul și feliile subțiri de roșie.",
+      "Adaugă muștar dacă îți place și acoperă cu celelalte felii.",
+      "Rumenește sandvișurile într-o tigaie sau la sandwich maker 2-3 minute pe fiecare parte.",
+      "Taie în două și servește cald."
+    ]
+  },
+  {
+    "key": "terci-de-ovaz-cu-banane",
+    "title": "Terci de ovăz cu banane",
+    "category": "Mic dejun",
+    "description": "Terci cremos de ovăz, îndulcit cu miere și acoperit cu felii de banană. Sățios și sănătos.",
+    "prepMinutes": 10,
+    "difficulty": 1,
+    "cost": 1,
+    "servings": 2,
+    "ingredients": [
+      {
+        "name": "fulgi de ovăz",
+        "qty": 100,
+        "unit": "g"
+      },
+      {
+        "name": "lapte",
+        "qty": 400,
+        "unit": "ml"
+      },
+      {
+        "name": "banane",
+        "qty": 1,
+        "unit": "bucată"
+      },
+      {
+        "name": "miere",
+        "qty": 1,
+        "unit": "lingură"
+      },
+      {
+        "name": "scorțișoară",
+        "qty": 1,
+        "unit": "praf",
+        "optional": true
+      },
+      {
+        "name": "nuci",
+        "qty": 2,
+        "unit": "lingură",
+        "optional": true
+      }
+    ],
+    "steps": [
+      "Pune fulgii de ovăz și laptele într-o cratiță.",
+      "Fierbe la foc mic 5-7 minute, amestecând, până se îngroașă.",
+      "Adaugă mierea și amestecă.",
+      "Taie banana felii.",
+      "Toarnă terciul în boluri și pune deasupra banana, scorțișoara și nucile."
+    ]
+  },
+  {
+    "key": "shakshuka",
+    "title": "Shakshuka",
+    "category": "Mic dejun",
+    "description": "Ouă poșate într-un sos de roșii cu ardei și condimente. Un mic dejun gustos, cu influențe din Orientul Mijlociu.",
+    "prepMinutes": 30,
+    "difficulty": 2,
+    "cost": 1,
+    "servings": 3,
+    "ingredients": [
+      {
+        "name": "ouă",
+        "qty": 4,
+        "unit": "bucată"
+      },
+      {
+        "name": "roșii din conservă",
+        "qty": 400,
+        "unit": "g"
+      },
+      {
+        "name": "ceapă",
+        "qty": 1,
+        "unit": "bucată"
+      },
+      {
+        "name": "ardei gras",
+        "qty": 1,
+        "unit": "bucată"
+      },
+      {
+        "name": "usturoi",
+        "qty": 2,
+        "unit": "cățel"
+      },
+      {
+        "name": "boia dulce",
+        "qty": 1,
+        "unit": "linguriță"
+      },
+      {
+        "name": "chimion",
+        "qty": 1,
+        "unit": "linguriță"
+      },
+      {
+        "name": "ulei",
+        "qty": 2,
+        "unit": "lingură"
+      },
+      {
+        "name": "sare",
+        "qty": 1,
+        "unit": "praf"
+      },
+      {
+        "name": "pătrunjel",
+        "qty": 1,
+        "unit": "lingură",
+        "optional": true
+      }
+    ],
+    "steps": [
+      "Taie ceapa și ardeiul cubulețe, iar usturoiul mărunt.",
+      "Încălzește uleiul într-o tigaie adâncă și călește ceapa și ardeiul 5 minute.",
+      "Adaugă usturoiul, boiaua și chimionul și amestecă 30 de secunde.",
+      "Toarnă roșiile, sărează și fierbe 10 minute, până sosul se îngroașă.",
+      "Fă patru adâncituri în sos și sparge câte un ou în fiecare.",
+      "Acoperă și gătește 5-6 minute, până se prind albușurile, apoi presară pătrunjel."
+    ]
+  },
+  {
+    "key": "salata-de-vinete-pe-paine",
+    "title": "Salată de vinete pe pâine",
+    "category": "Mic dejun",
+    "description": "Salată de vinete coapte, cu ulei și ceapă, întinsă pe pâine proaspătă. Gust de vară, oricând.",
+    "prepMinutes": 60,
+    "difficulty": 2,
+    "cost": 1,
+    "servings": 4,
+    "ingredients": [
+      {
+        "name": "vinete",
+        "qty": 3,
+        "unit": "bucată"
+      },
+      {
+        "name": "ceapă",
+        "qty": 1,
+        "unit": "bucată"
+      },
+      {
+        "name": "ulei",
+        "qty": 4,
+        "unit": "lingură"
+      },
+      {
+        "name": "sare",
+        "qty": 1,
+        "unit": "linguriță"
+      },
+      {
+        "name": "pâine",
+        "qty": 4,
+        "unit": "felie"
+      },
+      {
+        "name": "roșii",
+        "qty": 1,
+        "unit": "bucată",
+        "optional": true
+      }
+    ],
+    "steps": [
+      "Coace vinetele întregi pe plită sau în cuptor la 220 grade, până se înmoaie și pielea se arde, circa 30-40 minute.",
+      "Lasă-le la scurs și răcit într-o strecurătoare, apoi curăță-le de coajă.",
+      "Toacă vinetele cu un cuțit de lemn sau de plastic, până se face o pastă.",
+      "Adaugă treptat uleiul, amestecând, și sare după gust.",
+      "Pune ceapa tocată mărunt și amestecă.",
+      "Întinde salata pe felii de pâine și servește cu felii de roșie."
+    ]
+  },
+  {
+    "key": "pancakes-cu-sirop-de-artar",
+    "title": "Pancakes cu sirop de arțar",
+    "category": "Mic dejun",
+    "description": "Pancakes pufoase, în stil american, servite cu sirop de arțar și fructe.",
+    "prepMinutes": 25,
+    "difficulty": 1,
+    "cost": 2,
+    "servings": 3,
+    "ingredients": [
+      {
+        "name": "făină",
+        "qty": 200,
+        "unit": "g"
+      },
+      {
+        "name": "lapte",
+        "qty": 250,
+        "unit": "ml"
+      },
+      {
+        "name": "ouă",
+        "qty": 1,
+        "unit": "bucată"
+      },
+      {
+        "name": "zahăr",
+        "qty": 2,
+        "unit": "lingură"
+      },
+      {
+        "name": "praf de copt",
+        "qty": 2,
+        "unit": "linguriță"
+      },
+      {
+        "name": "unt",
+        "qty": 2,
+        "unit": "lingură"
+      },
+      {
+        "name": "sirop de arțar",
+        "qty": 4,
+        "unit": "lingură"
+      },
+      {
+        "name": "afine",
+        "qty": 50,
+        "unit": "g",
+        "optional": true
+      }
+    ],
+    "steps": [
+      "Amestecă făina, zahărul, praful de copt și un praf de sare.",
+      "Bate oul cu laptele și 1 lingură de unt topit.",
+      "Toarnă amestecul lichid peste cel uscat și amestecă scurt, fără să omogenizezi complet.",
+      "Încinge o tigaie și unge-o cu puțin unt.",
+      "Toarnă câte un polonic mic de aluat și coace până apar bule la suprafață, apoi întoarce și mai coace 1 minut.",
+      "Servește turnul de pancakes cu sirop de arțar și afine."
+    ]
+  },
+  {
+    "key": "papara-cu-branza",
+    "title": "Papară cu brânză",
+    "category": "Mic dejun",
+    "description": "Papară de la țară, cu pâine înmuiată în supă caldă, usturoi și brânză. Mic dejun consistent și ieftin.",
+    "prepMinutes": 20,
+    "difficulty": 1,
+    "cost": 1,
+    "servings": 2,
+    "ingredients": [
+      {
+        "name": "pâine",
+        "qty": 4,
+        "unit": "felie"
+      },
+      {
+        "name": "apă",
+        "qty": 500,
+        "unit": "ml"
+      },
+      {
+        "name": "usturoi",
+        "qty": 2,
+        "unit": "cățel"
+      },
+      {
+        "name": "ulei",
+        "qty": 1,
+        "unit": "lingură"
+      },
+      {
+        "name": "sare",
+        "qty": 1,
+        "unit": "praf"
+      },
+      {
+        "name": "brânză",
+        "qty": 80,
+        "unit": "g"
+      },
+      {
+        "name": "smântână",
+        "qty": 3,
+        "unit": "lingură",
+        "optional": true
+      }
+    ],
+    "steps": [
+      "Fierbe apa cu un praf de sare.",
+      "Rupe pâinea bucăți în boluri.",
+      "Încălzește uleiul și rumenește ușor usturoiul zdrobit, 30 de secunde.",
+      "Toarnă apa fierbinte peste pâine și adaugă usturoiul cu ulei.",
+      "Presară brânza ras și pune smântâna deasupra."
+    ]
+  },
+  {
+    "key": "oua-cu-rosii-si-telemea",
+    "title": "Ouă cu roșii și telemea",
+    "category": "Mic dejun",
+    "description": "Omletă rustică cu roșii coapte și telemea, un mic dejun proaspăt și sățios.",
+    "prepMinutes": 15,
+    "difficulty": 1,
+    "cost": 1,
+    "servings": 2,
+    "ingredients": [
+      {
+        "name": "ouă",
+        "qty": 4,
+        "unit": "bucată"
+      },
+      {
+        "name": "roșii",
+        "qty": 2,
+        "unit": "bucată"
+      },
+      {
+        "name": "telemea",
+        "qty": 80,
+        "unit": "g"
+      },
+      {
+        "name": "ulei",
+        "qty": 1,
+        "unit": "lingură"
+      },
+      {
+        "name": "sare",
+        "qty": 1,
+        "unit": "praf"
+      },
+      {
+        "name": "piper",
+        "qty": 1,
+        "unit": "praf"
+      },
+      {
+        "name": "mărar",
+        "qty": 1,
+        "unit": "lingură",
+        "optional": true
+      }
+    ],
+    "steps": [
+      "Taie roșiile cubulețe și telemeaua mărunt.",
+      "Încinge uleiul în tigaie și călește roșiile 3-4 minute.",
+      "Bate ouăle cu sare și piper și toarnă-le peste roșii.",
+      "Presară telemeaua și amestecă ușor, până ouăle se prind dar rămân fragede.",
+      "Servește cu mărar tocat."
+    ]
+  },
+  {
+    "key": "budinca-de-chia-cu-lapte",
+    "title": "Budincă de chia cu fructe",
+    "category": "Mic dejun",
+    "description": "Budincă cremoasă de chia, pregătită de seara, cu fructe proaspete. Un mic dejun rece, fără gătit.",
+    "prepMinutes": 10,
+    "difficulty": 1,
+    "cost": 2,
+    "servings": 2,
+    "ingredients": [
+      {
+        "name": "semințe de chia",
+        "qty": 4,
+        "unit": "lingură"
+      },
+      {
+        "name": "lapte",
+        "qty": 300,
+        "unit": "ml"
+      },
+      {
+        "name": "miere",
+        "qty": 1,
+        "unit": "lingură"
+      },
+      {
+        "name": "căpșuni",
+        "qty": 100,
+        "unit": "g"
+      },
+      {
+        "name": "vanilie",
+        "qty": 1,
+        "unit": "praf",
+        "optional": true
+      }
+    ],
+    "steps": [
+      "Amestecă semințele de chia cu laptele, mierea și vanilia.",
+      "Lasă 5 minute, apoi amestecă din nou ca să nu se formeze cocoloașe.",
+      "Acoperă și pune la frigider cel puțin 4 ore, de preferat peste noapte.",
+      "Taie căpșunile bucăți.",
+      "Toarnă budinca în pahare și pune deasupra căpșunile."
+    ]
+  },
+  {
+    "key": "branza-de-vaci-cu-smantana-si-ceapa-verde",
+    "title": "Brânză de vaci cu smântână și ceapă verde",
+    "category": "Mic dejun",
+    "description": "Brânză de vaci cremoasă cu smântână, ceapă verde și mărar, ideală pe pâine prăjită.",
+    "prepMinutes": 10,
+    "difficulty": 1,
+    "cost": 1,
+    "servings": 2,
+    "ingredients": [
+      {
+        "name": "brânză de vaci",
+        "qty": 250,
+        "unit": "g"
+      },
+      {
+        "name": "smântână",
+        "qty": 3,
+        "unit": "lingură"
+      },
+      {
+        "name": "ceapă verde",
+        "qty": 3,
+        "unit": "bucată"
+      },
+      {
+        "name": "mărar",
+        "qty": 1,
+        "unit": "lingură"
+      },
+      {
+        "name": "sare",
+        "qty": 1,
+        "unit": "praf"
+      },
+      {
+        "name": "pâine",
+        "qty": 4,
+        "unit": "felie"
+      }
+    ],
+    "steps": [
+      "Taie ceapa verde și mărarul mărunt.",
+      "Amestecă brânza de vaci cu smântâna într-un bol.",
+      "Adaugă ceapa, mărarul și sarea și amestecă.",
+      "Prăjește feliile de pâine.",
+      "Întinde crema pe pâinea prăjită și servește."
+    ]
+  },
+  {
+    "key": "oua-fierte-moi-cu-paine-prajita",
+    "title": "Ouă fierte moi cu pâine prăjită",
+    "category": "Mic dejun",
+    "description": "Ouă fierte moi, cu gălbenuș lichid, servite cu bețișoare de pâine prăjită cu unt.",
+    "prepMinutes": 12,
+    "difficulty": 1,
+    "cost": 1,
+    "servings": 2,
+    "ingredients": [
+      {
+        "name": "ouă",
+        "qty": 4,
+        "unit": "bucată"
+      },
+      {
+        "name": "pâine",
+        "qty": 4,
+        "unit": "felie"
+      },
+      {
+        "name": "unt",
+        "qty": 1,
+        "unit": "lingură"
+      },
+      {
+        "name": "sare",
+        "qty": 1,
+        "unit": "praf"
+      },
+      {
+        "name": "apă",
+        "qty": 1,
+        "unit": "l"
+      }
+    ],
+    "steps": [
+      "Fierbe apa într-o cratiță.",
+      "Scufundă ouăle cu grijă cu o lingură și fierbe-le exact 6 minute.",
+      "Scoate-le și răcește-le 30 de secunde sub apă rece.",
+      "Prăjește pâinea, unge-o cu unt și taie-o în fâșii.",
+      "Servește ouăle decapitate, cu sare, și înmoaie fâșiile în gălbenuș."
+    ]
+  },
+  {
+    "key": "toast-francez",
+    "title": "Toast francez",
+    "category": "Mic dejun",
+    "description": "Felii de pâine înmuiate în ou și lapte, rumenite în unt și presărate cu scorțișoară.",
+    "prepMinutes": 15,
+    "difficulty": 1,
+    "cost": 1,
+    "servings": 2,
+    "ingredients": [
+      {
+        "name": "pâine",
+        "qty": 4,
+        "unit": "felie"
+      },
+      {
+        "name": "ouă",
+        "qty": 2,
+        "unit": "bucată"
+      },
+      {
+        "name": "lapte",
+        "qty": 100,
+        "unit": "ml"
+      },
+      {
+        "name": "unt",
+        "qty": 1,
+        "unit": "lingură"
+      },
+      {
+        "name": "zahăr",
+        "qty": 1,
+        "unit": "lingură"
+      },
+      {
+        "name": "scorțișoară",
+        "qty": 1,
+        "unit": "linguriță"
+      },
+      {
+        "name": "miere",
+        "qty": 2,
+        "unit": "lingură",
+        "optional": true
+      }
+    ],
+    "steps": [
+      "Bate ouăle cu laptele, zahărul și scorțișoara într-o farfurie adâncă.",
+      "Înmoaie fiecare felie de pâine în amestec, câteva secunde pe fiecare parte.",
+      "Topește untul într-o tigaie la foc mediu.",
+      "Prăjește feliile 2-3 minute pe fiecare parte, până se rumenesc.",
+      "Servește cu miere."
+    ]
+  }
+]

@@ -1,0 +1,1291 @@
+[
+  {
+    "key": "papanasi-cu-smantana",
+    "title": "Papanași cu smântână și dulceață",
+    "category": "Deserturi",
+    "description": "Gogoși fragede din brânză de vaci, prăjiți aurii și serviți cu smântână groasă și dulceață de vișine. Desertul moldovenesc preferat al tuturor.",
+    "prepMinutes": 50,
+    "difficulty": 2,
+    "cost": 1,
+    "servings": 4,
+    "ingredients": [
+      {
+        "name": "brânză de vaci",
+        "qty": 500,
+        "unit": "g"
+      },
+      {
+        "name": "ouă",
+        "qty": 2,
+        "unit": "bucată"
+      },
+      {
+        "name": "făină",
+        "qty": 200,
+        "unit": "g"
+      },
+      {
+        "name": "zahăr",
+        "qty": 3,
+        "unit": "lingură"
+      },
+      {
+        "name": "praf de copt",
+        "qty": 1,
+        "unit": "linguriță"
+      },
+      {
+        "name": "sare",
+        "qty": 1,
+        "unit": "praf"
+      },
+      {
+        "name": "ulei",
+        "qty": 500,
+        "unit": "ml"
+      },
+      {
+        "name": "smântână",
+        "qty": 200,
+        "unit": "g"
+      },
+      {
+        "name": "gem",
+        "qty": 150,
+        "unit": "g"
+      }
+    ],
+    "steps": [
+      "Amestecă brânza de vaci cu ouăle și zahărul până obții o compoziție omogenă.",
+      "Adaugă făina amestecată cu praful de copt și sarea și frământă ușor, până se leagă aluatul.",
+      "Formează bile mici și apoi fă câte o gaură în mijloc, cu degetul înmuiat în făină.",
+      "Încinge uleiul într-o cratiță adâncă la foc mediu.",
+      "Prăjește papanașii câte câțiva, 3-4 minute pe fiecare parte, până se rumenesc frumos.",
+      "Scoate-i pe un prosop de hârtie, apoi servește-i calzi cu smântână și dulceață."
+    ]
+  },
+  {
+    "key": "clatite-cu-gem",
+    "title": "Clătite cu gem",
+    "category": "Deserturi",
+    "description": "Clătite subțiri și moi, unse cu gem și rulate, bune la micul dejun sau ca desert rapid. Se fac în doar câteva minute din ingrediente simple.",
+    "prepMinutes": 30,
+    "difficulty": 1,
+    "cost": 1,
+    "servings": 4,
+    "ingredients": [
+      {
+        "name": "făină",
+        "qty": 200,
+        "unit": "g"
+      },
+      {
+        "name": "lapte",
+        "qty": 400,
+        "unit": "ml"
+      },
+      {
+        "name": "ouă",
+        "qty": 2,
+        "unit": "bucată"
+      },
+      {
+        "name": "zahăr",
+        "qty": 1,
+        "unit": "lingură"
+      },
+      {
+        "name": "sare",
+        "qty": 1,
+        "unit": "praf"
+      },
+      {
+        "name": "ulei",
+        "qty": 3,
+        "unit": "lingură"
+      },
+      {
+        "name": "gem",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "name": "zahăr pudră",
+        "qty": 2,
+        "unit": "lingură",
+        "optional": true
+      }
+    ],
+    "steps": [
+      "Bate ouăle cu zahărul și sarea într-un bol mare.",
+      "Adaugă jumătate din lapte și făina, apoi amestecă fără cocoloașe.",
+      "Toarnă restul de lapte și 2 linguri de ulei și lasă aluatul să se odihnească 10 minute.",
+      "Unge o tigaie cu puțin ulei și încinge-o bine.",
+      "Toarnă o polonic mic de aluat, răsucește tigaia și coace clătita 1 minut pe fiecare parte.",
+      "Unge clătitele cu gem, rulează-le și presară zahăr pudră deasupra."
+    ]
+  },
+  {
+    "key": "placinta-cu-mere",
+    "title": "Plăcintă cu mere",
+    "category": "Deserturi",
+    "description": "Plăcintă cu aluat fraged și umplutură de mere parfumate cu scorțișoară. Miroase a casă încă de când intră în cuptor.",
+    "prepMinutes": 75,
+    "difficulty": 2,
+    "cost": 1,
+    "servings": 8,
+    "ingredients": [
+      {
+        "name": "făină",
+        "qty": 350,
+        "unit": "g"
+      },
+      {
+        "name": "unt",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "name": "zahăr",
+        "qty": 120,
+        "unit": "g"
+      },
+      {
+        "name": "ouă",
+        "qty": 1,
+        "unit": "bucată"
+      },
+      {
+        "name": "smântână",
+        "qty": 3,
+        "unit": "lingură"
+      },
+      {
+        "name": "mere",
+        "qty": 1,
+        "unit": "kg"
+      },
+      {
+        "name": "scorțișoară",
+        "qty": 1,
+        "unit": "linguriță"
+      },
+      {
+        "name": "zahăr pudră",
+        "qty": 2,
+        "unit": "lingură",
+        "optional": true
+      }
+    ],
+    "steps": [
+      "Freacă untul rece cu făina și 2 linguri de zahăr până obții o textură de firimituri.",
+      "Adaugă oul și smântâna și frământă rapid un aluat, apoi lasă-l 30 de minute la rece.",
+      "Curăță merele, rade-le grosier și amestecă-le cu restul de zahăr și scorțișoara.",
+      "Împarte aluatul în două, întinde o foaie și așeaz-o într-o tavă de 24 cm.",
+      "Pune umplutura de mere, acoperă cu a doua foaie și împunge-o cu furculița.",
+      "Coace la 180°C timp de 40 de minute, până devine aurie, apoi pudrează cu zahăr pudră."
+    ]
+  },
+  {
+    "key": "prajitura-de-post-cu-mere",
+    "title": "Prăjitură de post cu mere și scorțișoară",
+    "category": "Deserturi",
+    "description": "Prăjitură pufoasă fără ouă și lactate, plină de bucăți de mere și scorțișoară. Perfectă pentru zilele de post.",
+    "prepMinutes": 60,
+    "difficulty": 1,
+    "cost": 1,
+    "servings": 8,
+    "ingredients": [
+      {
+        "name": "făină",
+        "qty": 300,
+        "unit": "g"
+      },
+      {
+        "name": "zahăr",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "name": "ulei",
+        "qty": 100,
+        "unit": "ml"
+      },
+      {
+        "name": "apă",
+        "qty": 150,
+        "unit": "ml"
+      },
+      {
+        "name": "praf de copt",
+        "qty": 2,
+        "unit": "linguriță"
+      },
+      {
+        "name": "mere",
+        "qty": 4,
+        "unit": "bucată"
+      },
+      {
+        "name": "scorțișoară",
+        "qty": 2,
+        "unit": "linguriță"
+      },
+      {
+        "name": "nuci",
+        "qty": 50,
+        "unit": "g",
+        "optional": true
+      }
+    ],
+    "steps": [
+      "Încălzește cuptorul la 180°C și tapetează o tavă mică cu hârtie de copt.",
+      "Amestecă făina cu zahărul, praful de copt și scorțișoara.",
+      "Adaugă uleiul și apa și mixează până obții un aluat neted.",
+      "Curăță merele, taie-le cubulețe și încorporează-le în aluat, împreună cu nucile.",
+      "Toarnă compoziția în tavă și netezește blatul.",
+      "Coace 40-45 de minute, până când scobitoarea iese curată, apoi lasă prăjitura să se răcească."
+    ]
+  },
+  {
+    "key": "cozonac",
+    "title": "Cozonac cu nucă",
+    "category": "Deserturi",
+    "description": "Cozonacul tradițional de sărbători, pufos și plin de umplutură de nucă. Cere răbdare, dar rezultatul merită.",
+    "prepMinutes": 180,
+    "difficulty": 3,
+    "cost": 2,
+    "servings": 12,
+    "ingredients": [
+      {
+        "name": "făină",
+        "qty": 600,
+        "unit": "g"
+      },
+      {
+        "name": "lapte",
+        "qty": 250,
+        "unit": "ml"
+      },
+      {
+        "name": "drojdie",
+        "qty": 25,
+        "unit": "g"
+      },
+      {
+        "name": "zahăr",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "name": "ouă",
+        "qty": 3,
+        "unit": "bucată"
+      },
+      {
+        "name": "unt",
+        "qty": 100,
+        "unit": "g"
+      },
+      {
+        "name": "nuci",
+        "qty": 250,
+        "unit": "g"
+      },
+      {
+        "name": "cacao",
+        "qty": 2,
+        "unit": "lingură"
+      },
+      {
+        "name": "coajă de lămâie",
+        "qty": 1,
+        "unit": "linguriță",
+        "optional": true
+      },
+      {
+        "name": "sare",
+        "qty": 1,
+        "unit": "praf"
+      }
+    ],
+    "steps": [
+      "Dizolvă drojdia în laptele călduț cu o lingură de zahăr și 2 linguri de făină și lasă 15 minute să crească.",
+      "Amestecă restul făinii cu 70 g zahăr, sare, 2 ouă, drojdia activată și coaja de lămâie și frământă 10 minute.",
+      "Adaugă 70 g unt moale și frământă până aluatul devine elastic, apoi lasă-l la dospit o oră.",
+      "Macină nucile și amestecă-le cu cacaua, restul de zahăr și puțin lapte cald, până obții o cremă groasă.",
+      "Întinde aluatul, unge-l cu umplutura, rulează-l și așază-l într-o formă de cozonac tapetată cu hârtie.",
+      "Lasă 30 de minute la crescut, unge cu ou bătut și coace la 170°C timp de 50 de minute."
+    ]
+  },
+  {
+    "key": "chec-marmorat",
+    "title": "Chec marmorat",
+    "category": "Deserturi",
+    "description": "Chec pufos cu dungi de cacao, simplu de făcut și bun la o cafea. Rămâne moale câteva zile.",
+    "prepMinutes": 75,
+    "difficulty": 1,
+    "cost": 1,
+    "servings": 10,
+    "ingredients": [
+      {
+        "name": "făină",
+        "qty": 250,
+        "unit": "g"
+      },
+      {
+        "name": "zahăr",
+        "qty": 200,
+        "unit": "g"
+      },
+      {
+        "name": "unt",
+        "qty": 200,
+        "unit": "g"
+      },
+      {
+        "name": "ouă",
+        "qty": 4,
+        "unit": "bucată"
+      },
+      {
+        "name": "lapte",
+        "qty": 100,
+        "unit": "ml"
+      },
+      {
+        "name": "praf de copt",
+        "qty": 2,
+        "unit": "linguriță"
+      },
+      {
+        "name": "cacao",
+        "qty": 3,
+        "unit": "lingură"
+      },
+      {
+        "name": "vanilie",
+        "qty": 1,
+        "unit": "linguriță"
+      }
+    ],
+    "steps": [
+      "Încălzește cuptorul la 170°C și unge o formă de chec cu unt.",
+      "Mixează untul moale cu zahărul până devine cremos, apoi adaugă ouăle pe rând.",
+      "Încorporează făina cu praful de copt, laptele și vanilia.",
+      "Separă o treime din compoziție și amestec-o cu cacaua.",
+      "Toarnă în formă alternativ aluatul alb și cel de cacao, apoi trasează spirale cu un băț.",
+      "Coace 50-55 de minute, până când scobitoarea iese curată, și lasă să se răcească în formă."
+    ]
+  },
+  {
+    "key": "salam-de-biscuiti",
+    "title": "Salam de biscuiți",
+    "category": "Deserturi",
+    "description": "Desertul copilăriei din biscuiți, cacao și nuci, tăiat felii după ce se răcește bine. Nu necesită coacere.",
+    "prepMinutes": 240,
+    "difficulty": 1,
+    "cost": 1,
+    "servings": 10,
+    "ingredients": [
+      {
+        "name": "biscuiți",
+        "qty": 400,
+        "unit": "g"
+      },
+      {
+        "name": "unt",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "name": "zahăr",
+        "qty": 100,
+        "unit": "g"
+      },
+      {
+        "name": "cacao",
+        "qty": 3,
+        "unit": "lingură"
+      },
+      {
+        "name": "lapte",
+        "qty": 100,
+        "unit": "ml"
+      },
+      {
+        "name": "nuci",
+        "qty": 100,
+        "unit": "g"
+      },
+      {
+        "name": "esență de rom",
+        "qty": 1,
+        "unit": "linguriță",
+        "optional": true
+      }
+    ],
+    "steps": [
+      "Sfărâmă biscuiții în bucăți mici, nu prea fine.",
+      "Topește untul cu zahărul, cacaua și laptele la foc mic, amestecând până se omogenizează.",
+      "Ia de pe foc, adaugă esența de rom și lasă siropul să se răcorească puțin.",
+      "Amestecă biscuiții și nucile tocate cu crema de ciocolată.",
+      "Răstoarnă compoziția pe folie alimentară și modeleaz-o sub formă de salam.",
+      "Păstrează la frigider minimum 4 ore, apoi taie felii."
+    ]
+  },
+  {
+    "key": "gogosi",
+    "title": "Gogoși pufoase",
+    "category": "Deserturi",
+    "description": "Gogoși aurii și pufoase, pudrate cu zahăr sau umplute cu gem. Se mănâncă cel mai bine calde.",
+    "prepMinutes": 90,
+    "difficulty": 2,
+    "cost": 1,
+    "servings": 12,
+    "ingredients": [
+      {
+        "name": "făină",
+        "qty": 500,
+        "unit": "g"
+      },
+      {
+        "name": "lapte",
+        "qty": 250,
+        "unit": "ml"
+      },
+      {
+        "name": "drojdie",
+        "qty": 20,
+        "unit": "g"
+      },
+      {
+        "name": "zahăr",
+        "qty": 60,
+        "unit": "g"
+      },
+      {
+        "name": "ouă",
+        "qty": 1,
+        "unit": "bucată"
+      },
+      {
+        "name": "unt",
+        "qty": 40,
+        "unit": "g"
+      },
+      {
+        "name": "sare",
+        "qty": 1,
+        "unit": "praf"
+      },
+      {
+        "name": "ulei",
+        "qty": 500,
+        "unit": "ml"
+      },
+      {
+        "name": "zahăr pudră",
+        "qty": 4,
+        "unit": "lingură"
+      }
+    ],
+    "steps": [
+      "Dizolvă drojdia în laptele călduț cu o lingură de zahăr și lasă 10 minute.",
+      "Amestecă făina cu restul de zahăr, sare, ou și untul topit, apoi adaugă drojdia și frământă un aluat elastic.",
+      "Lasă aluatul la dospit 45 de minute, până își dublează volumul.",
+      "Întinde-l la 1,5 cm grosime și taie rondele cu un pahar, făcând o gaură mică în centru.",
+      "Lasă gogoșile 15 minute la crescut, apoi prăjește-le în ulei încins la foc mediu, 2 minute pe fiecare parte.",
+      "Scurge-le pe hârtie de bucătărie și pudrează-le cu zahăr pudră."
+    ]
+  },
+  {
+    "key": "tiramisu",
+    "title": "Tiramisu",
+    "category": "Deserturi",
+    "description": "Desert italian cremos, cu pișcoturi îmbibate în cafea și cremă de mascarpone. Se face fără coacere.",
+    "prepMinutes": 270,
+    "difficulty": 2,
+    "cost": 2,
+    "servings": 8,
+    "ingredients": [
+      {
+        "name": "mascarpone",
+        "qty": 500,
+        "unit": "g"
+      },
+      {
+        "name": "ouă",
+        "qty": 4,
+        "unit": "bucată"
+      },
+      {
+        "name": "zahăr",
+        "qty": 100,
+        "unit": "g"
+      },
+      {
+        "name": "pișcoturi",
+        "qty": 300,
+        "unit": "g"
+      },
+      {
+        "name": "cafea",
+        "qty": 300,
+        "unit": "ml"
+      },
+      {
+        "name": "cacao",
+        "qty": 2,
+        "unit": "lingură"
+      },
+      {
+        "name": "rom",
+        "qty": 2,
+        "unit": "lingură",
+        "optional": true
+      }
+    ],
+    "steps": [
+      "Prepară cafeaua, lasă-o să se răcească și adaugă romul, dacă folosești.",
+      "Separă albușurile de gălbenușuri și mixează gălbenușurile cu zahărul până devin spumoase.",
+      "Încorporează mascarponele în crema de gălbenușuri.",
+      "Bate albușurile spumă tare și amestecă-le delicat în cremă.",
+      "Înmoaie rapid pișcoturile în cafea și așază un strat în tavă, apoi acoperă cu jumătate din cremă.",
+      "Repetă cu încă un strat de pișcoturi și cremă, presară cacao și lasă la frigider minimum 4 ore."
+    ]
+  },
+  {
+    "key": "cheesecake-la-rece",
+    "title": "Cheesecake la rece cu fructe",
+    "category": "Deserturi",
+    "description": "Cheesecake fără coacere, cu blat de biscuiți și cremă ușoară de brânză, acoperit cu fructe de pădure. Se prepară cu o seară înainte.",
+    "prepMinutes": 360,
+    "difficulty": 2,
+    "cost": 2,
+    "servings": 10,
+    "ingredients": [
+      {
+        "name": "biscuiți",
+        "qty": 250,
+        "unit": "g"
+      },
+      {
+        "name": "unt",
+        "qty": 120,
+        "unit": "g"
+      },
+      {
+        "name": "cremă de brânză",
+        "qty": 400,
+        "unit": "g"
+      },
+      {
+        "name": "frișcă",
+        "qty": 300,
+        "unit": "ml"
+      },
+      {
+        "name": "zahăr pudră",
+        "qty": 100,
+        "unit": "g"
+      },
+      {
+        "name": "gelatină",
+        "qty": 10,
+        "unit": "g"
+      },
+      {
+        "name": "zmeură",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "name": "vanilie",
+        "qty": 1,
+        "unit": "linguriță"
+      }
+    ],
+    "steps": [
+      "Mărunțește biscuiții și amestecă-i cu untul topit.",
+      "Presează compoziția pe fundul unei forme cu pereți detașabili și dă la frigider.",
+      "Hidratează gelatina în 4 linguri de apă rece, apoi încălzește-o ușor până se topește.",
+      "Mixează crema de brânză cu zahărul pudră și vanilia, apoi adaugă gelatina.",
+      "Bate frișca și încorporeaz-o în cremă, apoi toarnă totul peste blat.",
+      "Pune la frigider cel puțin 5 ore și decorează cu zmeură înainte de servire."
+    ]
+  },
+  {
+    "key": "briose-cu-ciocolata",
+    "title": "Brioșe cu ciocolată",
+    "category": "Deserturi",
+    "description": "Brioșe moi, cu inimă de ciocolată topită, gata în jumătate de oră. Le iubesc și copiii, și adulții.",
+    "prepMinutes": 30,
+    "difficulty": 1,
+    "cost": 1,
+    "servings": 12,
+    "ingredients": [
+      {
+        "name": "făină",
+        "qty": 250,
+        "unit": "g"
+      },
+      {
+        "name": "zahăr",
+        "qty": 120,
+        "unit": "g"
+      },
+      {
+        "name": "ouă",
+        "qty": 2,
+        "unit": "bucată"
+      },
+      {
+        "name": "lapte",
+        "qty": 150,
+        "unit": "ml"
+      },
+      {
+        "name": "ulei",
+        "qty": 80,
+        "unit": "ml"
+      },
+      {
+        "name": "cacao",
+        "qty": 3,
+        "unit": "lingură"
+      },
+      {
+        "name": "praf de copt",
+        "qty": 2,
+        "unit": "linguriță"
+      },
+      {
+        "name": "ciocolată",
+        "qty": 100,
+        "unit": "g"
+      }
+    ],
+    "steps": [
+      "Încălzește cuptorul la 180°C și pune forme de hârtie într-o tavă de brioșe.",
+      "Amestecă ingredientele uscate: făina, zahărul, cacaua și praful de copt.",
+      "Bate ouăle cu laptele și uleiul, apoi toarnă peste ingredientele uscate și amestecă scurt.",
+      "Adaugă jumătate din ciocolată tăiată bucățele.",
+      "Umple formele până la două treimi și presară restul de ciocolată deasupra.",
+      "Coace 18-20 de minute, până cresc și trec testul scobitorii."
+    ]
+  },
+  {
+    "key": "negresa",
+    "title": "Negresă cu ciocolată",
+    "category": "Deserturi",
+    "description": "Prăjitură umedă, intens cu ciocolată, cu o crustă fină deasupra. O alegere sigură pentru iubitorii de ciocolată.",
+    "prepMinutes": 50,
+    "difficulty": 1,
+    "cost": 2,
+    "servings": 10,
+    "ingredients": [
+      {
+        "name": "ciocolată neagră",
+        "qty": 200,
+        "unit": "g"
+      },
+      {
+        "name": "unt",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "name": "zahăr",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "name": "ouă",
+        "qty": 3,
+        "unit": "bucată"
+      },
+      {
+        "name": "făină",
+        "qty": 80,
+        "unit": "g"
+      },
+      {
+        "name": "cacao",
+        "qty": 2,
+        "unit": "lingură"
+      },
+      {
+        "name": "nuci",
+        "qty": 60,
+        "unit": "g",
+        "optional": true
+      },
+      {
+        "name": "sare",
+        "qty": 1,
+        "unit": "praf"
+      }
+    ],
+    "steps": [
+      "Încălzește cuptorul la 175°C și tapetează o tavă mică cu hârtie de copt.",
+      "Topește ciocolata cu untul pe baie de aburi și lasă să se răcorească puțin.",
+      "Bate ouăle cu zahărul și sarea până își măresc volumul.",
+      "Adaugă ciocolata topită, apoi făina cu cacaua, amestecând delicat.",
+      "Toarnă în tavă și presară nucile tocate.",
+      "Coace 25 de minute, ca mijlocul să rămână ușor umed, apoi răcește și taie pătrate."
+    ]
+  },
+  {
+    "key": "lapte-de-pasare",
+    "title": "Lapte de pasăre",
+    "category": "Deserturi",
+    "description": "Clasicul desert cu cremă de vanilie și bezea pufoasă, plutind în lapte. Cremos, ușor și foarte nostalgic.",
+    "prepMinutes": 60,
+    "difficulty": 3,
+    "cost": 1,
+    "servings": 6,
+    "ingredients": [
+      {
+        "name": "lapte",
+        "qty": 1,
+        "unit": "l"
+      },
+      {
+        "name": "ouă",
+        "qty": 4,
+        "unit": "bucată"
+      },
+      {
+        "name": "zahăr",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "name": "amidon",
+        "qty": 2,
+        "unit": "lingură"
+      },
+      {
+        "name": "vanilie",
+        "qty": 1,
+        "unit": "linguriță"
+      },
+      {
+        "name": "ciocolată",
+        "qty": 30,
+        "unit": "g",
+        "optional": true
+      }
+    ],
+    "steps": [
+      "Separă ouăle și bate albușurile spumă tare, adăugând 3 linguri de zahăr.",
+      "Fierbe laptele într-o cratiță largă și pune linguri de bezea în el, câte 1 minut pe fiecare parte.",
+      "Scoate bezelele cu o spumieră și așază-le pe un șervet.",
+      "Amestecă gălbenușurile cu restul de zahăr, amidonul și vanilia.",
+      "Strecoară laptele fierbinte peste gălbenușuri, apoi pune pe foc mic și gătește până crema se îngroașă.",
+      "Toarnă crema în boluri, răcește-o, așază bezelele deasupra și decorează cu ciocolată rasă."
+    ]
+  },
+  {
+    "key": "budinca-de-gris-cu-lapte",
+    "title": "Budincă de griș cu lapte",
+    "category": "Deserturi",
+    "description": "Budincă fină și cremoasă de griș, gata în 20 de minute. Se mănâncă caldă sau rece, cu dulceață.",
+    "prepMinutes": 20,
+    "difficulty": 1,
+    "cost": 1,
+    "servings": 4,
+    "ingredients": [
+      {
+        "name": "lapte",
+        "qty": 500,
+        "unit": "ml"
+      },
+      {
+        "name": "griș",
+        "qty": 5,
+        "unit": "lingură"
+      },
+      {
+        "name": "zahăr",
+        "qty": 3,
+        "unit": "lingură"
+      },
+      {
+        "name": "unt",
+        "qty": 1,
+        "unit": "lingură"
+      },
+      {
+        "name": "vanilie",
+        "qty": 1,
+        "unit": "linguriță"
+      },
+      {
+        "name": "gem",
+        "qty": 4,
+        "unit": "lingură",
+        "optional": true
+      }
+    ],
+    "steps": [
+      "Pune laptele la fiert cu zahărul și vanilia.",
+      "Când dă în clocot, toarnă grișul în ploaie, amestecând continuu.",
+      "Fierbe la foc mic 4-5 minute, până se îngroașă.",
+      "Adaugă untul și amestecă bine.",
+      "Împarte budinca în boluri și servește-o caldă sau rece, cu gem deasupra."
+    ]
+  },
+  {
+    "key": "orez-cu-lapte",
+    "title": "Orez cu lapte și scorțișoară",
+    "category": "Deserturi",
+    "description": "Orez cremos fiert în lapte, parfumat cu scorțișoară și vanilie. Un desert simplu, care alină.",
+    "prepMinutes": 30,
+    "difficulty": 1,
+    "cost": 1,
+    "servings": 4,
+    "ingredients": [
+      {
+        "name": "orez",
+        "qty": 100,
+        "unit": "g"
+      },
+      {
+        "name": "lapte",
+        "qty": 600,
+        "unit": "ml"
+      },
+      {
+        "name": "zahăr",
+        "qty": 3,
+        "unit": "lingură"
+      },
+      {
+        "name": "vanilie",
+        "qty": 1,
+        "unit": "linguriță"
+      },
+      {
+        "name": "scorțișoară",
+        "qty": 1,
+        "unit": "linguriță"
+      },
+      {
+        "name": "unt",
+        "qty": 1,
+        "unit": "lingură",
+        "optional": true
+      }
+    ],
+    "steps": [
+      "Spală orezul și pune-l într-o cratiță cu laptele.",
+      "Adaugă zahărul și vanilia și aduce la fierbere.",
+      "Gătește la foc mic 20-25 de minute, amestecând des, până orezul se înmoaie și crema se îngroașă.",
+      "Adaugă untul, dacă folosești, și amestecă.",
+      "Servește călduț, cu scorțișoară presărată deasupra."
+    ]
+  },
+  {
+    "key": "prajitura-cu-branza-dulce",
+    "title": "Prăjitură cu brânză dulce",
+    "category": "Deserturi",
+    "description": "Prăjitură coaptă, cu blat fraged și umplutură de brânză de vaci cu stafide. Un desert tradițional, ușor de tăiat în pătrate.",
+    "prepMinutes": 80,
+    "difficulty": 2,
+    "cost": 1,
+    "servings": 10,
+    "ingredients": [
+      {
+        "name": "făină",
+        "qty": 300,
+        "unit": "g"
+      },
+      {
+        "name": "unt",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "name": "zahăr",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "name": "ouă",
+        "qty": 3,
+        "unit": "bucată"
+      },
+      {
+        "name": "brânză de vaci",
+        "qty": 500,
+        "unit": "g"
+      },
+      {
+        "name": "smântână",
+        "qty": 100,
+        "unit": "g"
+      },
+      {
+        "name": "stafide",
+        "qty": 60,
+        "unit": "g"
+      },
+      {
+        "name": "vanilie",
+        "qty": 1,
+        "unit": "linguriță"
+      },
+      {
+        "name": "coajă de lămâie",
+        "qty": 1,
+        "unit": "linguriță",
+        "optional": true
+      }
+    ],
+    "steps": [
+      "Freacă făina cu untul rece și 50 g de zahăr, adaugă un ou și frământă un aluat fraged.",
+      "Întinde aluatul în tavă și coace-l 15 minute la 180°C.",
+      "Amestecă brânza cu gălbenușurile a două ouă, restul de zahăr, smântâna, vanilia și coaja de lămâie.",
+      "Adaugă stafidele.",
+      "Bate albușurile spumă și încorporează-le delicat în cremă.",
+      "Toarnă crema peste blat și coace încă 35-40 de minute, la 170°C, până se prinde; lasă să se răcească înainte de tăiat."
+    ]
+  },
+  {
+    "key": "tarta-cu-fructe",
+    "title": "Tartă cu fructe și cremă de vanilie",
+    "category": "Deserturi",
+    "description": "Tartă cu blat crocant, cremă de vanilie și fructe de sezon aranjate deasupra. Arată spectaculos și se pregătește ușor.",
+    "prepMinutes": 70,
+    "difficulty": 2,
+    "cost": 2,
+    "servings": 8,
+    "ingredients": [
+      {
+        "name": "făină",
+        "qty": 250,
+        "unit": "g"
+      },
+      {
+        "name": "unt",
+        "qty": 125,
+        "unit": "g"
+      },
+      {
+        "name": "zahăr pudră",
+        "qty": 60,
+        "unit": "g"
+      },
+      {
+        "name": "ouă",
+        "qty": 1,
+        "unit": "bucată"
+      },
+      {
+        "name": "lapte",
+        "qty": 300,
+        "unit": "ml"
+      },
+      {
+        "name": "gălbenușuri",
+        "qty": 2,
+        "unit": "bucată"
+      },
+      {
+        "name": "amidon",
+        "qty": 2,
+        "unit": "lingură"
+      },
+      {
+        "name": "zahăr",
+        "qty": 60,
+        "unit": "g"
+      },
+      {
+        "name": "căpșuni",
+        "qty": 250,
+        "unit": "g"
+      },
+      {
+        "name": "kiwi",
+        "qty": 2,
+        "unit": "bucată",
+        "optional": true
+      }
+    ],
+    "steps": [
+      "Frământă făina cu untul rece, zahărul pudră și oul, apoi lasă aluatul 20 de minute la frigider.",
+      "Întinde aluatul într-o formă de tartă, împunge cu furculița și coace-l la 180°C timp de 20 de minute.",
+      "Pune laptele la încălzit și amestecă gălbenușurile cu zahărul și amidonul.",
+      "Toarnă laptele cald peste gălbenușuri, apoi gătește la foc mic până se îngroașă crema.",
+      "Lasă crema să se răcească, apoi întinde-o în blatul de tartă.",
+      "Aranjează deasupra căpșunile tăiate felii și kiwi."
+    ]
+  },
+  {
+    "key": "mousse-de-ciocolata",
+    "title": "Mousse de ciocolată",
+    "category": "Deserturi",
+    "description": "Mousse aerat și catifelat, cu gust profund de ciocolată neagră. Se servește rece, în pahare.",
+    "prepMinutes": 180,
+    "difficulty": 2,
+    "cost": 2,
+    "servings": 4,
+    "ingredients": [
+      {
+        "name": "ciocolată neagră",
+        "qty": 200,
+        "unit": "g"
+      },
+      {
+        "name": "frișcă",
+        "qty": 300,
+        "unit": "ml"
+      },
+      {
+        "name": "ouă",
+        "qty": 3,
+        "unit": "bucată"
+      },
+      {
+        "name": "zahăr",
+        "qty": 2,
+        "unit": "lingură"
+      },
+      {
+        "name": "zmeură",
+        "qty": 50,
+        "unit": "g",
+        "optional": true
+      }
+    ],
+    "steps": [
+      "Topește ciocolata pe baie de aburi și lasă-o să se răcorească.",
+      "Separă ouăle și amestecă gălbenușurile în ciocolata topită.",
+      "Bate albușurile spumă cu zahărul până formează vârfuri.",
+      "Bate frișca separat și încorporeaz-o în ciocolată.",
+      "Adaugă albușurile în trei tranșe, amestecând delicat de jos în sus.",
+      "Împarte în pahare și păstrează la frigider 2-3 ore; servește cu zmeură."
+    ]
+  },
+  {
+    "key": "cornulete-cu-rahat",
+    "title": "Cornulețe cu rahat",
+    "category": "Deserturi",
+    "description": "Cornulețe fragede cu aluat de smântână și umplutură de rahat. Se topesc în gură și se păstrează bine.",
+    "prepMinutes": 60,
+    "difficulty": 2,
+    "cost": 1,
+    "servings": 10,
+    "ingredients": [
+      {
+        "name": "făină",
+        "qty": 300,
+        "unit": "g"
+      },
+      {
+        "name": "unt",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "name": "smântână",
+        "qty": 100,
+        "unit": "g"
+      },
+      {
+        "name": "gălbenușuri",
+        "qty": 1,
+        "unit": "bucată"
+      },
+      {
+        "name": "rahat",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "name": "zahăr pudră",
+        "qty": 3,
+        "unit": "lingură"
+      },
+      {
+        "name": "sare",
+        "qty": 1,
+        "unit": "praf"
+      }
+    ],
+    "steps": [
+      "Freacă untul moale cu făina și sarea până se face firimituri.",
+      "Adaugă smântâna și gălbenușul și frământă un aluat omogen; lasă-l 30 de minute la rece.",
+      "Întinde aluatul într-un cerc și taie-l în triunghiuri.",
+      "Pune pe fiecare triunghi o bucată de rahat și rulează-l în formă de cornuleț.",
+      "Așază cornulețele pe o tavă cu hârtie și coace-le la 180°C timp de 20 de minute.",
+      "Lasă-le să se răcească și pudrează-le cu zahăr pudră."
+    ]
+  },
+  {
+    "key": "pandispan-cu-fructe",
+    "title": "Pandișpan cu fructe",
+    "category": "Deserturi",
+    "description": "Blat pufos de pandișpan cu cremă ușoară de frișcă și fructe proaspete. Delicat și bun pentru zile de sărbătoare.",
+    "prepMinutes": 75,
+    "difficulty": 3,
+    "cost": 2,
+    "servings": 10,
+    "ingredients": [
+      {
+        "name": "ouă",
+        "qty": 6,
+        "unit": "bucată"
+      },
+      {
+        "name": "zahăr",
+        "qty": 180,
+        "unit": "g"
+      },
+      {
+        "name": "făină",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "name": "amidon",
+        "qty": 30,
+        "unit": "g"
+      },
+      {
+        "name": "frișcă",
+        "qty": 400,
+        "unit": "ml"
+      },
+      {
+        "name": "zahăr pudră",
+        "qty": 2,
+        "unit": "lingură"
+      },
+      {
+        "name": "căpșuni",
+        "qty": 300,
+        "unit": "g"
+      },
+      {
+        "name": "lămâie",
+        "qty": 1,
+        "unit": "bucată",
+        "optional": true
+      }
+    ],
+    "steps": [
+      "Încălzește cuptorul la 170°C și tapetează fundul unei forme rotunde cu hârtie de copt.",
+      "Bate ouăle cu zahărul, pe baie de aburi, apoi mixează până se răcesc și își triplează volumul.",
+      "Cerne făina cu amidonul și încorporează-le delicat în compoziția de ouă.",
+      "Toarnă în formă și coace 30-35 de minute, fără să deschizi cuptorul în primele 20.",
+      "Lasă blatul să se răcească, apoi taie-l în două.",
+      "Bate frișca cu zahărul pudră, umple blatul cu cremă și căpșuni felii și decorează deasupra."
+    ]
+  },
+  {
+    "key": "biscuiti-de-post-cu-ovaz",
+    "title": "Biscuiți de post cu ovăz",
+    "category": "Deserturi",
+    "description": "Biscuiți crocanți cu ovăz, fără ouă și lactate, buni pentru post sau pentru gustări. Se fac repede.",
+    "prepMinutes": 25,
+    "difficulty": 1,
+    "cost": 1,
+    "servings": 16,
+    "ingredients": [
+      {
+        "name": "fulgi de ovăz",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "name": "făină",
+        "qty": 100,
+        "unit": "g"
+      },
+      {
+        "name": "zahăr brun",
+        "qty": 80,
+        "unit": "g"
+      },
+      {
+        "name": "ulei",
+        "qty": 80,
+        "unit": "ml"
+      },
+      {
+        "name": "apă",
+        "qty": 3,
+        "unit": "lingură"
+      },
+      {
+        "name": "scorțișoară",
+        "qty": 1,
+        "unit": "linguriță"
+      },
+      {
+        "name": "stafide",
+        "qty": 40,
+        "unit": "g",
+        "optional": true
+      }
+    ],
+    "steps": [
+      "Încălzește cuptorul la 180°C și tapetează o tavă cu hârtie de copt.",
+      "Amestecă fulgii de ovăz, făina, zahărul și scorțișoara.",
+      "Adaugă uleiul și apa și frământă până compoziția se leagă.",
+      "Încorporează stafidele, dacă le folosești.",
+      "Formează bile, așază-le pe tavă și aplatizează-le ușor.",
+      "Coace 12-15 minute, până se rumenesc, și lasă-le să se răcească pe grătar."
+    ]
+  },
+  {
+    "key": "mere-coapte-cu-nuca",
+    "title": "Mere coapte cu nucă și scorțișoară",
+    "category": "Deserturi",
+    "description": "Mere coapte moi, umplute cu nucă, miere și scorțișoară. Un desert de post, simplu și parfumat.",
+    "prepMinutes": 30,
+    "difficulty": 1,
+    "cost": 1,
+    "servings": 4,
+    "ingredients": [
+      {
+        "name": "mere",
+        "qty": 4,
+        "unit": "bucată"
+      },
+      {
+        "name": "nuci",
+        "qty": 60,
+        "unit": "g"
+      },
+      {
+        "name": "miere",
+        "qty": 3,
+        "unit": "lingură"
+      },
+      {
+        "name": "scorțișoară",
+        "qty": 1,
+        "unit": "linguriță"
+      },
+      {
+        "name": "stafide",
+        "qty": 30,
+        "unit": "g",
+        "optional": true
+      }
+    ],
+    "steps": [
+      "Încălzește cuptorul la 200°C.",
+      "Spală merele și scoate cu grijă cotorul din fiecare, fără să le străpungi.",
+      "Amestecă nucile tocate cu mierea, scorțișoara și stafidele.",
+      "Umple merele cu compoziția și așază-le într-un vas termorezistent.",
+      "Toarnă puțin apă pe fundul vasului și coace 20-25 de minute, până merele se înmoaie.",
+      "Servește-le calde, stropite cu zeama din vas."
+    ]
+  }
+]

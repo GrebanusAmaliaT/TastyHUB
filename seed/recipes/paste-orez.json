@@ -1,0 +1,1434 @@
+[
+  {
+    "key": "spaghete-carbonara",
+    "title": "Spaghete carbonara",
+    "category": "Paste, orez și cereale",
+    "description": "Carbonara autentică, cu ou, parmezan și bacon, fără smântână. Cremoasă, sățioasă și gata în 25 de minute.",
+    "prepMinutes": 25,
+    "difficulty": 2,
+    "cost": 2,
+    "servings": 4,
+    "ingredients": [
+      {
+        "name": "spaghete",
+        "qty": 400,
+        "unit": "g"
+      },
+      {
+        "name": "bacon",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "name": "ouă",
+        "qty": 3,
+        "unit": "bucată"
+      },
+      {
+        "name": "parmezan",
+        "qty": 80,
+        "unit": "g"
+      },
+      {
+        "name": "piper",
+        "qty": 1,
+        "unit": "linguriță"
+      },
+      {
+        "name": "sare",
+        "qty": 1,
+        "unit": "praf"
+      }
+    ],
+    "steps": [
+      "Fierbe spaghetele în apă cu sare, conform instrucțiunilor de pe pachet.",
+      "Taie baconul fâșii și rumenește-l într-o tigaie, fără ulei, până devine crocant.",
+      "Amestecă ouăle cu parmezanul ras și mult piper.",
+      "Păstrează o cană din apa de la paste, apoi scurge spaghetele.",
+      "Pune spaghetele în tigaia cu bacon, dă focul la minim și adaugă amestecul de ouă, amestecând repede.",
+      "Subțiază sosul cu puțină apă de la paste și servește imediat."
+    ]
+  },
+  {
+    "key": "paste-bolognese",
+    "title": "Paste bolognese",
+    "category": "Paste, orez și cereale",
+    "description": "Un ragù de carne tocată cu roșii și legume, fiert încet, servit peste spaghete. Un clasic al mesei de familie.",
+    "prepMinutes": 60,
+    "difficulty": 2,
+    "cost": 2,
+    "servings": 4,
+    "ingredients": [
+      {
+        "name": "spaghete",
+        "qty": 400,
+        "unit": "g"
+      },
+      {
+        "name": "carne tocată de vită",
+        "qty": 400,
+        "unit": "g"
+      },
+      {
+        "name": "ceapă",
+        "qty": 1,
+        "unit": "bucată"
+      },
+      {
+        "name": "morcovi",
+        "qty": 1,
+        "unit": "bucată"
+      },
+      {
+        "name": "usturoi",
+        "qty": 2,
+        "unit": "cățel"
+      },
+      {
+        "name": "roșii din conservă",
+        "qty": 400,
+        "unit": "g"
+      },
+      {
+        "name": "pastă de tomate",
+        "qty": 1,
+        "unit": "lingură"
+      },
+      {
+        "name": "oregano",
+        "qty": 1,
+        "unit": "linguriță"
+      },
+      {
+        "name": "ulei",
+        "qty": 2,
+        "unit": "lingură"
+      },
+      {
+        "name": "sare",
+        "qty": 1,
+        "unit": "praf"
+      },
+      {
+        "name": "piper",
+        "qty": 1,
+        "unit": "praf"
+      },
+      {
+        "name": "parmezan",
+        "qty": 40,
+        "unit": "g",
+        "optional": true
+      }
+    ],
+    "steps": [
+      "Călește ceapa și morcovul tocate mărunt în ulei, 5 minute.",
+      "Adaugă usturoiul și carnea tocată și rumenește-o 8 minute, sfărâmând-o cu lingura.",
+      "Pune pasta de tomate, roșiile din conservă, oregano, sare și piper.",
+      "Fierbe sosul la foc mic 35 de minute, amestecând din când în când.",
+      "Fierbe spaghetele în apă cu sare și scurge-le.",
+      "Servește spaghetele cu sosul deasupra și parmezan ras."
+    ]
+  },
+  {
+    "key": "paste-cu-ton",
+    "title": "Paste cu ton",
+    "category": "Paste, orez și cereale",
+    "description": "Paste rapide cu ton, roșii și usturoi, perfecte pentru zilele aglomerate. Folosesc doar ingrediente din cămară.",
+    "prepMinutes": 20,
+    "difficulty": 1,
+    "cost": 1,
+    "servings": 4,
+    "ingredients": [
+      {
+        "name": "paste",
+        "qty": 400,
+        "unit": "g"
+      },
+      {
+        "name": "ton",
+        "qty": 2,
+        "unit": "bucată"
+      },
+      {
+        "name": "roșii din conservă",
+        "qty": 400,
+        "unit": "g"
+      },
+      {
+        "name": "usturoi",
+        "qty": 2,
+        "unit": "cățel"
+      },
+      {
+        "name": "ulei de măsline",
+        "qty": 2,
+        "unit": "lingură"
+      },
+      {
+        "name": "pătrunjel",
+        "qty": 1,
+        "unit": "legătură",
+        "optional": true
+      },
+      {
+        "name": "sare",
+        "qty": 1,
+        "unit": "praf"
+      },
+      {
+        "name": "piper",
+        "qty": 1,
+        "unit": "praf"
+      }
+    ],
+    "steps": [
+      "Fierbe pastele în apă cu sare până sunt al dente.",
+      "Încălzește uleiul de măsline și înmoaie usturoiul feliat 1 minut.",
+      "Adaugă roșiile din conservă și fierbe 8 minute.",
+      "Scurge tonul, sfărâmă-l și adaugă-l în sos, cu sare și piper.",
+      "Amestecă pastele scurse cu sosul.",
+      "Presară pătrunjel tocat și servește."
+    ]
+  },
+  {
+    "key": "paste-cu-pui-si-smantana",
+    "title": "Paste cu pui și smântână",
+    "category": "Paste, orez și cereale",
+    "description": "Paste cu bucăți fragede de pui într-un sos cremos de smântână și usturoi. Sățioase și gata repede.",
+    "prepMinutes": 30,
+    "difficulty": 1,
+    "cost": 2,
+    "servings": 4,
+    "ingredients": [
+      {
+        "name": "paste",
+        "qty": 400,
+        "unit": "g"
+      },
+      {
+        "name": "piept de pui",
+        "qty": 400,
+        "unit": "g"
+      },
+      {
+        "name": "smântână pentru gătit",
+        "qty": 200,
+        "unit": "ml"
+      },
+      {
+        "name": "usturoi",
+        "qty": 2,
+        "unit": "cățel"
+      },
+      {
+        "name": "ceapă",
+        "qty": 1,
+        "unit": "bucată"
+      },
+      {
+        "name": "ulei",
+        "qty": 2,
+        "unit": "lingură"
+      },
+      {
+        "name": "parmezan",
+        "qty": 40,
+        "unit": "g",
+        "optional": true
+      },
+      {
+        "name": "sare",
+        "qty": 1,
+        "unit": "praf"
+      },
+      {
+        "name": "piper",
+        "qty": 1,
+        "unit": "praf"
+      }
+    ],
+    "steps": [
+      "Fierbe pastele în apă cu sare și scurge-le.",
+      "Taie pieptul de pui cubulețe și rumenește-l în ulei 6 minute.",
+      "Adaugă ceapa tocată și usturoiul și călește 3 minute.",
+      "Toarnă smântâna, sare și piper și fierbe 5 minute la foc mic.",
+      "Amestecă pastele cu sosul.",
+      "Servește cu parmezan ras deasupra."
+    ]
+  },
+  {
+    "key": "macaroane-cu-branza-la-cuptor",
+    "title": "Macaroane cu brânză la cuptor",
+    "category": "Paste, orez și cereale",
+    "description": "Macaroane într-un sos de lapte cu cașcaval topit, gratinate până se formează o crustă aurie. Mâncare reconfortantă pentru toată familia.",
+    "prepMinutes": 45,
+    "difficulty": 2,
+    "cost": 1,
+    "servings": 4,
+    "ingredients": [
+      {
+        "name": "macaroane",
+        "qty": 400,
+        "unit": "g"
+      },
+      {
+        "name": "unt",
+        "qty": 40,
+        "unit": "g"
+      },
+      {
+        "name": "făină",
+        "qty": 3,
+        "unit": "lingură"
+      },
+      {
+        "name": "lapte",
+        "qty": 600,
+        "unit": "ml"
+      },
+      {
+        "name": "cașcaval",
+        "qty": 200,
+        "unit": "g"
+      },
+      {
+        "name": "nucșoară",
+        "qty": 1,
+        "unit": "praf"
+      },
+      {
+        "name": "sare",
+        "qty": 1,
+        "unit": "praf"
+      },
+      {
+        "name": "piper",
+        "qty": 1,
+        "unit": "praf"
+      }
+    ],
+    "steps": [
+      "Încălzește cuptorul la 200°C și fierbe macaroanele 2 minute mai puțin decât scrie pe pachet.",
+      "Topește untul într-o cratiță, adaugă făina și amestecă un minut.",
+      "Toarnă laptele treptat, amestecând, până sosul se îngroașă.",
+      "Adaugă jumătate din cașcavalul ras, nucșoară, sare și piper.",
+      "Amestecă macaroanele cu sosul, toarnă-le într-o tavă și presară restul de cașcaval.",
+      "Coace 20 de minute, până se rumenește."
+    ]
+  },
+  {
+    "key": "lasagna",
+    "title": "Lasagna cu carne",
+    "category": "Paste, orez și cereale",
+    "description": "Lasagna cu straturi de ragù, bechamel și cașcaval topit. O rețetă care cere timp, dar răsplătește pe deplin.",
+    "prepMinutes": 100,
+    "difficulty": 3,
+    "cost": 2,
+    "servings": 6,
+    "ingredients": [
+      {
+        "name": "foi de lasagna",
+        "qty": 250,
+        "unit": "g"
+      },
+      {
+        "name": "carne tocată de vită",
+        "qty": 500,
+        "unit": "g"
+      },
+      {
+        "name": "ceapă",
+        "qty": 1,
+        "unit": "bucată"
+      },
+      {
+        "name": "roșii din conservă",
+        "qty": 400,
+        "unit": "g"
+      },
+      {
+        "name": "usturoi",
+        "qty": 2,
+        "unit": "cățel"
+      },
+      {
+        "name": "unt",
+        "qty": 50,
+        "unit": "g"
+      },
+      {
+        "name": "făină",
+        "qty": 4,
+        "unit": "lingură"
+      },
+      {
+        "name": "lapte",
+        "qty": 600,
+        "unit": "ml"
+      },
+      {
+        "name": "mozzarella",
+        "qty": 200,
+        "unit": "g"
+      },
+      {
+        "name": "sare",
+        "qty": 1,
+        "unit": "praf"
+      },
+      {
+        "name": "piper",
+        "qty": 1,
+        "unit": "praf"
+      },
+      {
+        "name": "ulei",
+        "qty": 2,
+        "unit": "lingură"
+      }
+    ],
+    "steps": [
+      "Rumenește ceapa tocată și carnea în ulei, apoi adaugă usturoiul, roșiile, sare și piper. Fierbe 30 de minute.",
+      "Pregătește bechamelul: topește untul, adaugă făina, apoi laptele treptat, și fierbe până se îngroașă.",
+      "Încălzește cuptorul la 180°C.",
+      "Unge o tavă și așază un strat de foi de lasagna, apoi ragù, bechamel și mozzarella.",
+      "Repetă straturile, terminând cu bechamel și mozzarella.",
+      "Coace 40 de minute, apoi lasă 10 minute să se odihnească înainte de tăiat."
+    ]
+  },
+  {
+    "key": "penne-arrabbiata",
+    "title": "Penne arrabbiata",
+    "category": "Paste, orez și cereale",
+    "description": "Penne într-un sos de roșii iute, cu usturoi și ardei iute. Simple, vegetariene și pline de aromă.",
+    "prepMinutes": 25,
+    "difficulty": 1,
+    "cost": 1,
+    "servings": 4,
+    "ingredients": [
+      {
+        "name": "penne",
+        "qty": 400,
+        "unit": "g"
+      },
+      {
+        "name": "roșii din conservă",
+        "qty": 400,
+        "unit": "g"
+      },
+      {
+        "name": "usturoi",
+        "qty": 3,
+        "unit": "cățel"
+      },
+      {
+        "name": "ardei iute",
+        "qty": 1,
+        "unit": "bucată"
+      },
+      {
+        "name": "ulei de măsline",
+        "qty": 3,
+        "unit": "lingură"
+      },
+      {
+        "name": "pătrunjel",
+        "qty": 1,
+        "unit": "legătură",
+        "optional": true
+      },
+      {
+        "name": "sare",
+        "qty": 1,
+        "unit": "praf"
+      },
+      {
+        "name": "parmezan",
+        "qty": 40,
+        "unit": "g",
+        "optional": true
+      }
+    ],
+    "steps": [
+      "Fierbe penne în apă cu sare până sunt al dente.",
+      "Încălzește uleiul de măsline și înmoaie usturoiul feliat și ardeiul iute tăiat inele, 1–2 minute.",
+      "Adaugă roșiile din conservă, sare, și fierbe 12 minute până sosul se îngroașă.",
+      "Scurge pastele și adaugă-le în sos.",
+      "Amestecă bine la foc mic 1 minut.",
+      "Servește cu pătrunjel tocat și parmezan."
+    ]
+  },
+  {
+    "key": "paste-cu-pesto",
+    "title": "Paste cu pesto",
+    "category": "Paste, orez și cereale",
+    "description": "Paste cu sos pesto de busuioc, gata în 15 minute. Un fel proaspăt, ideal pentru vară.",
+    "prepMinutes": 15,
+    "difficulty": 1,
+    "cost": 2,
+    "servings": 4,
+    "ingredients": [
+      {
+        "name": "paste",
+        "qty": 400,
+        "unit": "g"
+      },
+      {
+        "name": "pesto",
+        "qty": 100,
+        "unit": "g"
+      },
+      {
+        "name": "roșii cherry",
+        "qty": 200,
+        "unit": "g"
+      },
+      {
+        "name": "parmezan",
+        "qty": 50,
+        "unit": "g"
+      },
+      {
+        "name": "ulei de măsline",
+        "qty": 1,
+        "unit": "lingură"
+      },
+      {
+        "name": "sare",
+        "qty": 1,
+        "unit": "praf"
+      },
+      {
+        "name": "piper",
+        "qty": 1,
+        "unit": "praf"
+      }
+    ],
+    "steps": [
+      "Fierbe pastele în apă cu sare și păstrează o jumătate de cană din apa de fierbere.",
+      "Taie roșiile cherry în jumătăți.",
+      "Sotează roșiile 2 minute în ulei de măsline, cu puțină sare.",
+      "Amestecă pastele scurse cu pesto și puțină apă de la fiert, până sosul le îmbracă.",
+      "Adaugă roșiile și piper.",
+      "Servește cu parmezan ras."
+    ]
+  },
+  {
+    "key": "risotto-cu-ciuperci",
+    "title": "Risotto cu ciuperci",
+    "category": "Paste, orez și cereale",
+    "description": "Risotto cremos cu ciuperci, vin alb și parmezan. Cere puțină răbdare, dar rezultatul e fin și aromat.",
+    "prepMinutes": 45,
+    "difficulty": 3,
+    "cost": 2,
+    "servings": 4,
+    "ingredients": [
+      {
+        "name": "orez cu bob rotund",
+        "qty": 300,
+        "unit": "g"
+      },
+      {
+        "name": "ciuperci champignon",
+        "qty": 300,
+        "unit": "g"
+      },
+      {
+        "name": "ceapă",
+        "qty": 1,
+        "unit": "bucată"
+      },
+      {
+        "name": "vin alb",
+        "qty": 100,
+        "unit": "ml"
+      },
+      {
+        "name": "supă de legume concentrată",
+        "qty": 1,
+        "unit": "bucată"
+      },
+      {
+        "name": "apă",
+        "qty": 1,
+        "unit": "l"
+      },
+      {
+        "name": "unt",
+        "qty": 40,
+        "unit": "g"
+      },
+      {
+        "name": "parmezan",
+        "qty": 60,
+        "unit": "g"
+      },
+      {
+        "name": "ulei",
+        "qty": 2,
+        "unit": "lingură"
+      },
+      {
+        "name": "sare",
+        "qty": 1,
+        "unit": "praf"
+      },
+      {
+        "name": "piper",
+        "qty": 1,
+        "unit": "praf"
+      }
+    ],
+    "steps": [
+      "Dizolvă supa concentrată în apă fierbinte și ține oala pe foc mic.",
+      "Sotează ciupercile feliate în ulei, 6 minute, și pune-le deoparte.",
+      "Înmoaie ceapa tocată în unt, adaugă orezul și prăjește-l 2 minute.",
+      "Toarnă vinul și lasă să se evapore.",
+      "Adaugă supa câte o polonic, amestecând, timp de 18–20 de minute, până orezul e fraged.",
+      "Adaugă ciupercile, parmezanul, sare și piper și servește imediat."
+    ]
+  },
+  {
+    "key": "pilaf-de-pui",
+    "title": "Pilaf de pui",
+    "category": "Paste, orez și cereale",
+    "description": "Pilaf cu pui, unde orezul se gătește în același vas cu carnea și devine foarte aromat. O masă completă, dintr-o singură oală.",
+    "prepMinutes": 50,
+    "difficulty": 2,
+    "cost": 2,
+    "servings": 4,
+    "ingredients": [
+      {
+        "name": "orez",
+        "qty": 300,
+        "unit": "g"
+      },
+      {
+        "name": "piept de pui",
+        "qty": 500,
+        "unit": "g"
+      },
+      {
+        "name": "ceapă",
+        "qty": 1,
+        "unit": "bucată"
+      },
+      {
+        "name": "morcovi",
+        "qty": 1,
+        "unit": "bucată"
+      },
+      {
+        "name": "usturoi",
+        "qty": 2,
+        "unit": "cățel"
+      },
+      {
+        "name": "ulei",
+        "qty": 4,
+        "unit": "lingură"
+      },
+      {
+        "name": "apă",
+        "qty": 600,
+        "unit": "ml"
+      },
+      {
+        "name": "boia dulce",
+        "qty": 1,
+        "unit": "linguriță"
+      },
+      {
+        "name": "sare",
+        "qty": 1,
+        "unit": "praf"
+      },
+      {
+        "name": "piper",
+        "qty": 1,
+        "unit": "praf"
+      }
+    ],
+    "steps": [
+      "Taie puiul bucăți și rumenește-l în ulei 8 minute.",
+      "Adaugă ceapa tocată și morcovul ras și călește 5 minute.",
+      "Pune orezul spălat, boiaua, sare și piper și amestecă 2 minute.",
+      "Toarnă apa fierbinte și adaugă usturoiul întreg.",
+      "Acoperă și fierbe la foc mic 20 de minute, fără să amesteci.",
+      "Lasă 5 minute acoperit, apoi desface cu furculița și servește."
+    ]
+  },
+  {
+    "key": "orez-cu-legume",
+    "title": "Orez cu legume",
+    "category": "Paste, orez și cereale",
+    "description": "Orez pufos cu morcovi, mazăre și ardei, un fel de post sau garnitură bună. Ușor de făcut și plin de culoare.",
+    "prepMinutes": 35,
+    "difficulty": 1,
+    "cost": 1,
+    "servings": 4,
+    "ingredients": [
+      {
+        "name": "orez",
+        "qty": 300,
+        "unit": "g"
+      },
+      {
+        "name": "morcovi",
+        "qty": 2,
+        "unit": "bucată"
+      },
+      {
+        "name": "mazăre",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "name": "ardei gras",
+        "qty": 1,
+        "unit": "bucată"
+      },
+      {
+        "name": "ceapă",
+        "qty": 1,
+        "unit": "bucată"
+      },
+      {
+        "name": "ulei",
+        "qty": 3,
+        "unit": "lingură"
+      },
+      {
+        "name": "apă",
+        "qty": 600,
+        "unit": "ml"
+      },
+      {
+        "name": "sare",
+        "qty": 1,
+        "unit": "praf"
+      },
+      {
+        "name": "piper",
+        "qty": 1,
+        "unit": "praf"
+      },
+      {
+        "name": "pătrunjel",
+        "qty": 1,
+        "unit": "legătură",
+        "optional": true
+      }
+    ],
+    "steps": [
+      "Taie ceapa, morcovii și ardeiul în cubulețe mici.",
+      "Călește ceapa în ulei 3 minute, apoi adaugă morcovii și ardeiul și gătește 5 minute.",
+      "Adaugă orezul spălat și mazărea și amestecă 1 minut.",
+      "Toarnă apa fierbinte, sare și piper.",
+      "Acoperă și fierbe la foc mic 18 minute.",
+      "Lasă 5 minute, afânează cu furculița și presară pătrunjel."
+    ]
+  },
+  {
+    "key": "taitei-cu-branza-si-smantana",
+    "title": "Tăiței cu brânză și smântână",
+    "category": "Paste, orez și cereale",
+    "description": "Tăiței fierți, amestecați cu brânză sărată și smântână. O mâncare simplă din copilărie, gata în 20 de minute.",
+    "prepMinutes": 20,
+    "difficulty": 1,
+    "cost": 1,
+    "servings": 4,
+    "ingredients": [
+      {
+        "name": "tăiței",
+        "qty": 400,
+        "unit": "g"
+      },
+      {
+        "name": "brânză",
+        "qty": 250,
+        "unit": "g"
+      },
+      {
+        "name": "smântână",
+        "qty": 200,
+        "unit": "g"
+      },
+      {
+        "name": "unt",
+        "qty": 30,
+        "unit": "g"
+      },
+      {
+        "name": "mărar",
+        "qty": 1,
+        "unit": "legătură",
+        "optional": true
+      },
+      {
+        "name": "sare",
+        "qty": 1,
+        "unit": "praf"
+      },
+      {
+        "name": "piper",
+        "qty": 1,
+        "unit": "praf"
+      }
+    ],
+    "steps": [
+      "Fierbe tăițeii în apă cu sare până sunt fragezi.",
+      "Scurge-i și amestecă-i imediat cu untul, ca să nu se lipească.",
+      "Mărunțește brânza cu furca.",
+      "Adaugă brânza și smântâna peste tăiței și amestecă.",
+      "Condimentează cu piper și mărar tocat.",
+      "Servește imediat, cât sunt calzi."
+    ]
+  },
+  {
+    "key": "bulgur-tabbouleh",
+    "title": "Bulgur în stil tabbouleh",
+    "category": "Paste, orez și cereale",
+    "description": "Salată de bulgur cu multă verdeață, roșii și lămâie, răcoritoare și sățioasă. Se pregătește în 30 de minute.",
+    "prepMinutes": 30,
+    "difficulty": 1,
+    "cost": 1,
+    "servings": 4,
+    "ingredients": [
+      {
+        "name": "bulgur",
+        "qty": 200,
+        "unit": "g"
+      },
+      {
+        "name": "roșii",
+        "qty": 3,
+        "unit": "bucată"
+      },
+      {
+        "name": "castraveți",
+        "qty": 1,
+        "unit": "bucată"
+      },
+      {
+        "name": "pătrunjel",
+        "qty": 2,
+        "unit": "legătură"
+      },
+      {
+        "name": "mentă",
+        "qty": 1,
+        "unit": "legătură"
+      },
+      {
+        "name": "lămâie",
+        "qty": 2,
+        "unit": "bucată"
+      },
+      {
+        "name": "ulei de măsline",
+        "qty": 4,
+        "unit": "lingură"
+      },
+      {
+        "name": "ceapă verde",
+        "qty": 3,
+        "unit": "bucată"
+      },
+      {
+        "name": "sare",
+        "qty": 1,
+        "unit": "praf"
+      },
+      {
+        "name": "piper",
+        "qty": 1,
+        "unit": "praf"
+      }
+    ],
+    "steps": [
+      "Pune bulgurul într-un bol, toarnă peste el apă clocotită cât să-l acopere și lasă-l 15 minute.",
+      "Taie roșiile și castraveții cubulețe mici.",
+      "Toacă mărunt pătrunjelul, menta și ceapa verde.",
+      "Scurge bulgurul bine și lasă-l să se răcească.",
+      "Amestecă bulgurul cu legumele și verdeața.",
+      "Adaugă zeama de lămâie, uleiul de măsline, sare și piper, și răcește înainte de servit."
+    ]
+  },
+  {
+    "key": "cuscus-cu-legume",
+    "title": "Cuscus cu legume",
+    "category": "Paste, orez și cereale",
+    "description": "Cuscus fraged cu legume sotate, gata în mai puțin de 20 de minute. Garnitură sau masă ușoară.",
+    "prepMinutes": 20,
+    "difficulty": 1,
+    "cost": 1,
+    "servings": 4,
+    "ingredients": [
+      {
+        "name": "cuscus",
+        "qty": 250,
+        "unit": "g"
+      },
+      {
+        "name": "dovlecei",
+        "qty": 1,
+        "unit": "bucată"
+      },
+      {
+        "name": "ardei gras",
+        "qty": 1,
+        "unit": "bucată"
+      },
+      {
+        "name": "ceapă",
+        "qty": 1,
+        "unit": "bucată"
+      },
+      {
+        "name": "morcovi",
+        "qty": 1,
+        "unit": "bucată"
+      },
+      {
+        "name": "ulei",
+        "qty": 3,
+        "unit": "lingură"
+      },
+      {
+        "name": "apă",
+        "qty": 300,
+        "unit": "ml"
+      },
+      {
+        "name": "sare",
+        "qty": 1,
+        "unit": "praf"
+      },
+      {
+        "name": "piper",
+        "qty": 1,
+        "unit": "praf"
+      },
+      {
+        "name": "pătrunjel",
+        "qty": 1,
+        "unit": "legătură",
+        "optional": true
+      }
+    ],
+    "steps": [
+      "Taie toate legumele în cubulețe.",
+      "Sotează ceapa și morcovul în ulei 5 minute, apoi adaugă dovleceii și ardeiul și gătește încă 5 minute.",
+      "Fierbe apa cu puțină sare și toarnă-o peste cuscus.",
+      "Acoperă cuscusul și lasă-l 5 minute, apoi afânează-l cu furculița.",
+      "Amestecă cuscusul cu legumele sotate.",
+      "Condimentează cu piper și presară pătrunjel."
+    ]
+  },
+  {
+    "key": "paste-aglio-e-olio",
+    "title": "Paste aglio e olio",
+    "category": "Paste, orez și cereale",
+    "description": "Spaghete cu usturoi, ulei de măsline și chili, un clasic italian făcut în 15 minute din trei ingrediente de bază.",
+    "prepMinutes": 15,
+    "difficulty": 1,
+    "cost": 1,
+    "servings": 2,
+    "ingredients": [
+      {
+        "name": "spaghete",
+        "qty": 200,
+        "unit": "g"
+      },
+      {
+        "name": "usturoi",
+        "qty": 4,
+        "unit": "cățel"
+      },
+      {
+        "name": "ulei de măsline",
+        "qty": 5,
+        "unit": "lingură"
+      },
+      {
+        "name": "fulgi de chili",
+        "qty": 1,
+        "unit": "linguriță"
+      },
+      {
+        "name": "pătrunjel",
+        "qty": 1,
+        "unit": "legătură"
+      },
+      {
+        "name": "sare",
+        "qty": 1,
+        "unit": "praf"
+      }
+    ],
+    "steps": [
+      "Fierbe spaghetele în apă bine sărată și păstrează o cană din apa de fierbere.",
+      "Feliază usturoiul subțire.",
+      "Încălzește uleiul de măsline la foc mic și înmoaie usturoiul 2 minute, fără să se rumenească prea tare.",
+      "Adaugă chili și puțină apă de la paste.",
+      "Pune spaghetele scurse în tigaie și amestecă 1 minut.",
+      "Presară pătrunjel tocat și servește."
+    ]
+  },
+  {
+    "key": "paste-primavera",
+    "title": "Paste primavera",
+    "category": "Paste, orez și cereale",
+    "description": "Paste cu legume proaspete de sezon, ușoare și colorate. Se potrivesc cu orice legume ai prin frigider.",
+    "prepMinutes": 30,
+    "difficulty": 1,
+    "cost": 2,
+    "servings": 4,
+    "ingredients": [
+      {
+        "name": "paste",
+        "qty": 400,
+        "unit": "g"
+      },
+      {
+        "name": "dovlecei",
+        "qty": 1,
+        "unit": "bucată"
+      },
+      {
+        "name": "ardei gras",
+        "qty": 1,
+        "unit": "bucată"
+      },
+      {
+        "name": "roșii cherry",
+        "qty": 200,
+        "unit": "g"
+      },
+      {
+        "name": "usturoi",
+        "qty": 2,
+        "unit": "cățel"
+      },
+      {
+        "name": "ulei de măsline",
+        "qty": 3,
+        "unit": "lingură"
+      },
+      {
+        "name": "parmezan",
+        "qty": 40,
+        "unit": "g"
+      },
+      {
+        "name": "busuioc",
+        "qty": 1,
+        "unit": "legătură",
+        "optional": true
+      },
+      {
+        "name": "sare",
+        "qty": 1,
+        "unit": "praf"
+      },
+      {
+        "name": "piper",
+        "qty": 1,
+        "unit": "praf"
+      }
+    ],
+    "steps": [
+      "Fierbe pastele în apă cu sare până sunt al dente.",
+      "Taie dovleceii și ardeiul cubulețe, iar roșiile cherry în jumătăți.",
+      "Încălzește uleiul și sotează dovleceii și ardeiul 6 minute.",
+      "Adaugă usturoiul și roșiile și gătește încă 3 minute.",
+      "Amestecă pastele scurse cu legumele, sare și piper.",
+      "Servește cu parmezan ras și busuioc."
+    ]
+  },
+  {
+    "key": "orez-prajit-cu-ou",
+    "title": "Orez prăjit cu ou",
+    "category": "Paste, orez și cereale",
+    "description": "Orez prăjit în stil asiatic, cu ou, morcov și mazăre, bun pentru a folosi orezul rămas de ieri. Gata în 20 de minute.",
+    "prepMinutes": 20,
+    "difficulty": 1,
+    "cost": 1,
+    "servings": 3,
+    "ingredients": [
+      {
+        "name": "orez",
+        "qty": 300,
+        "unit": "g"
+      },
+      {
+        "name": "ouă",
+        "qty": 3,
+        "unit": "bucată"
+      },
+      {
+        "name": "morcovi",
+        "qty": 1,
+        "unit": "bucată"
+      },
+      {
+        "name": "mazăre",
+        "qty": 100,
+        "unit": "g"
+      },
+      {
+        "name": "ceapă verde",
+        "qty": 3,
+        "unit": "bucată"
+      },
+      {
+        "name": "sos de soia",
+        "qty": 3,
+        "unit": "lingură"
+      },
+      {
+        "name": "ulei",
+        "qty": 3,
+        "unit": "lingură"
+      },
+      {
+        "name": "usturoi",
+        "qty": 2,
+        "unit": "cățel"
+      }
+    ],
+    "steps": [
+      "Folosește orez fiert și răcit, de preferat din ziua precedentă.",
+      "Bate ouăle și fă-le jumări într-o tigaie unsă cu ulei, apoi pune-le deoparte.",
+      "Călește usturoiul, morcovul ras și mazărea 4 minute în ulei încins.",
+      "Adaugă orezul și prăjește-l 5 minute la foc mare, amestecând.",
+      "Toarnă sosul de soia și adaugă ouăle.",
+      "Presară ceapă verde tocată și servește."
+    ]
+  },
+  {
+    "key": "budinca-de-taitei-sarata",
+    "title": "Budincă de tăiței sărată",
+    "category": "Paste, orez și cereale",
+    "description": "Budincă la cuptor din tăiței, brânză și ouă, cu o crustă aurie deasupra. Se mănâncă caldă sau rece.",
+    "prepMinutes": 50,
+    "difficulty": 1,
+    "cost": 1,
+    "servings": 6,
+    "ingredients": [
+      {
+        "name": "tăiței",
+        "qty": 300,
+        "unit": "g"
+      },
+      {
+        "name": "brânză de vaci",
+        "qty": 250,
+        "unit": "g"
+      },
+      {
+        "name": "telemea",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "name": "ouă",
+        "qty": 3,
+        "unit": "bucată"
+      },
+      {
+        "name": "smântână",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "name": "unt",
+        "qty": 20,
+        "unit": "g"
+      },
+      {
+        "name": "mărar",
+        "qty": 1,
+        "unit": "legătură"
+      },
+      {
+        "name": "sare",
+        "qty": 1,
+        "unit": "praf"
+      }
+    ],
+    "steps": [
+      "Încălzește cuptorul la 180°C și fierbe tăițeii în apă cu sare, apoi scurge-i.",
+      "Amestecă brânza de vaci cu telemeaua mărunțită, ouăle, smântâna și mărarul tocat.",
+      "Combină amestecul cu tăițeii.",
+      "Unge o tavă cu unt și toarnă compoziția.",
+      "Coace 35 de minute, până se rumenește.",
+      "Lasă să se răcească 10 minute și taie porții."
+    ]
+  },
+  {
+    "key": "paste-cu-sos-de-rosii-si-branza",
+    "title": "Paste cu roșii și mozzarella",
+    "category": "Paste, orez și cereale",
+    "description": "Paste cu sos de roșii și mozzarella topită, făcute într-o singură tigaie. Rapide și îmbietoare.",
+    "prepMinutes": 25,
+    "difficulty": 1,
+    "cost": 2,
+    "servings": 4,
+    "ingredients": [
+      {
+        "name": "paste",
+        "qty": 400,
+        "unit": "g"
+      },
+      {
+        "name": "roșii din conservă",
+        "qty": 400,
+        "unit": "g"
+      },
+      {
+        "name": "mozzarella",
+        "qty": 200,
+        "unit": "g"
+      },
+      {
+        "name": "usturoi",
+        "qty": 2,
+        "unit": "cățel"
+      },
+      {
+        "name": "ulei de măsline",
+        "qty": 2,
+        "unit": "lingură"
+      },
+      {
+        "name": "busuioc",
+        "qty": 1,
+        "unit": "legătură",
+        "optional": true
+      },
+      {
+        "name": "sare",
+        "qty": 1,
+        "unit": "praf"
+      },
+      {
+        "name": "piper",
+        "qty": 1,
+        "unit": "praf"
+      }
+    ],
+    "steps": [
+      "Fierbe pastele în apă cu sare și scurge-le.",
+      "Înmoaie usturoiul în ulei de măsline 1 minut.",
+      "Adaugă roșiile din conservă, sare și piper și fierbe 10 minute.",
+      "Amestecă pastele cu sosul.",
+      "Adaugă mozzarella tăiată cubulețe și lasă să se topească, 2 minute.",
+      "Servește cu busuioc."
+    ]
+  },
+  {
+    "key": "paste-carbonara-cu-ciuperci",
+    "title": "Paste cu ciuperci și smântână",
+    "category": "Paste, orez și cereale",
+    "description": "Paste cu ciuperci călite și sos cremos de smântână, o variantă vegetariană și savuroasă.",
+    "prepMinutes": 30,
+    "difficulty": 1,
+    "cost": 2,
+    "servings": 4,
+    "ingredients": [
+      {
+        "name": "paste",
+        "qty": 400,
+        "unit": "g"
+      },
+      {
+        "name": "ciuperci champignon",
+        "qty": 400,
+        "unit": "g"
+      },
+      {
+        "name": "smântână",
+        "qty": 200,
+        "unit": "g"
+      },
+      {
+        "name": "ceapă",
+        "qty": 1,
+        "unit": "bucată"
+      },
+      {
+        "name": "usturoi",
+        "qty": 2,
+        "unit": "cățel"
+      },
+      {
+        "name": "unt",
+        "qty": 30,
+        "unit": "g"
+      },
+      {
+        "name": "pătrunjel",
+        "qty": 1,
+        "unit": "legătură",
+        "optional": true
+      },
+      {
+        "name": "sare",
+        "qty": 1,
+        "unit": "praf"
+      },
+      {
+        "name": "piper",
+        "qty": 1,
+        "unit": "praf"
+      }
+    ],
+    "steps": [
+      "Fierbe pastele în apă cu sare și scurge-le.",
+      "Topește untul și călește ceapa tocată 3 minute.",
+      "Adaugă ciupercile feliate și gătește 8 minute, până scade lichidul.",
+      "Pune usturoiul, smântâna, sare și piper și fierbe 3 minute.",
+      "Amestecă pastele cu sosul.",
+      "Presară pătrunjel tocat și servește."
+    ]
+  },
+  {
+    "key": "orez-cu-lapte-sarat-cu-spanac",
+    "title": "Orez cu spanac",
+    "category": "Paste, orez și cereale",
+    "description": "Orez cu spanac, un fel de post sau garnitură, cu aromă de ceapă și mărar. Ieftin și sănătos.",
+    "prepMinutes": 40,
+    "difficulty": 1,
+    "cost": 1,
+    "servings": 4,
+    "ingredients": [
+      {
+        "name": "orez",
+        "qty": 250,
+        "unit": "g"
+      },
+      {
+        "name": "spanac",
+        "qty": 500,
+        "unit": "g"
+      },
+      {
+        "name": "ceapă",
+        "qty": 1,
+        "unit": "bucată"
+      },
+      {
+        "name": "usturoi",
+        "qty": 2,
+        "unit": "cățel"
+      },
+      {
+        "name": "ulei",
+        "qty": 3,
+        "unit": "lingură"
+      },
+      {
+        "name": "apă",
+        "qty": 500,
+        "unit": "ml"
+      },
+      {
+        "name": "mărar",
+        "qty": 1,
+        "unit": "legătură"
+      },
+      {
+        "name": "sare",
+        "qty": 1,
+        "unit": "praf"
+      },
+      {
+        "name": "piper",
+        "qty": 1,
+        "unit": "praf"
+      },
+      {
+        "name": "lămâie",
+        "qty": 1,
+        "unit": "bucată",
+        "optional": true
+      }
+    ],
+    "steps": [
+      "Spală spanacul și toacă-l grosier.",
+      "Înmoaie ceapa tocată în ulei, 4 minute.",
+      "Adaugă spanacul și gătește până scade, 5 minute.",
+      "Pune orezul spălat, apa, sare și piper.",
+      "Fierbe acoperit la foc mic 18 minute.",
+      "Adaugă mărar tocat, usturoi pisat și, dacă vrei, zeamă de lămâie."
+    ]
+  },
+  {
+    "key": "tagliatelle-cu-somon",
+    "title": "Tagliatelle cu somon și smântână",
+    "category": "Paste, orez și cereale",
+    "description": "Tagliatelle cu somon într-un sos cremos de smântână și mărar. Un fel elegant, gata în jumătate de oră.",
+    "prepMinutes": 30,
+    "difficulty": 2,
+    "cost": 3,
+    "servings": 4,
+    "ingredients": [
+      {
+        "name": "tagliatelle",
+        "qty": 400,
+        "unit": "g"
+      },
+      {
+        "name": "somon",
+        "qty": 300,
+        "unit": "g"
+      },
+      {
+        "name": "smântână pentru gătit",
+        "qty": 200,
+        "unit": "ml"
+      },
+      {
+        "name": "usturoi",
+        "qty": 2,
+        "unit": "cățel"
+      },
+      {
+        "name": "unt",
+        "qty": 30,
+        "unit": "g"
+      },
+      {
+        "name": "mărar",
+        "qty": 1,
+        "unit": "legătură"
+      },
+      {
+        "name": "lămâie",
+        "qty": 1,
+        "unit": "bucată"
+      },
+      {
+        "name": "sare",
+        "qty": 1,
+        "unit": "praf"
+      },
+      {
+        "name": "piper",
+        "qty": 1,
+        "unit": "praf"
+      }
+    ],
+    "steps": [
+      "Fierbe tagliatelle în apă cu sare și scurge-le.",
+      "Taie somonul cubulețe și condimentează-l cu sare și piper.",
+      "Topește untul și sotează usturoiul 1 minut, apoi somonul 3 minute.",
+      "Toarnă smântâna și fierbe 4 minute la foc mic.",
+      "Adaugă zeamă de lămâie și mărar tocat.",
+      "Amestecă cu pastele și servește imediat."
+    ]
+  }
+]

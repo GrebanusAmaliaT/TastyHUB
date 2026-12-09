@@ -1,0 +1,13 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/TastyHub.Api/TastyHub.Api.csproj" />
+    <Project Path="src/TastyHub.Application/TastyHub.Application.csproj" />
+    <Project Path="src/TastyHub.Domain/TastyHub.Domain.csproj" />
+    <Project Path="src/TastyHub.Infrastructure/TastyHub.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/TastyHub.IntegrationTests/TastyHub.IntegrationTests.csproj" />
+    <Project Path="tests/TastyHub.UiTests/TastyHub.UiTests.csproj" />
+    <Project Path="tests/TastyHub.UnitTests/TastyHub.UnitTests.csproj" />
+  </Folder>
+</Solution>

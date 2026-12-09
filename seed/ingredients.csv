@@ -1,0 +1,353 @@
+nume,categorie,parinte,sinonime,alergeni,baza,animal,carne
+sare,Condimente și ierburi,,sare de bucătărie|sare grunjoasă,,1,0,0
+piper,Condimente și ierburi,,piper negru|piper măcinat,,1,0,0
+ulei,Uleiuri și grăsimi,,ulei vegetal,,1,0,0
+apă,Altele,,apa,,1,0,0
+zahăr,Dulciuri și patiserie,,zahar tos|zahăr tos,,1,0,0
+ulei de floarea-soarelui,Uleiuri și grăsimi,ulei,ulei de floarea soarelui,,0,0,0
+ulei de măsline,Uleiuri și grăsimi,ulei,ulei de masline extravirgin,,0,0,0
+ulei de susan,Uleiuri și grăsimi,ulei,,susan,0,0,0
+unt,Lactate și ouă,,unt de vacă,lapte,0,1,0
+untură,Uleiuri și grăsimi,,untură de porc,,0,1,1
+margarină,Uleiuri și grăsimi,,,,0,0,0
+roșii,Legume,,tomate|rosii|roșie,,0,0,0
+roșii cherry,Legume,roșii,tomate cherry,,0,0,0
+cartofi,Legume,,cartof|barabule,,0,0,0
+cartofi dulci,Legume,,batat|batate,,0,0,0
+ceapă,Legume,,ceapa|ceapă galbenă,,0,0,0
+ceapă roșie,Legume,ceapă,ceapă violet,,0,0,0
+ceapă verde,Legume,,ceapă de primăvară|cozi de ceapă,,0,0,0
+praz,Legume,,,,0,0,0
+usturoi,Legume,,cățel de usturoi|usturoi uscat,,0,0,0
+usturoi verde,Legume,,,,0,0,0
+morcovi,Legume,,morcov,,0,0,0
+pătrunjel rădăcină,Legume,,rădăcină de pătrunjel,,0,0,0
+păstârnac,Legume,,,,0,0,0
+țelină,Legume,,țelină rădăcină|telina,telina,0,0,0
+țelină apio,Legume,țelină,țelină de frunze|apio,telina,0,0,0
+ardei,Legume,,,,0,0,0
+ardei gras,Legume,ardei,ardei dulce,,0,0,0
+ardei kapia,Legume,ardei,kapia,,0,0,0
+ardei iute,Legume,ardei,chili proaspăt|ardei picant,,0,0,0
+castraveți,Legume,,castravete|castraveti,,0,0,0
+castraveți murați,Conserve și sosuri,,castraveți în oțet|murături,,0,0,0
+dovlecei,Legume,,dovlecel|zucchini,,0,0,0
+dovleac,Legume,,dovleac plăcintar|dovleac copt,,0,0,0
+vinete,Legume,,vânătă|patlagele vinete,,0,0,0
+varză,Legume,,varza|varză albă,,0,0,0
+varză roșie,Legume,varză,varză mov,,0,0,0
+varză murată,Conserve și sosuri,,varza murata,,0,0,0
+conopidă,Legume,,,,0,0,0
+broccoli,Legume,,brocoli,,0,0,0
+spanac,Legume,,,,0,0,0
+salată verde,Legume,,lăptuci|salata verde,,0,0,0
+rucola,Legume,,rucolă,,0,0,0
+sfeclă roșie,Legume,,sfeclă|sfecla rosie,,0,0,0
+ridichi,Legume,,ridiche,,0,0,0
+fasole verde,Legume,,păstăi|fasole păstăi,,0,0,0
+mazăre,Legume,,mazare|mazăre verde,,0,0,0
+porumb,Legume,,porumb dulce|boabe de porumb,,0,0,0
+ciuperci,Legume,,ciuperca,,0,0,0
+ciuperci champignon,Legume,ciuperci,champignon|șampinioane,,0,0,0
+ciuperci pleurotus,Legume,ciuperci,pleurotus,,0,0,0
+hribi,Legume,ciuperci,mânătărci|ciuperci de pădure,,0,0,0
+gulie,Legume,,gulii,,0,0,0
+fenicul,Legume,,,,0,0,0
+sparanghel,Legume,,,,0,0,0
+urzici,Legume,,urzică,,0,0,0
+știr,Legume,,,,0,0,0
+lobodă,Legume,,,,0,0,0
+măcriș,Legume,,,,0,0,0
+avocado,Fructe,,,,0,0,0
+lămâie,Fructe,,lămâi|lamaie,,0,0,0
+lime,Fructe,,lămâie verde,,0,0,0
+portocale,Fructe,,portocală,,0,0,0
+mere,Fructe,,măr|mar,,0,0,0
+pere,Fructe,,pară,,0,0,0
+banane,Fructe,,banană,,0,0,0
+căpșuni,Fructe,,căpșună|capsuni,,0,0,0
+zmeură,Fructe,,,,0,0,0
+afine,Fructe,,,,0,0,0
+cireșe,Fructe,,,,0,0,0
+vișine,Fructe,,,,0,0,0
+prune,Fructe,,prună,,0,0,0
+caise,Fructe,,caisă,,0,0,0
+piersici,Fructe,,piersică,,0,0,0
+struguri,Fructe,,,,0,0,0
+pepene galben,Fructe,,,,0,0,0
+pepene roșu,Fructe,,lubeniță|harbuz,,0,0,0
+ananas,Fructe,,,,0,0,0
+kiwi,Fructe,,,,0,0,0
+gutui,Fructe,,gutuie,,0,0,0
+rodie,Fructe,,,,0,0,0
+smochine,Fructe,,,,0,0,0
+stafide,Fructe,,,,0,0,0
+curmale,Fructe,,,,0,0,0
+caise uscate,Fructe,,,sulfiti,0,0,0
+prune uscate,Fructe,,,,0,0,0
+merișoare,Fructe,,,,0,0,0
+coajă de lămâie,Fructe,,coaja de lamaie|zest de lămâie,,0,0,0
+coajă de portocală,Fructe,,,,0,0,0
+carne de porc,Carne,,porc,,0,1,1
+ceafă de porc,Carne,carne de porc,ceafă,,0,1,1
+cotlet de porc,Carne,carne de porc,cotlet,,0,1,1
+pulpă de porc,Carne,carne de porc,,,0,1,1
+costiță de porc,Carne,carne de porc,costiță|coaste de porc,,0,1,1
+mușchi de porc,Carne,carne de porc,mușchiuleț de porc,,0,1,1
+carne de vită,Carne,,vită|carne de vita,,0,1,1
+mușchi de vită,Carne,carne de vită,antricot,,0,1,1
+pulpă de vită,Carne,carne de vită,,,0,1,1
+rasol de vită,Carne,carne de vită,,,0,1,1
+carne de pui,Carne,,pui|carne de pasăre,,0,1,1
+piept de pui,Carne,carne de pui,piept pui|file de pui,,0,1,1
+pulpe de pui,Carne,carne de pui,pulpă de pui|copane,,0,1,1
+aripi de pui,Carne,carne de pui,aripioare,,0,1,1
+pui întreg,Carne,carne de pui,,,0,1,1
+ficăței de pui,Carne,carne de pui,ficat de pui,,0,1,1
+pipote de pui,Carne,carne de pui,,,0,1,1
+carne de curcan,Carne,,curcan,,0,1,1
+piept de curcan,Carne,carne de curcan,,,0,1,1
+carne de miel,Carne,,miel,,0,1,1
+pulpă de miel,Carne,carne de miel,,,0,1,1
+drob de miel,Carne,carne de miel,organe de miel,,0,1,1
+carne de rață,Carne,,rață,,0,1,1
+carne tocată,Carne,,tocătură|carne tocata,,0,1,1
+carne tocată de porc,Carne,carne tocată,tocătură de porc,,0,1,1
+carne tocată de vită,Carne,carne tocată,tocătură de vită,,0,1,1
+carne tocată de pui,Carne,carne tocată,tocătură de pui,,0,1,1
+carne tocată mixtă,Carne,carne tocată,tocătură mixtă|carne tocată porc și vită,,0,1,1
+bacon,Carne,,bacon afumat|kaizer,,0,1,1
+șuncă,Carne,,sunca|șuncă presată,,0,1,1
+salam,Carne,,,,0,1,1
+cârnați,Carne,,cârnat|carnati,,0,1,1
+cârnați afumați,Carne,cârnați,,,0,1,1
+parizer,Carne,,,,0,1,1
+afumătură,Carne,,afumătură de porc|ciolan afumat,,0,1,1
+slănină,Carne,,slanina,,0,1,1
+mici,Carne,,mititei,,0,1,1
+pastramă,Carne,,,,0,1,1
+pește,Pește și fructe de mare,,peste,peste,0,1,1
+somon,Pește și fructe de mare,pește,file de somon,peste,0,1,1
+ton,Pește și fructe de mare,pește,ton din conservă|ton în ulei,peste,0,1,1
+cod,Pește și fructe de mare,pește,file de cod,peste,0,1,1
+păstrăv,Pește și fructe de mare,pește,,peste,0,1,1
+crap,Pește și fructe de mare,pește,,peste,0,1,1
+macrou,Pește și fructe de mare,pește,scrumbie,peste,0,1,1
+hering,Pește și fructe de mare,pește,,peste,0,1,1
+merluciu,Pește și fructe de mare,pește,hake,peste,0,1,1
+sardine,Pește și fructe de mare,pește,sardine în ulei,peste,0,1,1
+hamsii,Pește și fructe de mare,pește,,peste,0,1,1
+icre,Pește și fructe de mare,,icre de crap|icre de știucă,peste,0,1,1
+creveți,Pește și fructe de mare,,creveti,crustacee,0,1,1
+midii,Pește și fructe de mare,,,moluste,0,1,1
+calamar,Pește și fructe de mare,,calamari|sepie,moluste,0,1,1
+ouă,Lactate și ouă,,ou|oua|ou de găină,oua,0,1,0
+ouă de prepeliță,Lactate și ouă,ouă,,oua,0,1,0
+lapte,Lactate și ouă,,lapte de vacă|lapte integral,lapte,0,1,0
+lapte bătut,Lactate și ouă,,,lapte,0,1,0
+sana,Lactate și ouă,,chefir,lapte,0,1,0
+iaurt,Lactate și ouă,,iaurt natural,lapte,0,1,0
+iaurt grecesc,Lactate și ouă,iaurt,,lapte,0,1,0
+smântână,Lactate și ouă,,smantana|smântână fermentată,lapte,0,1,0
+smântână pentru gătit,Lactate și ouă,smântână,cremă de gătit,lapte,0,1,0
+frișcă,Lactate și ouă,,smântână dulce|smântână lichidă,lapte,0,1,0
+mascarpone,Lactate și ouă,,,lapte,0,1,0
+cremă de brânză,Lactate și ouă,,cremă de brânză tartinabilă|philadelphia,lapte,0,1,0
+brânză,Lactate și ouă,,branza,lapte,0,1,0
+telemea,Lactate și ouă,brânză,telemea de vacă|brânză telemea,lapte,0,1,0
+telemea de oaie,Lactate și ouă,telemea,,lapte,0,1,0
+brânză de vaci,Lactate și ouă,brânză,brânză proaspătă de vaci|cottage,lapte,0,1,0
+cașcaval,Lactate și ouă,brânză,cascaval,lapte,0,1,0
+mozzarella,Lactate și ouă,brânză,,lapte,0,1,0
+parmezan,Lactate și ouă,brânză,parmigiano|grana padano,lapte,0,1,0
+feta,Lactate și ouă,brânză,brânză feta,lapte,0,1,0
+brânză de burduf,Lactate și ouă,brânză,burduf,lapte,0,1,0
+urdă,Lactate și ouă,brânză,urda,lapte,0,1,0
+ricotta,Lactate și ouă,brânză,,lapte,0,1,0
+cheddar,Lactate și ouă,brânză,,lapte,0,1,0
+gorgonzola,Lactate și ouă,brânză,brânză cu mucegai,lapte,0,1,0
+brânză topită,Lactate și ouă,brânză,brânză topită triunghiuri,lapte,0,1,0
+lapte de cocos,Lactate și ouă,,,,0,0,0
+lapte vegetal,Lactate și ouă,,lapte de soia|lapte de ovăz|băutură vegetală,soia,0,0,0
+făină,Cereale și paste,,faina|făină albă|făină 000,gluten,0,0,0
+făină integrală,Cereale și paste,făină,,gluten,0,0,0
+mălai,Cereale și paste,,făină de porumb|malai,,0,0,0
+griș,Cereale și paste,,gris,gluten,0,0,0
+orez,Cereale și paste,,orez alb,,0,0,0
+orez basmati,Cereale și paste,orez,,,0,0,0
+orez cu bob rotund,Cereale și paste,orez,orez arborio|orez pentru risotto,,0,0,0
+paste,Cereale și paste,,paste făinoase,gluten,0,0,0
+spaghete,Cereale și paste,paste,spaghetti,gluten,0,0,0
+penne,Cereale și paste,paste,,gluten,0,0,0
+fusilli,Cereale și paste,paste,spirale,gluten,0,0,0
+tagliatelle,Cereale și paste,paste,,gluten|oua,0,0,0
+macaroane,Cereale și paste,paste,,gluten,0,0,0
+foi de lasagna,Cereale și paste,paste,lasagna,gluten|oua,0,0,0
+tăiței,Cereale și paste,paste,taitei|tăiței de casă|fidea,gluten|oua,0,0,0
+cuscus,Cereale și paste,,couscous,gluten,0,0,0
+bulgur,Cereale și paste,,,gluten,0,0,0
+quinoa,Cereale și paste,,,,0,0,0
+fulgi de ovăz,Cereale și paste,,ovăz|ovaz,gluten,0,0,0
+orz,Cereale și paste,,arpacaș|arpacas,gluten,0,0,0
+hrișcă,Cereale și paste,,,,0,0,0
+pâine,Cereale și paste,,paine|pâine albă|felii de pâine,gluten,0,0,0
+pâine integrală,Cereale și paste,pâine,,gluten,0,0,0
+baghetă,Cereale și paste,pâine,bagheta,gluten,0,0,0
+lipie,Cereale și paste,,tortilla|lipii,gluten,0,0,0
+pesmet,Cereale și paste,,pesmet din pâine,gluten,0,0,0
+foi de plăcintă,Dulciuri și patiserie,,foi de placinta|foi phyllo,gluten,0,0,0
+aluat foietaj,Dulciuri și patiserie,,foietaj,gluten|lapte,0,0,0
+biscuiți,Dulciuri și patiserie,,biscuiti|biscuiți simpli,gluten|lapte,0,0,0
+pișcoturi,Dulciuri și patiserie,,piscoturi|savoiardi,gluten|oua,0,1,0
+fasole,Leguminoase,,fasole uscată,,0,0,0
+fasole albă,Leguminoase,fasole,fasole boabe albă,,0,0,0
+fasole roșie,Leguminoase,fasole,fasole kidney,,0,0,0
+fasole bătută,Leguminoase,,fasole făcăluită,,0,0,0
+linte,Leguminoase,,,,0,0,0
+linte roșie,Leguminoase,linte,,,0,0,0
+năut,Leguminoase,,naut|garbanzo,,0,0,0
+tofu,Leguminoase,,,soia,0,0,0
+soia boabe,Leguminoase,,edamame,soia,0,0,0
+nuci,Nuci și semințe,,miez de nucă|nucă,nuci,0,0,0
+migdale,Nuci și semințe,,,nuci,0,0,0
+alune de pădure,Nuci și semințe,,alune,nuci,0,0,0
+arahide,Nuci și semințe,,alune americane,arahide,0,0,0
+caju,Nuci și semințe,,,nuci,0,0,0
+fistic,Nuci și semințe,,,nuci,0,0,0
+semințe de floarea-soarelui,Nuci și semințe,,,,0,0,0
+semințe de dovleac,Nuci și semințe,,,,0,0,0
+susan,Nuci și semințe,,semințe de susan,susan,0,0,0
+semințe de in,Nuci și semințe,,,,0,0,0
+semințe de chia,Nuci și semințe,,chia,,0,0,0
+mac,Nuci și semințe,,semințe de mac,,0,0,0
+cocos ras,Nuci și semințe,,nucă de cocos rasă,,0,0,0
+unt de arahide,Nuci și semințe,,,arahide,0,0,0
+tahini,Nuci și semințe,,pastă de susan,susan,0,0,0
+pătrunjel,Condimente și ierburi,,pătrunjel verde|frunze de pătrunjel,,0,0,0
+mărar,Condimente și ierburi,,marar,,0,0,0
+leuștean,Condimente și ierburi,,leustean,,0,0,0
+cimbru,Condimente și ierburi,,,,0,0,0
+busuioc,Condimente și ierburi,,,,0,0,0
+oregano,Condimente și ierburi,,sovârf,,0,0,0
+rozmarin,Condimente și ierburi,,,,0,0,0
+tarhon,Condimente și ierburi,,,,0,0,0
+mentă,Condimente și ierburi,,izmă,,0,0,0
+coriandru,Condimente și ierburi,,frunze de coriandru|cilantro,,0,0,0
+dafin,Condimente și ierburi,,foi de dafin|frunze de dafin,,0,0,0
+boia dulce,Condimente și ierburi,,boia de ardei dulce|paprika,,0,0,0
+boia iute,Condimente și ierburi,,boia picantă,,0,0,0
+boia afumată,Condimente și ierburi,,paprika afumată,,0,0,0
+chimen,Condimente și ierburi,,,,0,0,0
+chimion,Condimente și ierburi,,cumin,,0,0,0
+scorțișoară,Condimente și ierburi,,scortisoara,,0,0,0
+nucșoară,Condimente și ierburi,,,,0,0,0
+cuișoare,Condimente și ierburi,,,,0,0,0
+ienibahar,Condimente și ierburi,,,,0,0,0
+curry,Condimente și ierburi,,praf de curry,,0,0,0
+turmeric,Condimente și ierburi,,curcuma,,0,0,0
+ghimbir,Condimente și ierburi,,ghimbir proaspăt,,0,0,0
+fulgi de chili,Condimente și ierburi,,chili uscat|ardei iute uscat,,0,0,0
+piper boabe,Condimente și ierburi,,boabe de piper,,0,0,0
+vegeta,Condimente și ierburi,,condiment de legume|delikat,telina,0,0,0
+cimbrișor,Condimente și ierburi,,,,0,0,0
+schinduf,Condimente și ierburi,,,,0,0,0
+vanilie,Dulciuri și patiserie,,esență de vanilie|zahăr vanilat|extract de vanilie,,0,0,0
+esență de rom,Dulciuri și patiserie,,,,0,0,0
+zahăr pudră,Dulciuri și patiserie,,zahar pudra,,0,0,0
+zahăr brun,Dulciuri și patiserie,,,,0,0,0
+miere,Dulciuri și patiserie,,miere de albine,,0,0,0
+sirop de arțar,Dulciuri și patiserie,,,,0,0,0
+cacao,Dulciuri și patiserie,,cacao pudră,,0,0,0
+ciocolată,Dulciuri și patiserie,,ciocolata,lapte,0,0,0
+ciocolată neagră,Dulciuri și patiserie,ciocolată,ciocolată amăruie,,0,0,0
+ciocolată albă,Dulciuri și patiserie,ciocolată,,lapte,0,1,0
+praf de copt,Dulciuri și patiserie,,,,0,0,0
+bicarbonat de sodiu,Dulciuri și patiserie,,bicarbonat,,0,0,0
+drojdie,Dulciuri și patiserie,,drojdie proaspătă|drojdie uscată,,0,0,0
+amidon,Dulciuri și patiserie,,amidon de porumb|maizena,,0,0,0
+gelatină,Dulciuri și patiserie,,,,0,1,1
+budincă praf,Dulciuri și patiserie,,praf de budincă,lapte,0,0,0
+gem,Dulciuri și patiserie,,dulceață|magiun,,0,0,0
+nutella,Dulciuri și patiserie,,cremă de ciocolată cu alune,nuci|lapte,0,1,0
+rahat,Dulciuri și patiserie,,rahat turcesc,,0,0,0
+lapte condensat,Lactate și ouă,,,lapte,0,1,0
+oțet,Conserve și sosuri,,otet|oțet de vin,sulfiti,0,0,0
+oțet balsamic,Conserve și sosuri,oțet,,sulfiti,0,0,0
+oțet de mere,Conserve și sosuri,oțet,,,0,0,0
+pastă de tomate,Conserve și sosuri,,bulion|pasta de tomate|concentrat de roșii,,0,0,0
+roșii din conservă,Conserve și sosuri,,roșii decojite|pulpă de roșii|passata,,0,0,0
+suc de roșii,Conserve și sosuri,,,,0,0,0
+ketchup,Conserve și sosuri,,,,0,0,0
+maioneză,Conserve și sosuri,,maioneza,oua|mustar,0,1,0
+muștar,Conserve și sosuri,,mustar,mustar,0,0,0
+sos de soia,Conserve și sosuri,,,soia|gluten,0,0,0
+sos worcestershire,Conserve și sosuri,,,peste,0,1,1
+sos de usturoi,Conserve și sosuri,,mujdei gata preparat,,0,0,0
+zacuscă,Conserve și sosuri,,zacusca,,0,0,0
+pesto,Conserve și sosuri,,sos pesto,lapte|nuci,0,1,0
+măsline,Conserve și sosuri,,masline|măsline negre|măsline verzi,,0,0,0
+capere,Conserve și sosuri,,,,0,0,0
+porumb din conservă,Conserve și sosuri,porumb,,,0,0,0
+mazăre din conservă,Conserve și sosuri,mazăre,,,0,0,0
+fasole din conservă,Conserve și sosuri,fasole,,,0,0,0
+ardei copți,Conserve și sosuri,ardei,ardei copți în borcan,,0,0,0
+supă de pui concentrată,Conserve și sosuri,,cub de supă de pui|bulion de pui,,0,1,1
+supă de legume concentrată,Conserve și sosuri,,cub de supă de legume,telina,0,0,0
+borș,Conserve și sosuri,,bors|borș de putere,gluten,0,0,0
+tarama,Conserve și sosuri,,salată de icre,peste|oua,0,1,1
+vin alb,Băuturi,,,sulfiti,0,0,0
+vin roșu,Băuturi,,,sulfiti,0,0,0
+bere,Băuturi,,,gluten,0,0,0
+cafea,Băuturi,,cafea espresso|cafea măcinată,,0,0,0
+ceai,Băuturi,,ceai negru,,0,0,0
+suc de portocale,Băuturi,,fresh de portocale,,0,0,0
+suc de lămâie,Fructe,,zeamă de lămâie,,0,0,0
+apă minerală,Băuturi,,apă carbogazoasă,,0,0,0
+rom,Băuturi,,,,0,0,0
+țuică,Băuturi,,palincă,,0,0,0
+lichior,Băuturi,,,,0,0,0
+spumă de lapte,Lactate și ouă,lapte,,lapte,0,1,0
+gălbenușuri,Lactate și ouă,ouă,gălbenuș,oua,0,1,0
+albușuri,Lactate și ouă,ouă,albuș,oua,0,1,0
+nuci pecan,Nuci și semințe,,pecan,nuci,0,0,0
+fulgi de porumb,Cereale și paste,,cereale corn flakes,,0,0,0
+cereale pentru mic dejun,Cereale și paste,,musli|granola,gluten,0,0,0
+tortilla chips,Cereale și paste,,nachos,,0,0,0
+covrigi,Cereale și paste,,,gluten,0,0,0
+chifle,Cereale și paste,pâine,chiflă|chifle pentru burger,gluten,0,0,0
+pâine de secară,Cereale și paste,pâine,,gluten,0,0,0
+fasole neagră,Leguminoase,fasole,,,0,0,0
+mazăre uscată,Leguminoase,,mazăre boabe uscată,,0,0,0
+legume congelate,Legume,,amestec de legume congelate|mix de legume,,0,0,0
+spanac congelat,Legume,spanac,,,0,0,0
+cartofi prăjiți congelați,Legume,cartofi,,,0,0,0
+mere coapte,Fructe,mere,,,0,0,0
+jumări,Carne,,jumari,,0,1,1
+caltaboș,Carne,,,,0,1,1
+tobă,Carne,,,,0,1,1
+limbă de vită,Carne,carne de vită,,,0,1,1
+burtă de vită,Carne,carne de vită,burtă,,0,1,1
+oase de vită,Carne,carne de vită,oase pentru supă,,0,1,1
+ciolan de porc,Carne,carne de porc,ciolan,,0,1,1
+cârnați de pui,Carne,cârnați,,,0,1,1
+file de pangasius,Pește și fructe de mare,pește,pangasius,peste,0,1,1
+șalău,Pește și fructe de mare,pește,salau,peste,0,1,1
+știucă,Pește și fructe de mare,pește,,peste,0,1,1
+caracatiță,Pește și fructe de mare,,,moluste,0,1,1
+surimi,Pește și fructe de mare,,batoane de crab,peste,0,1,1
+brânză de capră,Lactate și ouă,brânză,,lapte,0,1,0
+halloumi,Lactate și ouă,brânză,,lapte,0,1,0
+emmentaler,Lactate și ouă,brânză,,lapte,0,1,0
+iaurt de băut,Lactate și ouă,iaurt,,lapte,0,1,0
+kefir,Lactate și ouă,,,lapte,0,1,0
+smântână de cocos,Lactate și ouă,,,,0,0,0
+ardei jalapeno,Legume,ardei iute,jalapeno,,0,0,0
+dovlecei mini,Legume,dovlecei,,,0,0,0
+ceapă perla,Legume,ceapă,,,0,0,0
+hrean,Legume,,,mustar,0,0,0
+napi,Legume,,nap,,0,0,0
+anghinare,Legume,,,,0,0,0
+varză de Bruxelles,Legume,,varza de bruxelles,,0,0,0
+kale,Legume,,varză kale,,0,0,0
+germeni de soia,Legume,,,soia,0,0,0
+lăptuci iceberg,Legume,salată verde,iceberg,,0,0,0

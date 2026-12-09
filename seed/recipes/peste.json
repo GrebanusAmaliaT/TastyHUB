@@ -1,0 +1,737 @@
+[
+  {
+    "key": "saramura-de-crap",
+    "title": "Saramură de crap",
+    "category": "Pește și fructe de mare",
+    "description": "Saramura de crap, fiartă în sos aromat de roșii și ardei, e un preparat tradițional din Dobrogea și Delta Dunării. Se servește fierbinte, cu mămăligă.",
+    "prepMinutes": 75,
+    "difficulty": 2,
+    "cost": 2,
+    "servings": 4,
+    "ingredients": [
+      {
+        "name": "crap",
+        "qty": 1.2,
+        "unit": "kg"
+      },
+      {
+        "name": "ceapă",
+        "qty": 2,
+        "unit": "bucată"
+      },
+      {
+        "name": "ardei gras",
+        "qty": 2,
+        "unit": "bucată"
+      },
+      {
+        "name": "roșii",
+        "qty": 3,
+        "unit": "bucată"
+      },
+      {
+        "name": "usturoi",
+        "qty": 4,
+        "unit": "cățel"
+      },
+      {
+        "name": "pătrunjel",
+        "qty": 1,
+        "unit": "legătură"
+      },
+      {
+        "name": "boia dulce",
+        "qty": 1,
+        "unit": "linguriță"
+      },
+      {
+        "name": "sare",
+        "qty": 1,
+        "unit": "praf"
+      },
+      {
+        "name": "piper",
+        "qty": 1,
+        "unit": "praf"
+      }
+    ],
+    "steps": [
+      "Curăță crapul, taie-l felii groase și sărează-le generos. Lasă-le 20 de minute la temperatură camerei.",
+      "Taie ceapa și ardeii grași în felii, iar roșiile în bucăți mari.",
+      "Pune legumele într-o oală lată, adaugă usturoiul zdrobit, boiaua și 500 ml de apă fierbinte. Fierbe 15 minute.",
+      "Așază peste legume bucățile de pește, adaugă piper și mai multă apă, cât să acopere peștele.",
+      "Fierbe la foc mic 25 de minute, fără să amesteci, doar scuturând oala din când în când.",
+      "Presară pătrunjel tocat și servește fierbinte, cu mămăligă."
+    ]
+  },
+  {
+    "key": "pastrav-la-gratar",
+    "title": "Păstrăv la grătar",
+    "category": "Pește și fructe de mare",
+    "description": "Păstrăv întreg, crocant la exterior și suculent la interior, umplut cu lămâie și mărar. Merge perfect cu cartofi fierți și salată verde.",
+    "prepMinutes": 30,
+    "difficulty": 1,
+    "cost": 2,
+    "servings": 2,
+    "ingredients": [
+      {
+        "name": "păstrăv",
+        "qty": 2,
+        "unit": "bucată"
+      },
+      {
+        "name": "lămâie",
+        "qty": 1,
+        "unit": "bucată"
+      },
+      {
+        "name": "usturoi",
+        "qty": 2,
+        "unit": "cățel"
+      },
+      {
+        "name": "mărar",
+        "qty": 1,
+        "unit": "legătură"
+      },
+      {
+        "name": "ulei",
+        "qty": 2,
+        "unit": "lingură"
+      },
+      {
+        "name": "sare",
+        "qty": 1,
+        "unit": "praf"
+      },
+      {
+        "name": "piper",
+        "qty": 1,
+        "unit": "praf"
+      }
+    ],
+    "steps": [
+      "Încinge grătarul sau o tigaie-grătar la foc mare.",
+      "Curăță păstrăvii, șterge-i bine și face câteva tăieturi pe lateral.",
+      "Freacă peștele cu sare, piper, ulei și usturoi pisat.",
+      "Umple fiecare pește cu felii de lămâie și crenguțe de mărar.",
+      "Grătărește 6–7 minute pe fiecare parte, până când pielea e aurie și carnea se desprinde ușor.",
+      "Servește imediat, cu felii de lămâie."
+    ]
+  },
+  {
+    "key": "pastrav-la-cuptor",
+    "title": "Păstrăv la cuptor cu legume",
+    "category": "Pește și fructe de mare",
+    "description": "Păstrăv copt pe un pat de cartofi și ceapă, cu unt și lămâie. Un fel complet, simplu de pregătit pentru masa de duminică.",
+    "prepMinutes": 60,
+    "difficulty": 2,
+    "cost": 2,
+    "servings": 4,
+    "ingredients": [
+      {
+        "name": "păstrăv",
+        "qty": 4,
+        "unit": "bucată"
+      },
+      {
+        "name": "cartofi",
+        "qty": 600,
+        "unit": "g"
+      },
+      {
+        "name": "ceapă",
+        "qty": 1,
+        "unit": "bucată"
+      },
+      {
+        "name": "lămâie",
+        "qty": 1,
+        "unit": "bucată"
+      },
+      {
+        "name": "unt",
+        "qty": 50,
+        "unit": "g"
+      },
+      {
+        "name": "pătrunjel",
+        "qty": 1,
+        "unit": "legătură"
+      },
+      {
+        "name": "sare",
+        "qty": 1,
+        "unit": "praf"
+      },
+      {
+        "name": "piper",
+        "qty": 1,
+        "unit": "praf"
+      }
+    ],
+    "steps": [
+      "Încălzește cuptorul la 200°C.",
+      "Curăță cartofii, taie-i felii subțiri și fierbe-i 5 minute în apă cu sare. Scurge-i.",
+      "Așază cartofii și ceapa tăiată rondele într-o tavă unsă cu unt, sărează și piperează.",
+      "Condimentează păstrăvii cu sare și piper, umple-i cu lămâie și pătrunjel și pune-i peste legume.",
+      "Adaugă bucățele de unt deasupra și coace 30 de minute, până când peștele e fraged.",
+      "Servește cu suc de lămâie și pătrunjel tocat."
+    ]
+  },
+  {
+    "key": "somon-la-cuptor-cu-lamaie",
+    "title": "Somon la cuptor cu lămâie",
+    "category": "Pește și fructe de mare",
+    "description": "Fileuri de somon coapte repede, cu usturoi, unt și lămâie. Rezultatul e fraged, aromat și gata în jumătate de oră.",
+    "prepMinutes": 25,
+    "difficulty": 1,
+    "cost": 3,
+    "servings": 2,
+    "ingredients": [
+      {
+        "name": "somon",
+        "qty": 400,
+        "unit": "g"
+      },
+      {
+        "name": "lămâie",
+        "qty": 1,
+        "unit": "bucată"
+      },
+      {
+        "name": "usturoi",
+        "qty": 2,
+        "unit": "cățel"
+      },
+      {
+        "name": "unt",
+        "qty": 30,
+        "unit": "g"
+      },
+      {
+        "name": "mărar",
+        "qty": 1,
+        "unit": "legătură"
+      },
+      {
+        "name": "sare",
+        "qty": 1,
+        "unit": "praf"
+      },
+      {
+        "name": "piper",
+        "qty": 1,
+        "unit": "praf"
+      }
+    ],
+    "steps": [
+      "Încălzește cuptorul la 200°C.",
+      "Așază fileurile de somon într-o tavă tapetată cu hârtie de copt și condimentează-le cu sare și piper.",
+      "Topește untul cu usturoiul pisat și zeama de la jumătate de lămâie.",
+      "Toarnă amestecul peste somon și adaugă deasupra felii subțiri de lămâie.",
+      "Coace 12–15 minute, până când carnea se desface ușor cu furculița.",
+      "Presară mărar tocat și servește cald."
+    ]
+  },
+  {
+    "key": "macrou-la-cuptor",
+    "title": "Macrou la cuptor cu cartofi",
+    "category": "Pește și fructe de mare",
+    "description": "Macrou copt întreg, cu usturoi și ierburi, pe pat de cartofi. O masă economică, plină de gust.",
+    "prepMinutes": 55,
+    "difficulty": 1,
+    "cost": 1,
+    "servings": 4,
+    "ingredients": [
+      {
+        "name": "macrou",
+        "qty": 2,
+        "unit": "bucată"
+      },
+      {
+        "name": "cartofi",
+        "qty": 700,
+        "unit": "g"
+      },
+      {
+        "name": "usturoi",
+        "qty": 4,
+        "unit": "cățel"
+      },
+      {
+        "name": "lămâie",
+        "qty": 1,
+        "unit": "bucată"
+      },
+      {
+        "name": "ulei",
+        "qty": 3,
+        "unit": "lingură"
+      },
+      {
+        "name": "cimbru",
+        "qty": 1,
+        "unit": "linguriță"
+      },
+      {
+        "name": "sare",
+        "qty": 1,
+        "unit": "praf"
+      },
+      {
+        "name": "piper",
+        "qty": 1,
+        "unit": "praf"
+      }
+    ],
+    "steps": [
+      "Încălzește cuptorul la 200°C.",
+      "Curăță macroul, spală-l și face tăieturi pe ambele părți.",
+      "Amestecă uleiul cu usturoiul pisat, cimbrul, sarea și piperul și frecă peștele cu acest amestec.",
+      "Taie cartofii bucăți, sărează-i și așază-i în tavă, apoi pune macroul deasupra împreună cu felii de lămâie.",
+      "Coace 40 de minute, întorcând peștele o dată la jumătatea timpului.",
+      "Servește fierbinte, stropit cu zeama din tavă."
+    ]
+  },
+  {
+    "key": "plachie-de-peste",
+    "title": "Plachie de pește",
+    "category": "Pește și fructe de mare",
+    "description": "Plachie tradițională de pește la cuptor, într-un sos gros de ceapă, morcovi și roșii. O rețetă cu gust de casă, bună cu mămăligă.",
+    "prepMinutes": 70,
+    "difficulty": 2,
+    "cost": 2,
+    "servings": 4,
+    "ingredients": [
+      {
+        "name": "pește",
+        "qty": 1,
+        "unit": "kg"
+      },
+      {
+        "name": "ceapă",
+        "qty": 3,
+        "unit": "bucată"
+      },
+      {
+        "name": "morcovi",
+        "qty": 2,
+        "unit": "bucată"
+      },
+      {
+        "name": "roșii",
+        "qty": 3,
+        "unit": "bucată"
+      },
+      {
+        "name": "pastă de tomate",
+        "qty": 2,
+        "unit": "lingură"
+      },
+      {
+        "name": "usturoi",
+        "qty": 3,
+        "unit": "cățel"
+      },
+      {
+        "name": "ulei",
+        "qty": 4,
+        "unit": "lingură"
+      },
+      {
+        "name": "pătrunjel",
+        "qty": 1,
+        "unit": "legătură"
+      },
+      {
+        "name": "sare",
+        "qty": 1,
+        "unit": "praf"
+      },
+      {
+        "name": "piper",
+        "qty": 1,
+        "unit": "praf"
+      }
+    ],
+    "steps": [
+      "Taie ceapa felii subțiri și morcovii rondele.",
+      "Călește ceapa și morcovii în ulei 10 minute, până se înmoaie.",
+      "Adaugă roșiile tăiate cubulețe, pasta de tomate, usturoiul și 200 ml de apă și fierbe 15 minute.",
+      "Încălzește cuptorul la 190°C.",
+      "Pune jumătate din sos într-o tavă, așază peștele tăiat felii, sărat și piperat, apoi acoperă-l cu restul sosului.",
+      "Coace 30 de minute, apoi presară pătrunjel tocat și servește."
+    ]
+  },
+  {
+    "key": "file-de-cod-pane",
+    "title": "File de cod pane",
+    "category": "Pește și fructe de mare",
+    "description": "Fileuri de cod în crustă crocantă de pesmet, prăjite aurii. Un fel rapid, perfect cu piure sau cartofi prăjiți.",
+    "prepMinutes": 30,
+    "difficulty": 1,
+    "cost": 2,
+    "servings": 4,
+    "ingredients": [
+      {
+        "name": "cod",
+        "qty": 600,
+        "unit": "g"
+      },
+      {
+        "name": "făină",
+        "qty": 4,
+        "unit": "lingură"
+      },
+      {
+        "name": "ouă",
+        "qty": 2,
+        "unit": "bucată"
+      },
+      {
+        "name": "pesmet",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "name": "ulei",
+        "qty": 200,
+        "unit": "ml"
+      },
+      {
+        "name": "lămâie",
+        "qty": 1,
+        "unit": "bucată"
+      },
+      {
+        "name": "sare",
+        "qty": 1,
+        "unit": "praf"
+      },
+      {
+        "name": "piper",
+        "qty": 1,
+        "unit": "praf"
+      }
+    ],
+    "steps": [
+      "Taie codul în porții și usucă-l cu un prosop de hârtie. Sărează și piperează.",
+      "Pregătește trei farfurii, una cu făină, una cu ouăle bătute și una cu pesmet.",
+      "Trece fiecare bucată prin făină, apoi prin ou și la final prin pesmet.",
+      "Încinge uleiul într-o tigaie adâncă.",
+      "Prăjește peștele 3–4 minute pe fiecare parte, până devine auriu.",
+      "Scurge pe hârtie absorbantă și servește cu felii de lămâie."
+    ]
+  },
+  {
+    "key": "chiftele-de-peste",
+    "title": "Chiftele de pește",
+    "category": "Pește și fructe de mare",
+    "description": "Chiftele fragede din pește măcinat, cu ceapă și pătrunjel, prăjite până se rumenesc. Se mănâncă și calde, și reci.",
+    "prepMinutes": 45,
+    "difficulty": 2,
+    "cost": 1,
+    "servings": 4,
+    "ingredients": [
+      {
+        "name": "pește",
+        "qty": 600,
+        "unit": "g"
+      },
+      {
+        "name": "ceapă",
+        "qty": 1,
+        "unit": "bucată"
+      },
+      {
+        "name": "pâine",
+        "qty": 2,
+        "unit": "felie"
+      },
+      {
+        "name": "ouă",
+        "qty": 1,
+        "unit": "bucată"
+      },
+      {
+        "name": "pătrunjel",
+        "qty": 1,
+        "unit": "legătură"
+      },
+      {
+        "name": "usturoi",
+        "qty": 2,
+        "unit": "cățel"
+      },
+      {
+        "name": "pesmet",
+        "qty": 4,
+        "unit": "lingură"
+      },
+      {
+        "name": "ulei",
+        "qty": 150,
+        "unit": "ml"
+      },
+      {
+        "name": "sare",
+        "qty": 1,
+        "unit": "praf"
+      },
+      {
+        "name": "piper",
+        "qty": 1,
+        "unit": "praf"
+      }
+    ],
+    "steps": [
+      "Înmoaie pâinea în apă, apoi stoarce-o bine.",
+      "Dezosează peștele și toacă-l fin sau dă-l prin mașina de tocat împreună cu ceapa.",
+      "Amestecă peștele cu pâinea, oul, usturoiul pisat, pătrunjelul tocat, sarea și piperul.",
+      "Modelează chifteluțe și tăvălește-le în pesmet.",
+      "Prăjește în ulei încins 4 minute pe fiecare parte.",
+      "Scurge pe hârtie și servește cu salată de varză sau piure."
+    ]
+  },
+  {
+    "key": "creveti-cu-usturoi",
+    "title": "Creveți cu usturoi",
+    "category": "Pește și fructe de mare",
+    "description": "Creveți sotați rapid în unt cu usturoi, vin alb și lămâie. Gata în 15 minute și delicioși cu pâine proaspătă.",
+    "prepMinutes": 15,
+    "difficulty": 1,
+    "cost": 3,
+    "servings": 2,
+    "ingredients": [
+      {
+        "name": "creveți",
+        "qty": 400,
+        "unit": "g"
+      },
+      {
+        "name": "usturoi",
+        "qty": 4,
+        "unit": "cățel"
+      },
+      {
+        "name": "unt",
+        "qty": 40,
+        "unit": "g"
+      },
+      {
+        "name": "vin alb",
+        "qty": 50,
+        "unit": "ml"
+      },
+      {
+        "name": "lămâie",
+        "qty": 1,
+        "unit": "bucată"
+      },
+      {
+        "name": "pătrunjel",
+        "qty": 1,
+        "unit": "legătură"
+      },
+      {
+        "name": "fulgi de chili",
+        "qty": 1,
+        "unit": "praf"
+      },
+      {
+        "name": "sare",
+        "qty": 1,
+        "unit": "praf"
+      }
+    ],
+    "steps": [
+      "Curăță creveții de carapace și scurge-i bine.",
+      "Topește untul într-o tigaie și călește usturoiul feliat 1 minut.",
+      "Adaugă creveții și sotează-i 2 minute pe fiecare parte, până devin roz.",
+      "Toarnă vinul alb și lasă să reducă 2 minute.",
+      "Condimentează cu sare, chili și zeamă de lămâie.",
+      "Presară pătrunjel tocat și servește imediat."
+    ]
+  },
+  {
+    "key": "midii-in-sos-de-vin",
+    "title": "Midii în sos de vin",
+    "category": "Pește și fructe de mare",
+    "description": "Midii aburite în vin alb, cu usturoi și pătrunjel. Un fel elegant, făcut într-o singură oală în doar 20 de minute.",
+    "prepMinutes": 20,
+    "difficulty": 2,
+    "cost": 3,
+    "servings": 2,
+    "ingredients": [
+      {
+        "name": "midii",
+        "qty": 1,
+        "unit": "kg"
+      },
+      {
+        "name": "vin alb",
+        "qty": 150,
+        "unit": "ml"
+      },
+      {
+        "name": "usturoi",
+        "qty": 3,
+        "unit": "cățel"
+      },
+      {
+        "name": "ceapă",
+        "qty": 1,
+        "unit": "bucată"
+      },
+      {
+        "name": "unt",
+        "qty": 30,
+        "unit": "g"
+      },
+      {
+        "name": "pătrunjel",
+        "qty": 1,
+        "unit": "legătură"
+      },
+      {
+        "name": "piper",
+        "qty": 1,
+        "unit": "praf"
+      }
+    ],
+    "steps": [
+      "Spală midiile sub apă rece și aruncă-le pe cele deschise sau sparte.",
+      "Călește ceapa tocată și usturoiul în unt, într-o oală mare, 3 minute.",
+      "Adaugă midiile și vinul alb, acoperă oala și fierbe la foc mare.",
+      "Fierbe 5–6 minute, scuturând oala, până se deschid midiile.",
+      "Aruncă midiile care au rămas închise și presară piper și pătrunjel tocat.",
+      "Servește în boluri, cu sosul din oală și pâine."
+    ]
+  },
+  {
+    "key": "hamsii-prajite",
+    "title": "Hamsii prăjite",
+    "category": "Pește și fructe de mare",
+    "description": "Hamsii mici, rulate în făină și prăjite crocant. O gustare sau un fel principal rapid, bun cu lămâie și mujdei.",
+    "prepMinutes": 25,
+    "difficulty": 1,
+    "cost": 1,
+    "servings": 4,
+    "ingredients": [
+      {
+        "name": "hamsii",
+        "qty": 600,
+        "unit": "g"
+      },
+      {
+        "name": "făină",
+        "qty": 5,
+        "unit": "lingură"
+      },
+      {
+        "name": "ulei",
+        "qty": 250,
+        "unit": "ml"
+      },
+      {
+        "name": "lămâie",
+        "qty": 1,
+        "unit": "bucată"
+      },
+      {
+        "name": "sare",
+        "qty": 1,
+        "unit": "praf"
+      },
+      {
+        "name": "usturoi",
+        "qty": 3,
+        "unit": "cățel"
+      },
+      {
+        "name": "apă",
+        "qty": 50,
+        "unit": "ml"
+      },
+      {
+        "name": "piper",
+        "qty": 1,
+        "unit": "praf"
+      },
+      {
+        "name": "pătrunjel",
+        "qty": 1,
+        "unit": "legătură"
+      },
+      {
+        "name": "oțet",
+        "qty": 1,
+        "unit": "lingură"
+      }
+    ],
+    "steps": [
+      "Spală hamsiile, scurge-le și usucă-le cu un prosop.",
+      "Sărează-le și tăvălește-le în făină amestecată cu puțin piper.",
+      "Încinge uleiul într-o tigaie adâncă.",
+      "Prăjește hamsiile în porții, 2–3 minute, până devin aurii și crocante.",
+      "Scurge-le pe hârtie absorbantă.",
+      "Pregătește mujdeiul amestecând usturoiul pisat cu apă, oțet, sare și pătrunjel, și servește-l alături."
+    ]
+  },
+  {
+    "key": "somon-in-crusta-de-mustar",
+    "title": "Somon cu muștar și miere",
+    "category": "Pește și fructe de mare",
+    "description": "Somon glazurat cu muștar și miere, copt rapid în cuptor. Combinația dulce-picantă îl face irezistibil.",
+    "prepMinutes": 25,
+    "difficulty": 1,
+    "cost": 3,
+    "servings": 2,
+    "ingredients": [
+      {
+        "name": "somon",
+        "qty": 400,
+        "unit": "g"
+      },
+      {
+        "name": "muștar",
+        "qty": 2,
+        "unit": "lingură"
+      },
+      {
+        "name": "miere",
+        "qty": 1,
+        "unit": "lingură"
+      },
+      {
+        "name": "usturoi",
+        "qty": 1,
+        "unit": "cățel"
+      },
+      {
+        "name": "ulei",
+        "qty": 1,
+        "unit": "lingură"
+      },
+      {
+        "name": "sare",
+        "qty": 1,
+        "unit": "praf"
+      },
+      {
+        "name": "piper",
+        "qty": 1,
+        "unit": "praf"
+      }
+    ],
+    "steps": [
+      "Încălzește cuptorul la 200°C.",
+      "Amestecă muștarul cu mierea, usturoiul pisat și uleiul.",
+      "Condimentează somonul cu sare și piper și pune-l într-o tavă cu hârtie de copt.",
+      "Unge fileurile cu glazura pe toată suprafața.",
+      "Coace 12–14 minute, până se rumenește ușor deasupra.",
+      "Servește cu orez sau salată verde."
+    ]
+  }
+]

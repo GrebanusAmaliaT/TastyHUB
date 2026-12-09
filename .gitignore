@@ -1,0 +1,23 @@
+# local
+.pgdata/
+.pgdata.log
+.images/
+.mail/
+.DS_Store
+tools/pg/
+tools/pgclient/
+*.log
+# .NET
+bin/
+obj/
+TestResults/
+coverage/
+*.user
+.vs/
+# Node / Angular
+node_modules/
+client/dist/
+client/.angular/
+# scratch
+backups/*.sql
+backups/*.dump

@@ -1,0 +1,1301 @@
+[
+  {
+    "key": "fasole-batuta",
+    "title": "Fasole bătută cu ceapă călită",
+    "category": "Vegetariene și de post",
+    "description": "Un piure cremos de fasole, cu usturoi și ceapă călită, ca la bunica. Se mănâncă cu murături sau ceapă crudă.",
+    "prepMinutes": 100,
+    "difficulty": 1,
+    "cost": 1,
+    "servings": 4,
+    "ingredients": [
+      {
+        "name": "fasole albă",
+        "qty": 500,
+        "unit": "g"
+      },
+      {
+        "name": "ceapă",
+        "qty": 2,
+        "unit": "bucată"
+      },
+      {
+        "name": "usturoi",
+        "qty": 4,
+        "unit": "cățel"
+      },
+      {
+        "name": "ulei",
+        "qty": 5,
+        "unit": "lingură"
+      },
+      {
+        "name": "boia dulce",
+        "qty": 1,
+        "unit": "linguriță"
+      },
+      {
+        "name": "sare",
+        "qty": 1,
+        "unit": "praf"
+      },
+      {
+        "name": "piper",
+        "qty": 1,
+        "unit": "praf"
+      }
+    ],
+    "steps": [
+      "Pune fasolea la înmuiat în apă rece cu o seară înainte.",
+      "Fierbe fasolea în apă proaspătă până se înmoaie complet, circa 1 oră, apoi sare spre final.",
+      "Scurge fasolea, păstrând o cană din zeama de fiert.",
+      "Pasează fasolea cu un tocător de cartofi, adăugând treptat zeamă până obții o pastă cremoasă.",
+      "Amestecă usturoiul pisat, sare și piper în piure.",
+      "Călește ceapa tăiată mărunt în ulei până se rumenește, adaugă boiaua și toarnă peste fasole."
+    ]
+  },
+  {
+    "key": "iahnie-de-fasole",
+    "title": "Iahnie de fasole",
+    "category": "Vegetariene și de post",
+    "description": "Iahnia de fasole cu ceapă multă și boia este mâncarea de post preferată a multor familii. Se servește cu ceapă roșie crudă și murături.",
+    "prepMinutes": 110,
+    "difficulty": 1,
+    "cost": 1,
+    "servings": 5,
+    "ingredients": [
+      {
+        "name": "fasole albă",
+        "qty": 500,
+        "unit": "g"
+      },
+      {
+        "name": "ceapă",
+        "qty": 3,
+        "unit": "bucată"
+      },
+      {
+        "name": "morcovi",
+        "qty": 1,
+        "unit": "bucată"
+      },
+      {
+        "name": "pastă de tomate",
+        "qty": 2,
+        "unit": "lingură"
+      },
+      {
+        "name": "usturoi",
+        "qty": 3,
+        "unit": "cățel"
+      },
+      {
+        "name": "dafin",
+        "qty": 2,
+        "unit": "bucată"
+      },
+      {
+        "name": "boia dulce",
+        "qty": 1,
+        "unit": "lingură"
+      },
+      {
+        "name": "ulei",
+        "qty": 6,
+        "unit": "lingură"
+      },
+      {
+        "name": "sare",
+        "qty": 1,
+        "unit": "praf"
+      },
+      {
+        "name": "cimbru",
+        "qty": 1,
+        "unit": "linguriță"
+      },
+      {
+        "name": "pătrunjel",
+        "qty": 1,
+        "unit": "legătură",
+        "optional": true
+      }
+    ],
+    "steps": [
+      "Înmoaie fasolea în apă rece peste noapte, apoi scurge-o.",
+      "Fierbe fasolea în apă proaspătă 40 de minute, apoi scurge apa și pune apă caldă nouă.",
+      "Călește ceapa tăiată subțire și morcovul ras în ulei până devin aurii.",
+      "Adaugă pasta de tomate și boiaua, mai călește 2 minute și toarnă totul peste fasole.",
+      "Adaugă dafinul, cimbrul și usturoiul tocat și fierbe la foc mic până fasolea e moale și sosul legat, circa 40 de minute.",
+      "Potrivește de sare, presară pătrunjel tocat și servește."
+    ]
+  },
+  {
+    "key": "tocanita-de-cartofi",
+    "title": "Tocăniță de cartofi de post",
+    "category": "Vegetariene și de post",
+    "description": "Cartofi fragezi într-un sos de roșii cu ceapă și boia, simplă și sățioasă. Perfectă cu murături alături.",
+    "prepMinutes": 40,
+    "difficulty": 1,
+    "cost": 1,
+    "servings": 4,
+    "ingredients": [
+      {
+        "name": "cartofi",
+        "qty": 800,
+        "unit": "g"
+      },
+      {
+        "name": "ceapă",
+        "qty": 1,
+        "unit": "bucată"
+      },
+      {
+        "name": "usturoi",
+        "qty": 2,
+        "unit": "cățel"
+      },
+      {
+        "name": "pastă de tomate",
+        "qty": 1,
+        "unit": "lingură"
+      },
+      {
+        "name": "boia dulce",
+        "qty": 1,
+        "unit": "linguriță"
+      },
+      {
+        "name": "dafin",
+        "qty": 1,
+        "unit": "bucată"
+      },
+      {
+        "name": "ulei",
+        "qty": 4,
+        "unit": "lingură"
+      },
+      {
+        "name": "sare",
+        "qty": 1,
+        "unit": "praf"
+      },
+      {
+        "name": "piper",
+        "qty": 1,
+        "unit": "praf"
+      },
+      {
+        "name": "pătrunjel",
+        "qty": 1,
+        "unit": "legătură",
+        "optional": true
+      }
+    ],
+    "steps": [
+      "Curăță cartofii și taie-i cuburi mari.",
+      "Călește ceapa tocată în ulei până se înmoaie.",
+      "Adaugă pasta de tomate și boiaua și amestecă 1 minut.",
+      "Pune cartofii, dafinul și apă cât să-i acopere pe jumătate.",
+      "Fierbe la foc mic, acoperit, 25 de minute, până se înmoaie cartofii și sosul se leagă.",
+      "Adaugă usturoiul pisat, sare, piper și pătrunjel și servește fierbinte."
+    ]
+  },
+  {
+    "key": "mancare-de-praz",
+    "title": "Mâncare de praz cu orez",
+    "category": "Vegetariene și de post",
+    "description": "Mâncare de post dulceagă și catifelată, cu praz fraged și orez. Se gătește ușor și se potrivește foarte bine cu murături.",
+    "prepMinutes": 45,
+    "difficulty": 1,
+    "cost": 1,
+    "servings": 4,
+    "ingredients": [
+      {
+        "name": "praz",
+        "qty": 1,
+        "unit": "kg"
+      },
+      {
+        "name": "orez",
+        "qty": 100,
+        "unit": "g"
+      },
+      {
+        "name": "morcovi",
+        "qty": 1,
+        "unit": "bucată"
+      },
+      {
+        "name": "pastă de tomate",
+        "qty": 1,
+        "unit": "lingură"
+      },
+      {
+        "name": "ulei",
+        "qty": 5,
+        "unit": "lingură"
+      },
+      {
+        "name": "sare",
+        "qty": 1,
+        "unit": "praf"
+      },
+      {
+        "name": "piper",
+        "qty": 1,
+        "unit": "praf"
+      },
+      {
+        "name": "mărar",
+        "qty": 1,
+        "unit": "legătură",
+        "optional": true
+      }
+    ],
+    "steps": [
+      "Spală prazul bine și taie-l rondele de 1 cm.",
+      "Încălzește uleiul și călește prazul cu morcovul ras 5 minute.",
+      "Adaugă pasta de tomate și mai amestecă un minut.",
+      "Toarnă 500 ml de apă fierbinte și adaugă orezul spălat.",
+      "Fierbe la foc mic 25 de minute, până orezul se umflă și prazul se înmoaie.",
+      "Condimentează cu sare și piper și presară mărar tocat."
+    ]
+  },
+  {
+    "key": "mancare-de-mazare-de-post",
+    "title": "Mâncare de mazăre de post",
+    "category": "Vegetariene și de post",
+    "description": "Mazăre verde fragedă cu morcovi și cartofi, în sos ușor de roșii, parfumată cu mărar. Rapidă și plină de gust de casă.",
+    "prepMinutes": 40,
+    "difficulty": 1,
+    "cost": 1,
+    "servings": 4,
+    "ingredients": [
+      {
+        "name": "mazăre",
+        "qty": 600,
+        "unit": "g"
+      },
+      {
+        "name": "morcovi",
+        "qty": 2,
+        "unit": "bucată"
+      },
+      {
+        "name": "cartofi",
+        "qty": 2,
+        "unit": "bucată"
+      },
+      {
+        "name": "ceapă",
+        "qty": 1,
+        "unit": "bucată"
+      },
+      {
+        "name": "pastă de tomate",
+        "qty": 1,
+        "unit": "lingură"
+      },
+      {
+        "name": "ulei",
+        "qty": 4,
+        "unit": "lingură"
+      },
+      {
+        "name": "sare",
+        "qty": 1,
+        "unit": "praf"
+      },
+      {
+        "name": "piper",
+        "qty": 1,
+        "unit": "praf"
+      },
+      {
+        "name": "mărar",
+        "qty": 1,
+        "unit": "legătură"
+      }
+    ],
+    "steps": [
+      "Taie ceapa mărunt, morcovii rondele și cartofii cuburi mici.",
+      "Călește ceapa și morcovii în ulei 5 minute.",
+      "Adaugă pasta de tomate, mazărea și cartofii și amestecă.",
+      "Toarnă 500 ml de apă caldă și fierbe la foc mic 25 de minute.",
+      "Condimentează cu sare și piper, adaugă mărarul tocat și lasă 5 minute să se odihnească."
+    ]
+  },
+  {
+    "key": "sarmale-de-post",
+    "title": "Sarmale de post cu orez și ciuperci",
+    "category": "Vegetariene și de post",
+    "description": "Sarmale în foi de varză murată, umplute cu orez, ciuperci și morcov, fierte încet cu pastă de roșii. Un clasic al meselor de post.",
+    "prepMinutes": 150,
+    "difficulty": 3,
+    "cost": 2,
+    "servings": 6,
+    "ingredients": [
+      {
+        "name": "varză murată",
+        "qty": 1,
+        "unit": "kg"
+      },
+      {
+        "name": "orez",
+        "qty": 200,
+        "unit": "g"
+      },
+      {
+        "name": "ciuperci",
+        "qty": 300,
+        "unit": "g"
+      },
+      {
+        "name": "ceapă",
+        "qty": 2,
+        "unit": "bucată"
+      },
+      {
+        "name": "morcovi",
+        "qty": 1,
+        "unit": "bucată"
+      },
+      {
+        "name": "pastă de tomate",
+        "qty": 2,
+        "unit": "lingură"
+      },
+      {
+        "name": "ulei",
+        "qty": 6,
+        "unit": "lingură"
+      },
+      {
+        "name": "boia dulce",
+        "qty": 1,
+        "unit": "linguriță"
+      },
+      {
+        "name": "dafin",
+        "qty": 2,
+        "unit": "bucată"
+      },
+      {
+        "name": "sare",
+        "qty": 1,
+        "unit": "praf"
+      },
+      {
+        "name": "piper",
+        "qty": 1,
+        "unit": "praf"
+      },
+      {
+        "name": "mărar",
+        "qty": 1,
+        "unit": "legătură",
+        "optional": true
+      }
+    ],
+    "steps": [
+      "Desprinde foile de varză murată, taie cotoarele groase și, dacă sunt prea sărate, înmoaie-le în apă.",
+      "Taie mărunt ceapa, ciupercile și morcovul și călește-le în ulei până scade lichidul.",
+      "Adaugă orezul spălat, pasta de tomate, boiaua, sare și piper și mai amestecă 2 minute.",
+      "Pune câte o lingură de umplutură pe fiecare foaie și rulează strâns.",
+      "Așază într-o oală tocată varză mărunțită, apoi sarmalele, dafinul și apă cât să le acopere.",
+      "Fierbe la foc mic, acoperit, 1 oră și jumătate, până orezul e fiert.",
+      "Servește cu mărar proaspăt."
+    ]
+  },
+  {
+    "key": "ghiveci-de-legume",
+    "title": "Ghiveci de legume",
+    "category": "Vegetariene și de post",
+    "description": "Un amestec colorat de legume de sezon coapte încet în sos de roșii. Se servește cald sau rece.",
+    "prepMinutes": 75,
+    "difficulty": 1,
+    "cost": 1,
+    "servings": 6,
+    "ingredients": [
+      {
+        "name": "cartofi",
+        "qty": 3,
+        "unit": "bucată"
+      },
+      {
+        "name": "morcovi",
+        "qty": 2,
+        "unit": "bucată"
+      },
+      {
+        "name": "dovlecei",
+        "qty": 1,
+        "unit": "bucată"
+      },
+      {
+        "name": "vinete",
+        "qty": 1,
+        "unit": "bucată"
+      },
+      {
+        "name": "ardei gras",
+        "qty": 2,
+        "unit": "bucată"
+      },
+      {
+        "name": "ceapă",
+        "qty": 2,
+        "unit": "bucată"
+      },
+      {
+        "name": "roșii",
+        "qty": 3,
+        "unit": "bucată"
+      },
+      {
+        "name": "mazăre",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "name": "ulei",
+        "qty": 5,
+        "unit": "lingură"
+      },
+      {
+        "name": "sare",
+        "qty": 1,
+        "unit": "praf"
+      },
+      {
+        "name": "piper",
+        "qty": 1,
+        "unit": "praf"
+      },
+      {
+        "name": "pătrunjel",
+        "qty": 1,
+        "unit": "legătură",
+        "optional": true
+      }
+    ],
+    "steps": [
+      "Taie toate legumele în cuburi de aceeași mărime.",
+      "Călește ceapa în ulei 3 minute într-o oală mare.",
+      "Adaugă cartofii și morcovii și mai călește 5 minute.",
+      "Adaugă vinetele, ardeii, dovleceii și mazărea, apoi roșiile tăiate cubulețe.",
+      "Toarnă 200 ml de apă, sare și piper, acoperă și fierbe la foc mic 40 de minute.",
+      "Presară pătrunjel și servește."
+    ]
+  },
+  {
+    "key": "zacusca-de-post",
+    "title": "Zacuscă de vinete și ardei",
+    "category": "Vegetariene și de post",
+    "description": "Zacusca de casă cu vinete coapte, ardei copți și ceapă, gătită încet până devine groasă și aromată. Se păstrează la borcan pentru iarnă.",
+    "prepMinutes": 210,
+    "difficulty": 2,
+    "cost": 2,
+    "servings": 10,
+    "ingredients": [
+      {
+        "name": "vinete",
+        "qty": 2,
+        "unit": "kg"
+      },
+      {
+        "name": "ardei gras",
+        "qty": 1,
+        "unit": "kg"
+      },
+      {
+        "name": "ceapă",
+        "qty": 500,
+        "unit": "g"
+      },
+      {
+        "name": "pastă de tomate",
+        "qty": 300,
+        "unit": "g"
+      },
+      {
+        "name": "ulei",
+        "qty": 200,
+        "unit": "ml"
+      },
+      {
+        "name": "sare",
+        "qty": 2,
+        "unit": "lingură"
+      },
+      {
+        "name": "piper",
+        "qty": 1,
+        "unit": "linguriță"
+      },
+      {
+        "name": "dafin",
+        "qty": 2,
+        "unit": "bucată"
+      }
+    ],
+    "steps": [
+      "Coace vinetele și ardeii pe plită sau în cuptor până se înmoaie, apoi curăță-le de coajă.",
+      "Lasă vinetele la scurs într-o strecurătoare 30 de minute.",
+      "Toacă vinetele și ardeii cu un cuțit sau prin mașina de tocat.",
+      "Călește ceapa tocată în ulei până devine sticloasă.",
+      "Adaugă vinetele și ardeii și fierbe la foc mic, amestecând des, 1 oră.",
+      "Adaugă pasta de tomate, dafinul, sare și piper și mai fierbe 30 de minute, până scade și se îngroașă.",
+      "Pune zacusca fierbinte în borcane sterilizate și închide-le bine."
+    ]
+  },
+  {
+    "key": "chiftele-de-cartofi-de-post",
+    "title": "Chiftele de cartofi de post",
+    "category": "Vegetariene și de post",
+    "description": "Chiftelute crocante pe exterior și pufoase în interior, făcute din cartofi fierți, ceapă și mărar. Se mănâncă bine cu salată de murături.",
+    "prepMinutes": 50,
+    "difficulty": 1,
+    "cost": 1,
+    "servings": 4,
+    "ingredients": [
+      {
+        "name": "cartofi",
+        "qty": 800,
+        "unit": "g"
+      },
+      {
+        "name": "ceapă",
+        "qty": 1,
+        "unit": "bucată"
+      },
+      {
+        "name": "usturoi",
+        "qty": 2,
+        "unit": "cățel"
+      },
+      {
+        "name": "făină",
+        "qty": 4,
+        "unit": "lingură"
+      },
+      {
+        "name": "pesmet",
+        "qty": 4,
+        "unit": "lingură"
+      },
+      {
+        "name": "mărar",
+        "qty": 1,
+        "unit": "legătură"
+      },
+      {
+        "name": "ulei",
+        "qty": 150,
+        "unit": "ml"
+      },
+      {
+        "name": "sare",
+        "qty": 1,
+        "unit": "praf"
+      },
+      {
+        "name": "piper",
+        "qty": 1,
+        "unit": "praf"
+      }
+    ],
+    "steps": [
+      "Fierbe cartofii în coajă, curăță-i și pasează-i, apoi lasă-i să se răcească.",
+      "Amestecă piureul cu ceapa rasă, usturoiul pisat, mărarul tocat, sare și piper.",
+      "Adaugă făina și frământă până obții un aluat modelabil.",
+      "Formează chifteluțe aplatizate și trece-le prin pesmet.",
+      "Încinge uleiul într-o tigaie și prăjește chiftelele 3 minute pe fiecare parte, până se rumenesc.",
+      "Scurge-le pe un șervet de hârtie și servește calde."
+    ]
+  },
+  {
+    "key": "ardei-umpluti-de-post",
+    "title": "Ardei umpluți cu orez și legume",
+    "category": "Vegetariene și de post",
+    "description": "Ardei grași umpluți cu orez, morcov și ceapă, fierți în sos de roșii. O masă de post sățioasă.",
+    "prepMinutes": 90,
+    "difficulty": 2,
+    "cost": 1,
+    "servings": 4,
+    "ingredients": [
+      {
+        "name": "ardei gras",
+        "qty": 8,
+        "unit": "bucată"
+      },
+      {
+        "name": "orez",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "name": "ceapă",
+        "qty": 2,
+        "unit": "bucată"
+      },
+      {
+        "name": "morcovi",
+        "qty": 1,
+        "unit": "bucată"
+      },
+      {
+        "name": "pastă de tomate",
+        "qty": 2,
+        "unit": "lingură"
+      },
+      {
+        "name": "ulei",
+        "qty": 5,
+        "unit": "lingură"
+      },
+      {
+        "name": "pătrunjel",
+        "qty": 1,
+        "unit": "legătură"
+      },
+      {
+        "name": "sare",
+        "qty": 1,
+        "unit": "praf"
+      },
+      {
+        "name": "piper",
+        "qty": 1,
+        "unit": "praf"
+      }
+    ],
+    "steps": [
+      "Taie capacele ardeilor, scoate semințele și spală-i.",
+      "Călește ceapa și morcovul ras în ulei 5 minute.",
+      "Adaugă orezul spălat, o lingură de pastă de tomate, pătrunjelul tocat, sare și piper și amestecă.",
+      "Umple ardeii pe trei sferturi cu amestecul și acoperă cu capacele.",
+      "Așază ardeii în oală, toarnă 500 ml de apă amestecată cu restul de pastă de tomate și sare.",
+      "Fierbe acoperit la foc mic 50 de minute, până orezul e fiert."
+    ]
+  },
+  {
+    "key": "varza-calita-de-post",
+    "title": "Varză călită de post",
+    "category": "Vegetariene și de post",
+    "description": "Varză albă fragedă călită în ulei cu ceapă și boia, gata repede și bună cu mămăligă sau cartofi. Se potrivește perfect în zilele de post.",
+    "prepMinutes": 40,
+    "difficulty": 1,
+    "cost": 1,
+    "servings": 4,
+    "ingredients": [
+      {
+        "name": "varză",
+        "qty": 1,
+        "unit": "kg"
+      },
+      {
+        "name": "ceapă",
+        "qty": 1,
+        "unit": "bucată"
+      },
+      {
+        "name": "pastă de tomate",
+        "qty": 1,
+        "unit": "lingură"
+      },
+      {
+        "name": "boia dulce",
+        "qty": 1,
+        "unit": "linguriță"
+      },
+      {
+        "name": "ulei",
+        "qty": 4,
+        "unit": "lingură"
+      },
+      {
+        "name": "cimbru",
+        "qty": 1,
+        "unit": "linguriță"
+      },
+      {
+        "name": "sare",
+        "qty": 1,
+        "unit": "praf"
+      },
+      {
+        "name": "piper",
+        "qty": 1,
+        "unit": "praf"
+      }
+    ],
+    "steps": [
+      "Taie varza fideluță și ceapa mărunt.",
+      "Încinge uleiul într-o oală și călește ceapa 3 minute.",
+      "Adaugă varza și călește-o 10 minute, amestecând des.",
+      "Adaugă pasta de tomate, boiaua, cimbrul, sare și piper.",
+      "Toarnă 100 ml de apă și fierbe acoperit la foc mic 20 de minute, până se înmoaie varza."
+    ]
+  },
+  {
+    "key": "tocanita-de-ciuperci",
+    "title": "Tocăniță de ciuperci",
+    "category": "Vegetariene și de post",
+    "description": "Ciuperci aurii într-un sos aromat de roșii, usturoi și cimbru. Se servește cu mămăligă.",
+    "prepMinutes": 30,
+    "difficulty": 1,
+    "cost": 1,
+    "servings": 4,
+    "ingredients": [
+      {
+        "name": "ciuperci",
+        "qty": 700,
+        "unit": "g"
+      },
+      {
+        "name": "ceapă",
+        "qty": 1,
+        "unit": "bucată"
+      },
+      {
+        "name": "usturoi",
+        "qty": 3,
+        "unit": "cățel"
+      },
+      {
+        "name": "pastă de tomate",
+        "qty": 1,
+        "unit": "lingură"
+      },
+      {
+        "name": "boia dulce",
+        "qty": 1,
+        "unit": "linguriță"
+      },
+      {
+        "name": "cimbru",
+        "qty": 1,
+        "unit": "linguriță"
+      },
+      {
+        "name": "ulei",
+        "qty": 4,
+        "unit": "lingură"
+      },
+      {
+        "name": "sare",
+        "qty": 1,
+        "unit": "praf"
+      },
+      {
+        "name": "piper",
+        "qty": 1,
+        "unit": "praf"
+      },
+      {
+        "name": "pătrunjel",
+        "qty": 1,
+        "unit": "legătură",
+        "optional": true
+      }
+    ],
+    "steps": [
+      "Curăță ciupercile și taie-le felii groase.",
+      "Călește ceapa tocată în ulei 3 minute.",
+      "Adaugă ciupercile și gătește-le la foc mare până scade lichidul.",
+      "Adaugă pasta de tomate, boiaua, cimbrul, sare și piper și toarnă 100 ml de apă.",
+      "Fierbe 10 minute, adaugă usturoiul pisat și pătrunjelul și mai lasă 2 minute."
+    ]
+  },
+  {
+    "key": "curry-de-naut",
+    "title": "Curry de năut cu lapte de cocos",
+    "category": "Vegetariene și de post",
+    "description": "Curry cremos de năut cu roșii, ghimbir și lapte de cocos, gata în jumătate de oră. Se servește cu orez.",
+    "prepMinutes": 30,
+    "difficulty": 1,
+    "cost": 2,
+    "servings": 4,
+    "ingredients": [
+      {
+        "name": "năut",
+        "qty": 500,
+        "unit": "g"
+      },
+      {
+        "name": "lapte de cocos",
+        "qty": 400,
+        "unit": "ml"
+      },
+      {
+        "name": "ceapă",
+        "qty": 1,
+        "unit": "bucată"
+      },
+      {
+        "name": "usturoi",
+        "qty": 3,
+        "unit": "cățel"
+      },
+      {
+        "name": "ghimbir",
+        "qty": 1,
+        "unit": "lingură"
+      },
+      {
+        "name": "curry",
+        "qty": 2,
+        "unit": "linguriță"
+      },
+      {
+        "name": "roșii din conservă",
+        "qty": 400,
+        "unit": "g"
+      },
+      {
+        "name": "ulei",
+        "qty": 2,
+        "unit": "lingură"
+      },
+      {
+        "name": "sare",
+        "qty": 1,
+        "unit": "praf"
+      },
+      {
+        "name": "coriandru",
+        "qty": 1,
+        "unit": "legătură",
+        "optional": true
+      }
+    ],
+    "steps": [
+      "Scurge și clătește năutul din conservă.",
+      "Călește ceapa tocată în ulei 3 minute, apoi adaugă usturoiul și ghimbirul ras.",
+      "Adaugă curry și amestecă 30 de secunde.",
+      "Toarnă roșiile din conservă și laptele de cocos și adaugă năutul.",
+      "Fierbe la foc mic 15 minute, până sosul se îngroașă.",
+      "Potrivește de sare și presară coriandru tocat."
+    ]
+  },
+  {
+    "key": "mancare-de-linte",
+    "title": "Mâncare de linte cu legume",
+    "category": "Vegetariene și de post",
+    "description": "Linte roșie care se fierbe repede, cu morcov, ceapă și usturoi, o mâncare simplă, caldă și hrănitoare.",
+    "prepMinutes": 30,
+    "difficulty": 1,
+    "cost": 1,
+    "servings": 4,
+    "ingredients": [
+      {
+        "name": "linte roșie",
+        "qty": 300,
+        "unit": "g"
+      },
+      {
+        "name": "ceapă",
+        "qty": 1,
+        "unit": "bucată"
+      },
+      {
+        "name": "morcovi",
+        "qty": 1,
+        "unit": "bucată"
+      },
+      {
+        "name": "usturoi",
+        "qty": 3,
+        "unit": "cățel"
+      },
+      {
+        "name": "pastă de tomate",
+        "qty": 1,
+        "unit": "lingură"
+      },
+      {
+        "name": "chimion",
+        "qty": 1,
+        "unit": "linguriță"
+      },
+      {
+        "name": "ulei",
+        "qty": 3,
+        "unit": "lingură"
+      },
+      {
+        "name": "suc de lămâie",
+        "qty": 2,
+        "unit": "lingură"
+      },
+      {
+        "name": "sare",
+        "qty": 1,
+        "unit": "praf"
+      },
+      {
+        "name": "piper",
+        "qty": 1,
+        "unit": "praf"
+      }
+    ],
+    "steps": [
+      "Spală lintea sub jet de apă rece.",
+      "Călește ceapa și morcovul ras mărunt în ulei 4 minute.",
+      "Adaugă usturoiul, pasta de tomate și chimionul și amestecă un minut.",
+      "Adaugă lintea și 800 ml de apă și fierbe la foc mic 20 de minute, până se destramă.",
+      "Condimentează cu sare, piper și suc de lămâie și servește."
+    ]
+  },
+  {
+    "key": "cartofi-taranesti",
+    "title": "Cartofi țărănești la cuptor",
+    "category": "Vegetariene și de post",
+    "description": "Cartofi aurii la cuptor, cu ceapă și boia, crocanți pe margini și moi la mijloc. O garnitură sau o masă de post.",
+    "prepMinutes": 55,
+    "difficulty": 1,
+    "cost": 1,
+    "servings": 4,
+    "ingredients": [
+      {
+        "name": "cartofi",
+        "qty": 1,
+        "unit": "kg"
+      },
+      {
+        "name": "ceapă",
+        "qty": 2,
+        "unit": "bucată"
+      },
+      {
+        "name": "usturoi",
+        "qty": 4,
+        "unit": "cățel"
+      },
+      {
+        "name": "boia dulce",
+        "qty": 1,
+        "unit": "lingură"
+      },
+      {
+        "name": "ulei",
+        "qty": 5,
+        "unit": "lingură"
+      },
+      {
+        "name": "cimbru",
+        "qty": 1,
+        "unit": "linguriță"
+      },
+      {
+        "name": "sare",
+        "qty": 1,
+        "unit": "praf"
+      },
+      {
+        "name": "piper",
+        "qty": 1,
+        "unit": "praf"
+      }
+    ],
+    "steps": [
+      "Încinge cuptorul la 200 de grade.",
+      "Curăță cartofii și taie-i felii groase, iar ceapa felii.",
+      "Amestecă cartofii cu ceapa, usturoiul zdrobit, boiaua, cimbrul, uleiul, sare și piper.",
+      "Întinde pe o tavă și coace 45 de minute.",
+      "Întoarce cartofii la jumătatea timpului pentru o rumenire uniformă."
+    ]
+  },
+  {
+    "key": "spanac-cu-orez",
+    "title": "Spanac cu orez de post",
+    "category": "Vegetariene și de post",
+    "description": "Spanac fraged gătit cu orez, ceapă și usturoi. Mâncare ușoară și rapidă.",
+    "prepMinutes": 30,
+    "difficulty": 1,
+    "cost": 1,
+    "servings": 4,
+    "ingredients": [
+      {
+        "name": "spanac",
+        "qty": 600,
+        "unit": "g"
+      },
+      {
+        "name": "orez",
+        "qty": 120,
+        "unit": "g"
+      },
+      {
+        "name": "ceapă",
+        "qty": 1,
+        "unit": "bucată"
+      },
+      {
+        "name": "usturoi",
+        "qty": 2,
+        "unit": "cățel"
+      },
+      {
+        "name": "ulei",
+        "qty": 4,
+        "unit": "lingură"
+      },
+      {
+        "name": "sare",
+        "qty": 1,
+        "unit": "praf"
+      },
+      {
+        "name": "piper",
+        "qty": 1,
+        "unit": "praf"
+      },
+      {
+        "name": "suc de lămâie",
+        "qty": 1,
+        "unit": "lingură",
+        "optional": true
+      }
+    ],
+    "steps": [
+      "Spală spanacul și toacă-l grosier.",
+      "Călește ceapa tocată în ulei până se înmoaie.",
+      "Adaugă orezul spălat și mai amestecă 1 minut.",
+      "Adaugă spanacul, usturoiul tocat și 400 ml de apă fierbinte.",
+      "Fierbe acoperit la foc mic 15 minute, până orezul e fiert.",
+      "Condimentează cu sare, piper și, dacă dorești, suc de lămâie."
+    ]
+  },
+  {
+    "key": "dovlecei-pane",
+    "title": "Dovlecei pane",
+    "category": "Vegetariene și de post",
+    "description": "Rondele de dovlecel în crustă crocantă de pesmet, prăjite aurii. Foarte bune cu sos de usturoi cu iaurt.",
+    "prepMinutes": 25,
+    "difficulty": 1,
+    "cost": 1,
+    "servings": 4,
+    "ingredients": [
+      {
+        "name": "dovlecei",
+        "qty": 2,
+        "unit": "bucată"
+      },
+      {
+        "name": "ouă",
+        "qty": 2,
+        "unit": "bucată"
+      },
+      {
+        "name": "făină",
+        "qty": 5,
+        "unit": "lingură"
+      },
+      {
+        "name": "pesmet",
+        "qty": 8,
+        "unit": "lingură"
+      },
+      {
+        "name": "ulei",
+        "qty": 150,
+        "unit": "ml"
+      },
+      {
+        "name": "sare",
+        "qty": 1,
+        "unit": "praf"
+      },
+      {
+        "name": "piper",
+        "qty": 1,
+        "unit": "praf"
+      }
+    ],
+    "steps": [
+      "Taie dovleceii rondele de 1 cm și presară-i cu sare.",
+      "Pregătește trei farfurii cu făină, ouă bătute cu piper și pesmet.",
+      "Treci fiecare rondea prin făină, ouă și pesmet.",
+      "Încinge uleiul într-o tigaie adâncă.",
+      "Prăjește rondelele 2 minute pe fiecare parte, până se rumenesc.",
+      "Scurge pe șervete de hârtie și servește imediat."
+    ]
+  },
+  {
+    "key": "ciuperci-umplute-cu-branza",
+    "title": "Ciuperci umplute cu brânză",
+    "category": "Vegetariene și de post",
+    "description": "Ciuperci champignon coapte, umplute cu brânză, usturoi și pătrunjel. Aperitiv sau masă ușoară.",
+    "prepMinutes": 30,
+    "difficulty": 1,
+    "cost": 2,
+    "servings": 4,
+    "ingredients": [
+      {
+        "name": "ciuperci champignon",
+        "qty": 500,
+        "unit": "g"
+      },
+      {
+        "name": "cremă de brânză",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "name": "cașcaval",
+        "qty": 80,
+        "unit": "g"
+      },
+      {
+        "name": "usturoi",
+        "qty": 2,
+        "unit": "cățel"
+      },
+      {
+        "name": "pătrunjel",
+        "qty": 1,
+        "unit": "legătură"
+      },
+      {
+        "name": "ulei",
+        "qty": 1,
+        "unit": "lingură"
+      },
+      {
+        "name": "sare",
+        "qty": 1,
+        "unit": "praf"
+      },
+      {
+        "name": "piper",
+        "qty": 1,
+        "unit": "praf"
+      }
+    ],
+    "steps": [
+      "Încinge cuptorul la 200 de grade.",
+      "Curăță ciupercile și scoate picioarele, pe care le toci mărunt.",
+      "Amestecă picioarele tocate cu crema de brânză, usturoiul pisat, pătrunjelul, sare și piper.",
+      "Unge ciupercile cu ulei și umple-le cu amestecul.",
+      "Presară cașcaval ras deasupra.",
+      "Coace 15 minute, până cașcavalul se topește și se rumenește."
+    ]
+  },
+  {
+    "key": "placinta-de-spanac",
+    "title": "Plăcintă cu spanac și brânză",
+    "category": "Vegetariene și de post",
+    "description": "Plăcintă cu foi subțiri crocante și umplutură de spanac cu brânză sărată. Se mănâncă caldă sau rece.",
+    "prepMinutes": 65,
+    "difficulty": 2,
+    "cost": 2,
+    "servings": 8,
+    "ingredients": [
+      {
+        "name": "foi de plăcintă",
+        "qty": 500,
+        "unit": "g"
+      },
+      {
+        "name": "spanac",
+        "qty": 600,
+        "unit": "g"
+      },
+      {
+        "name": "telemea",
+        "qty": 250,
+        "unit": "g"
+      },
+      {
+        "name": "ouă",
+        "qty": 2,
+        "unit": "bucată"
+      },
+      {
+        "name": "ceapă verde",
+        "qty": 1,
+        "unit": "legătură"
+      },
+      {
+        "name": "ulei",
+        "qty": 100,
+        "unit": "ml"
+      },
+      {
+        "name": "sare",
+        "qty": 1,
+        "unit": "praf"
+      },
+      {
+        "name": "piper",
+        "qty": 1,
+        "unit": "praf"
+      }
+    ],
+    "steps": [
+      "Încinge cuptorul la 190 de grade.",
+      "Spală spanacul, taie-l mărunt și stoarce-l bine de apă.",
+      "Amestecă spanacul cu telemeaua mărunțită, ouăle, ceapa verde tocată, sare și piper.",
+      "Unge o tavă cu ulei și așază 3 foi, ungând fiecare cu ulei.",
+      "Pune umplutura, acoperă cu restul foilor unse cu ulei și taie plăcinta în pătrate.",
+      "Coace 35 de minute, până se rumenește frumos."
+    ]
+  },
+  {
+    "key": "omleta-cu-spanac",
+    "title": "Omletă cu spanac și cașcaval",
+    "category": "Vegetariene și de post",
+    "description": "Omletă pufoasă cu spanac fraged și cașcaval topit, gata în 15 minute.",
+    "prepMinutes": 15,
+    "difficulty": 1,
+    "cost": 1,
+    "servings": 2,
+    "ingredients": [
+      {
+        "name": "ouă",
+        "qty": 4,
+        "unit": "bucată"
+      },
+      {
+        "name": "spanac",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "name": "cașcaval",
+        "qty": 60,
+        "unit": "g"
+      },
+      {
+        "name": "usturoi",
+        "qty": 1,
+        "unit": "cățel"
+      },
+      {
+        "name": "ulei",
+        "qty": 1,
+        "unit": "lingură"
+      },
+      {
+        "name": "sare",
+        "qty": 1,
+        "unit": "praf"
+      },
+      {
+        "name": "piper",
+        "qty": 1,
+        "unit": "praf"
+      }
+    ],
+    "steps": [
+      "Bate ouăle cu sare și piper.",
+      "Încălzește uleiul într-o tigaie și călește spanacul cu usturoiul tocat 2 minute.",
+      "Toarnă ouăle peste spanac și gătește la foc mic 3 minute.",
+      "Presară cașcavalul ras pe o jumătate de omletă.",
+      "Îndoaie omleta și mai lasă un minut, apoi servește."
+    ]
+  }
+]
