@@ -65,7 +65,7 @@ import { IngredientPicker } from '../../shared/ingredient-picker';
           @if (h.weeklyRecipe; as w) {
             <div class="weekly" data-test="home-weekly">
               <div class="label"><mat-icon>workspace_premium</mat-icon> Rețeta săptămânii</div>
-              @if (h.weeklyRecipeChallenge) { <p class="muted small">Câștigătoarea provocării „{{ h.weeklyRecipeChallenge }}”</p> }
+              @if (h.weeklyRecipeChallenge && !auth.simpleMode()) { <p class="muted small">Câștigătoarea provocării „{{ h.weeklyRecipeChallenge }}”</p> }
               <app-recipe-card [recipe]="w" badge="Rețeta săptămânii" />
             </div>
           }

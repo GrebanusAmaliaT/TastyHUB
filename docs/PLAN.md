@@ -23,14 +23,21 @@ tastyhub/
 ```
 
 ## Etape
-- [ ] **Etapa 0** – schelet: soluție Clean Architecture, Angular, Docker Compose, Nginx, Swagger, CI, scripts/dev.sh
-- [ ] **Etapa 1** – model de date (22 tabele) + migrări + seed (dicționar ≥300, rețete ≥150, conturi demo, activitate)
-- [ ] **Etapa 2** – auth (Identity + JWT, GDPR, reset parolă, lockout), detalii rețetă, publicare în 4 pași + poză
-- [ ] **Etapa 3** – „Ce pot găti?” + filtre/sortare + cămară (inclusiv temporară) + mod de gătit + porții → S1
-- [ ] **Etapa 4** – „Am gătit-o”, evaluări, GamificationService, profil, notificări, Mod simplu → S2, S3
-- [ ] **Etapa 5** – provocări + Panou Influencer + „Rețeta săptămânii” + cereri Influencer → S4
-- [ ] **Etapa 6** – raportări + Panou Administrator, colecții, listă de cumpărături, polish responsive
-- [ ] **Etapa 7** – teste (≥70% pe potrivire și gamificare), Selenium S1–S4, README
+- [x] **Etapa 0** – schelet: soluție Clean Architecture, Angular, Docker Compose, Nginx, Swagger, CI, scripts/dev.sh
+- [x] **Etapa 1** – model de date (22 tabele) + migrări + seed (dicționar ≥300, rețete ≥150, conturi demo, activitate)
+- [x] **Etapa 2** – auth (Identity + JWT, GDPR, reset parolă, lockout), detalii rețetă, publicare în 4 pași + poză
+- [x] **Etapa 3** – „Ce pot găti?” + filtre/sortare + cămară (inclusiv temporară) + mod de gătit + porții → S1
+- [x] **Etapa 4** – „Am gătit-o”, evaluări, GamificationService, profil, notificări, Mod simplu → S2, S3
+- [x] **Etapa 5** – provocări + Panou Influencer + „Rețeta săptămânii” + cereri Influencer → S4
+- [x] **Etapa 6** – raportări + Panou Administrator, colecții, listă de cumpărături, polish responsive
+- [x] **Etapa 7** – teste (≥70% pe potrivire și gamificare), Selenium S1–S4, README
+
+## Rămas / limitări cunoscute
+- [ ] Varianta Docker (`docker compose up --build`) și workflow-ul CI nu au putut fi rulate local (Docker indisponibil pe mașina de dezvoltare); fișierele sunt scrise după aceleași setări ca rularea locală verificată.
+- [ ] Rețetele din seed nu au fotografii (vezi D25); se pot adăuga din formularul de editare.
 
 ## Jurnal
 - 2026-12-09: documente citite; .NET 10.0.405 instalat local; PostgreSQL 18.7 portabil cu unaccent + pg_trgm OK.
+- 2026-12-09: Etapele 0–1: soluția Clean Architecture, 22 de tabele, migrări, seed (352 ingrediente, 178 rețete, conturi demo, activitate simulată). Commit `70b644a`.
+- 2026-12-09: Etapele 2–6: client Angular (13 ecrane, mobile-first), scripturi locale, Docker Compose, CI, teste Selenium S1–S4 + Mod simplu. Commit `c707722`.
+- 2026-12-09: Etapa 7: 143 teste unitare (MatchingService 100%, GamificationService 100%, reguli de domeniu 98–100%), 19 teste de integrare pe PostgreSQL (inclusiv performanța: căutare < 2 s pe 1000 de rețete), 25 de teste UI (S1 pe 360px, S2–S4, Mod simplu, 15 ecrane fără scroll orizontal la 360px). README cu scriptul demo.
