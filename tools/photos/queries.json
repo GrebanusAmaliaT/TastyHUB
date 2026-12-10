@@ -1,0 +1,750 @@
+{
+ "oua-umplute": [
+  "deviled eggs",
+  "oua umplute"
+ ],
+ "tartine-cu-zacusca": [
+  "zacusca bread",
+  "zacuscă"
+ ],
+ "salata-de-icre": [
+  "salata de icre",
+  "taramosalata"
+ ],
+ "pateu-de-ficat-de-pui": [
+  "chicken liver pate",
+  "liver pâté bread"
+ ],
+ "mujdei-de-usturoi": [
+  "mujdei",
+  "garlic sauce bowl"
+ ],
+ "hummus": [
+  "hummus plate",
+  "hummus"
+ ],
+ "bruschete-cu-rosii": [
+  "bruschetta tomato",
+  "bruschetta"
+ ],
+ "rulouri-de-sunca-cu-crema-de-branza": [
+  "ham rolls cream cheese",
+  "ham roll-ups"
+ ],
+ "branzoaice": [
+  "brânzoaice",
+  "poale-n brau",
+  "cheese pastry romanian"
+ ],
+ "placinta-cu-branza-in-foi": [
+  "placinta cu branza",
+  "banitsa",
+  "cheese pie phyllo"
+ ],
+ "pizza-de-casa": [
+  "homemade pizza",
+  "pizza margherita"
+ ],
+ "sandvisuri-calde": [
+  "ham and cheese toasted sandwich",
+  "croque monsieur"
+ ],
+ "guacamole": [
+  "guacamole bowl",
+  "guacamole"
+ ],
+ "paine-de-casa": [
+  "homemade bread loaf",
+  "bread loaf"
+ ],
+ "piept-de-pui-la-tigaie": [
+  "pan fried chicken breast",
+  "grilled chicken breast"
+ ],
+ "snitel-de-pui": [
+  "chicken schnitzel",
+  "schnitzel"
+ ],
+ "tocanita-rapida-de-pui": [
+  "chicken stew",
+  "tocana de pui"
+ ],
+ "ficatei-cu-ceapa": [
+  "chicken livers onions",
+  "fried chicken liver"
+ ],
+ "pui-cu-sos-de-smantana-si-ciuperci": [
+  "chicken mushroom cream sauce",
+  "chicken mushrooms"
+ ],
+ "chiftele-la-tigaie": [
+  "chiftele",
+  "fried meatballs"
+ ],
+ "burger-de-casa": [
+  "hamburger",
+  "cheeseburger"
+ ],
+ "quesadilla-cu-pui": [
+  "chicken quesadilla",
+  "quesadilla"
+ ],
+ "wrap-cu-pui": [
+  "chicken wrap",
+  "wrap sandwich"
+ ],
+ "cotlet-de-porc-la-gratar": [
+  "grilled pork chop",
+  "pork chop"
+ ],
+ "pui-teriyaki": [
+  "chicken teriyaki",
+  "teriyaki chicken"
+ ],
+ "tigaie-greceasca": [
+  "chicken souvlaki",
+  "greek chicken"
+ ],
+ "muschi-de-porc-cu-sos-de-mustar": [
+  "pork tenderloin mustard sauce",
+  "pork tenderloin"
+ ],
+ "carnati-la-tigaie-cu-ceapa-si-ardei": [
+  "sausages peppers onions",
+  "fried sausages"
+ ],
+ "pui-cu-lamaie-si-usturoi": [
+  "lemon garlic chicken",
+  "roast chicken lemon"
+ ],
+ "papricas-de-pui": [
+  "chicken paprikash",
+  "paprikás csirke"
+ ],
+ "ostropel-de-pui": [
+  "ostropel",
+  "chicken tomato sauce stew"
+ ],
+ "ciulama-de-pui": [
+  "ciulama",
+  "chicken in white sauce"
+ ],
+ "sarmale-in-foi-de-varza": [
+  "Romanian sarmale",
+  "sarmale"
+ ],
+ "mici-la-gratar": [
+  "mititei",
+  "mici romanian",
+  "cevapi"
+ ],
+ "tochitura-moldoveneasca": [
+  "tochitura",
+  "tochitură"
+ ],
+ "friptura-de-porc-la-cuptor": [
+  "roast pork",
+  "pork roast"
+ ],
+ "mancare-de-mazare-cu-pui": [
+  "mancare de mazare",
+  "pea stew chicken"
+ ],
+ "tocana-de-vita": [
+  "beef stew",
+  "tocana"
+ ],
+ "musaca-de-cartofi": [
+  "potato moussaka",
+  "moussaka"
+ ],
+ "ardei-umpluti": [
+  "ardei umpluti",
+  "stuffed peppers"
+ ],
+ "varza-calita-cu-carnati": [
+  "sauerkraut sausages",
+  "cabbage sausage"
+ ],
+ "drob-de-miel": [
+  "drob de miel",
+  "drob"
+ ],
+ "pulpe-de-pui-la-cuptor-cu-cartofi": [
+  "roasted chicken legs potatoes",
+  "chicken thighs potatoes"
+ ],
+ "chiftele-marinate": [
+  "chiftele marinate",
+  "meatballs tomato sauce"
+ ],
+ "stufat-de-miel": [
+  "stufat de miel",
+  "lamb stew"
+ ],
+ "iahnie-de-fasole-cu-carnati": [
+  "fasole cu carnati",
+  "beans with sausage"
+ ],
+ "gulas-de-vita": [
+  "goulash",
+  "gulyás"
+ ],
+ "ciolan-cu-varza": [
+  "ciolan cu varza",
+  "pork knuckle sauerkraut"
+ ],
+ "musaca-de-vinete-ioana": [
+  "moussaka eggplant",
+  "moussaka"
+ ],
+ "placinta-cu-dovleac-ioana": [
+  "placinta cu dovleac",
+  "pumpkin strudel",
+  "pumpkin pie"
+ ],
+ "langosi-cu-branza": [
+  "langos",
+  "lángos"
+ ],
+ "placinta-cu-varza-aluat-dospit": [
+  "cabbage pirog",
+  "pirozhki cabbage",
+  "cabbage pie slice"
+ ],
+ "perisoare-la-cuptor-sos-rosii": [
+  "meatballs tomato sauce baked",
+  "meatballs tomato sauce"
+ ],
+ "salata-de-fasole-rosie-ceapa-rosie": [
+  "kidney bean salad",
+  "bean salad corn"
+ ],
+ "tacos-cu-carne-tocata": [
+  "beef tacos",
+  "tacos"
+ ],
+ "papanasi-cu-smantana": [
+  "papanasi",
+  "papanași"
+ ],
+ "clatite-cu-gem": [
+  "crêpes",
+  "pancakes rolled jam",
+  "naleśniki",
+  "blini jam"
+ ],
+ "placinta-cu-mere": [
+  "apple pie",
+  "placinta cu mere"
+ ],
+ "prajitura-de-post-cu-mere": [
+  "apple cake",
+  "apple sheet cake"
+ ],
+ "cozonac": [
+  "cozonac",
+  "walnut sweet bread"
+ ],
+ "chec-marmorat": [
+  "marble cake",
+  "chec"
+ ],
+ "salam-de-biscuiti": [
+  "salam de biscuiti",
+  "chocolate salami"
+ ],
+ "gogosi": [
+  "gogosi",
+  "doughnuts sugar",
+  "krapfen"
+ ],
+ "tiramisu": [
+  "tiramisu"
+ ],
+ "cheesecake-la-rece": [
+  "cheesecake berries",
+  "cheesecake"
+ ],
+ "briose-cu-ciocolata": [
+  "chocolate muffins",
+  "chocolate muffin"
+ ],
+ "negresa": [
+  "brownies chocolate squares",
+  "chocolate brownies plate",
+  "brownie"
+ ],
+ "lapte-de-pasare": [
+  "floating island dessert",
+  "île flottante",
+  "lapte de pasare"
+ ],
+ "budinca-de-gris-cu-lapte": [
+  "semolina pudding",
+  "griesbrei"
+ ],
+ "orez-cu-lapte": [
+  "rice pudding cinnamon",
+  "rice pudding"
+ ],
+ "prajitura-cu-branza-dulce": [
+  "käsekuchen stück",
+  "quarkkuchen",
+  "baked cheesecake slice",
+  "cheese cake piece"
+ ],
+ "tarta-cu-fructe": [
+  "fruit tart",
+  "fruit tart custard"
+ ],
+ "mousse-de-ciocolata": [
+  "chocolate mousse glass",
+  "mousse au chocolat",
+  "chocolate mousse cup"
+ ],
+ "cornulete-cu-rahat": [
+  "cornulete",
+  "kifli cookies",
+  "rugelach"
+ ],
+ "pandispan-cu-fructe": [
+  "sponge cake fruit",
+  "fruit sponge cake"
+ ],
+ "biscuiti-de-post-cu-ovaz": [
+  "oatmeal cookies",
+  "oat cookies"
+ ],
+ "mere-coapte-cu-nuca": [
+  "baked apples",
+  "baked apple walnut"
+ ],
+ "omleta-cu-branza": [
+  "cheese omelette",
+  "omelette"
+ ],
+ "ochiuri-romanesti": [
+  "fried eggs",
+  "sunny side up eggs"
+ ],
+ "mamaliga-cu-branza-si-smantana": [
+  "mamaliga branza smantana",
+  "mămăligă",
+  "polenta cheese sour cream"
+ ],
+ "oua-cu-jumari": [
+  "eggs bacon breakfast",
+  "scrambled eggs bacon",
+  "english breakfast eggs bacon"
+ ],
+ "sandvis-cu-sunca-si-cascaval": [
+  "ham cheese sandwich",
+  "ham sandwich"
+ ],
+ "terci-de-ovaz-cu-banane": [
+  "oatmeal banana",
+  "porridge banana"
+ ],
+ "shakshuka": [
+  "shakshuka"
+ ],
+ "salata-de-vinete-pe-paine": [
+  "salata de vinete",
+  "eggplant spread bread",
+  "baba ghanoush"
+ ],
+ "pancakes-cu-sirop-de-artar": [
+  "pancakes maple syrup",
+  "pancakes"
+ ],
+ "papara-cu-branza": [
+  "scrambled eggs bread",
+  "papara"
+ ],
+ "oua-cu-rosii-si-telemea": [
+  "eggs tomatoes feta",
+  "menemen"
+ ],
+ "budinca-de-chia-cu-lapte": [
+  "chia pudding",
+  "chia seed pudding"
+ ],
+ "branza-de-vaci-cu-smantana-si-ceapa-verde": [
+  "cottage cheese bowl",
+  "tvorog",
+  "quark with chives"
+ ],
+ "oua-fierte-moi-cu-paine-prajita": [
+  "soft boiled egg toast soldiers",
+  "soft boiled egg"
+ ],
+ "toast-francez": [
+  "french toast"
+ ],
+ "spaghete-carbonara": [
+  "spaghetti carbonara",
+  "carbonara"
+ ],
+ "paste-bolognese": [
+  "spaghetti bolognese",
+  "bolognese"
+ ],
+ "paste-cu-ton": [
+  "pasta tuna",
+  "tuna pasta"
+ ],
+ "paste-cu-pui-si-smantana": [
+  "chicken pasta cream",
+  "chicken alfredo"
+ ],
+ "macaroane-cu-branza-la-cuptor": [
+  "baked macaroni and cheese",
+  "macaroni and cheese"
+ ],
+ "lasagna": [
+  "lasagna",
+  "lasagne"
+ ],
+ "penne-arrabbiata": [
+  "penne arrabbiata",
+  "penne all'arrabbiata"
+ ],
+ "paste-cu-pesto": [
+  "pasta pesto",
+  "pesto genovese pasta"
+ ],
+ "risotto-cu-ciuperci": [
+  "mushroom risotto",
+  "risotto funghi"
+ ],
+ "pilaf-de-pui": [
+  "chicken pilaf",
+  "pilaf"
+ ],
+ "orez-cu-legume": [
+  "rice with vegetables",
+  "vegetable rice"
+ ],
+ "taitei-cu-branza-si-smantana": [
+  "noodles cottage cheese",
+  "túrós csusza",
+  "tagliatelle cheese"
+ ],
+ "bulgur-tabbouleh": [
+  "tabbouleh",
+  "tabbouleh bulgur"
+ ],
+ "cuscus-cu-legume": [
+  "couscous vegetables",
+  "couscous"
+ ],
+ "paste-aglio-e-olio": [
+  "spaghetti aglio olio",
+  "aglio e olio"
+ ],
+ "paste-primavera": [
+  "pasta primavera",
+  "pasta vegetables"
+ ],
+ "orez-prajit-cu-ou": [
+  "egg fried rice plate",
+  "chinese fried rice",
+  "nasi goreng plate"
+ ],
+ "budinca-de-taitei-sarata": [
+  "noodle casserole",
+  "noodle kugel",
+  "pasta bake"
+ ],
+ "paste-cu-sos-de-rosii-si-branza": [
+  "pasta tomato mozzarella",
+  "pasta caprese"
+ ],
+ "paste-carbonara-cu-ciuperci": [
+  "mushroom pasta cream",
+  "pasta mushrooms"
+ ],
+ "orez-cu-lapte-sarat-cu-spanac": [
+  "spinach rice",
+  "spanakorizo"
+ ],
+ "tagliatelle-cu-somon": [
+  "salmon pasta cream",
+  "tagliatelle salmon"
+ ],
+ "saramura-de-crap": [
+  "saramura",
+  "grilled carp"
+ ],
+ "pastrav-la-gratar": [
+  "grilled trout",
+  "trout grilled"
+ ],
+ "pastrav-la-cuptor": [
+  "baked trout vegetables",
+  "baked trout"
+ ],
+ "somon-la-cuptor-cu-lamaie": [
+  "baked salmon lemon",
+  "salmon fillet lemon"
+ ],
+ "macrou-la-cuptor": [
+  "baked mackerel",
+  "grilled mackerel"
+ ],
+ "plachie-de-peste": [
+  "plachie",
+  "fish stew tomato onion"
+ ],
+ "file-de-cod-pane": [
+  "breaded cod fillet",
+  "fish fillet breaded"
+ ],
+ "chiftele-de-peste": [
+  "fish cake",
+  "fiskefrikadeller",
+  "fish croquettes",
+  "gefilte fish"
+ ],
+ "creveti-cu-usturoi": [
+  "garlic shrimp",
+  "gambas al ajillo"
+ ],
+ "midii-in-sos-de-vin": [
+  "moules marinières",
+  "mussels white wine"
+ ],
+ "hamsii-prajite": [
+  "fried anchovies",
+  "hamsi tava"
+ ],
+ "somon-in-crusta-de-mustar": [
+  "honey mustard salmon",
+  "glazed salmon"
+ ],
+ "salata-de-boeuf": [
+  "salata de boeuf",
+  "olivier salad"
+ ],
+ "salata-de-vinete": [
+  "salata de vinete",
+  "eggplant salad romanian"
+ ],
+ "salata-orientala": [
+  "salata orientala",
+  "potato salad eggs olives"
+ ],
+ "salata-de-rosii-cu-ceapa": [
+  "tomato onion salad",
+  "tomato salad"
+ ],
+ "salata-greceasca": [
+  "greek salad",
+  "horiatiki"
+ ],
+ "salata-de-varza": [
+  "cabbage salad",
+  "coleslaw"
+ ],
+ "salata-caesar-cu-pui": [
+  "chicken caesar salad",
+  "caesar salad"
+ ],
+ "salata-de-ton": [
+  "tuna salad bowl",
+  "tuna salad with egg",
+  "tuna corn salad"
+ ],
+ "salata-de-fasole": [
+  "white bean salad",
+  "bean salad onions",
+  "fasolada salad"
+ ],
+ "salata-de-sfecla-rosie": [
+  "beetroot salad",
+  "beet salad"
+ ],
+ "salata-de-cartofi": [
+  "potato salad mayonnaise",
+  "potato salad"
+ ],
+ "salata-de-pui-cu-porumb": [
+  "chicken salad corn",
+  "chicken salad"
+ ],
+ "salata-de-quinoa": [
+  "quinoa salad",
+  "quinoa salad vegetables"
+ ],
+ "salata-de-castraveti-cu-smantana": [
+  "cucumber salad sour cream dill",
+  "mizeria",
+  "cucumber salad"
+ ],
+ "ciorba-de-perisoare": [
+  "ciorba de perisoare",
+  "meatball soup"
+ ],
+ "ciorba-de-burta": [
+  "ciorba de burta",
+  "tripe soup"
+ ],
+ "ciorba-radauteana": [
+  "ciorba radauteana",
+  "ciorbă rădăuțeană"
+ ],
+ "ciorba-de-fasole-cu-afumatura": [
+  "ciorba de fasole",
+  "bean soup smoked"
+ ],
+ "supa-crema-de-dovleac": [
+  "pumpkin soup",
+  "pumpkin cream soup"
+ ],
+ "supa-de-pui-cu-taitei": [
+  "chicken noodle soup",
+  "chicken soup noodles"
+ ],
+ "bors-de-legume": [
+  "vegetable soup",
+  "ciorba de legume"
+ ],
+ "ciorba-de-vacuta": [
+  "ciorba de vacuta",
+  "beef vegetable soup"
+ ],
+ "ciorba-de-legume-cu-smantana": [
+  "vegetable soup sour cream",
+  "vegetable soup bowl"
+ ],
+ "supa-de-rosii-cu-orez": [
+  "tomato rice soup",
+  "tomato soup"
+ ],
+ "ciorba-de-cartofi": [
+  "potato soup",
+  "ciorba de cartofi"
+ ],
+ "ciorba-de-loboda": [
+  "ciorba de loboda",
+  "orache soup",
+  "sorrel soup"
+ ],
+ "supa-crema-de-ciuperci": [
+  "mushroom cream soup",
+  "cream of mushroom soup"
+ ],
+ "ciorba-de-pui-a-la-grec": [
+  "avgolemono",
+  "chicken lemon egg soup"
+ ],
+ "ciorba-taraneasca-de-cartofi-si-pui": [
+  "chicken potato soup",
+  "chicken vegetable soup"
+ ],
+ "supa-crema-de-linte": [
+  "red lentil soup",
+  "lentil soup"
+ ],
+ "ciorba-de-varza": [
+  "sauerkraut soup",
+  "kapustnica",
+  "cabbage soup"
+ ],
+ "supa-crema-de-broccoli": [
+  "broccoli soup",
+  "broccoli cream soup"
+ ],
+ "fasole-batuta": [
+  "fasole batuta",
+  "bean dip caramelized onion",
+  "bean purée"
+ ],
+ "iahnie-de-fasole": [
+  "gigantes plaki",
+  "fasolada",
+  "white beans tomato sauce"
+ ],
+ "tocanita-de-cartofi": [
+  "patatas guisadas",
+  "potato stew tomato",
+  "yakhni potato",
+  "aloo curry"
+ ],
+ "mancare-de-praz": [
+  "prasorizo",
+  "leek rice",
+  "leeks with rice"
+ ],
+ "mancare-de-mazare-de-post": [
+  "green pea stew",
+  "pea stew"
+ ],
+ "sarmale-de-post": [
+  "postna sarma",
+  "vegetarian stuffed cabbage"
+ ],
+ "ghiveci-de-legume": [
+  "ghiveci",
+  "vegetable stew",
+  "ratatouille"
+ ],
+ "zacusca-de-post": [
+  "zacusca",
+  "ajvar jar",
+  "ajvar"
+ ],
+ "chiftele-de-cartofi-de-post": [
+  "potato patties",
+  "potato croquettes"
+ ],
+ "ardei-umpluti-de-post": [
+  "stuffed peppers rice vegetarian",
+  "stuffed peppers"
+ ],
+ "varza-calita-de-post": [
+  "braised white cabbage",
+  "stewed cabbage",
+  "fried cabbage dish"
+ ],
+ "tocanita-de-ciuperci": [
+  "mushroom goulash",
+  "vegetarian mushroom stew",
+  "champignon ragout"
+ ],
+ "curry-de-naut": [
+  "chickpea curry",
+  "chana masala"
+ ],
+ "mancare-de-linte": [
+  "lentil stew",
+  "lentil stew vegetables"
+ ],
+ "cartofi-taranesti": [
+  "roasted potatoes",
+  "rustic roasted potatoes"
+ ],
+ "spanac-cu-orez": [
+  "spanakorizo",
+  "spinach rice"
+ ],
+ "dovlecei-pane": [
+  "fried zucchini",
+  "zucchini fried",
+  "courgette fritte",
+  "fried courgette"
+ ],
+ "ciuperci-umplute-cu-branza": [
+  "stuffed mushrooms",
+  "stuffed mushrooms cheese"
+ ],
+ "placinta-de-spanac": [
+  "spanakopita",
+  "spinach pie"
+ ],
+ "omleta-cu-spanac": [
+  "spinach omelette",
+  "omelette spinach"
+ ]
+}

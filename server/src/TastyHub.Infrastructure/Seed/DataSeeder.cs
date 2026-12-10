@@ -235,8 +235,21 @@ public class DataSeeder(IServiceProvider root, IConfiguration config, IHostEnvir
             var input = new RecipeInput(s.Title, categoryIds[s.Category], s.PrepMinutes, s.Difficulty, s.Cost, s.Servings, s.Description,
                 s.Ingredients.Select(i => new RecipeIngredientInput(i.FreeText ? null : ingredientIds[i.Name], i.FreeText ? i.Name : null, i.Qty, i.Unit, i.Optional)).ToList(),
                 s.Steps, true);
+            var photo = Path.Combine(seedDir, "photos", s.Key + ".jpg");
             var id = await InScopeAsync(created, async sp =>
-                (await sp.GetRequiredService<RecipeService>().CreateForAsync(users[authorKey], input, created, seedPhase: true, ct)).Id);
+            {
+                var recipeId = (await sp.GetRequiredService<RecipeService>().CreateForAsync(users[authorKey], input, created, seedPhase: true, ct)).Id;
+                // Fotografia reală a rețetei (seed/photos/<cheie>.jpg, surse în seed/photos/CREDITS.md), dacă există.
+                if (File.Exists(photo))
+                {
+                    await using var fs = File.OpenRead(photo);
+                    var db = sp.GetRequiredService<AppDbContext>();
+                    var recipe = await db.Recipes.FirstAsync(r => r.Id == recipeId, ct);
+                    recipe.PhotoKey = await sp.GetRequiredService<IImageStorage>().SaveAsync(fs, ".jpg", ct);
+                    await db.SaveChangesAsync(ct);
+                }
+                return recipeId;
+            });
             var main = s.Ingredients.Where(i => !i.Optional && !i.FreeText).Select(i => ingredientIds[i.Name]).Where(i => !basic.Contains(i)).ToHashSet();
             result.Add(new RecipeInfo(id, s.Key, users[authorKey], s.Category, s.PrepMinutes, created, main));
         }
