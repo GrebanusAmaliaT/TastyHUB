@@ -1,4 +1,5 @@
 import { Component, computed, inject, signal } from '@angular/core';
+import { MetaStore } from '../../core/meta.store';
 import { ActivatedRoute, Router, RouterLink } from '@angular/router';
 import { FormsModule } from '@angular/forms';
 import { MatTabsModule } from '@angular/material/tabs';
@@ -110,7 +111,7 @@ const TAB_MINE = 0, TAB_NEW = 1, TAB_JUDGE = 2, TAB_THEMES = 3;
 
         <mat-tab label="Teme propuse" labelClass="tab-themes">
           <div class="tab-body narrow">
-            <p class="muted small">Bucătarii de nivel Sous-chef îți pot propune teme pentru provocări noi.
+            <p class="muted small">Bucătarii de nivel {{ meta.themeProposalLevel()?.name }} îți pot propune teme pentru provocări noi.
               Propunerile ajung ca notificări.</p>
             @if (themes().length === 0) {
               <div class="empty"><mat-icon>lightbulb</mat-icon><p>Nu ai primit încă propuneri de teme.</p>
@@ -137,15 +138,17 @@ const TAB_MINE = 0, TAB_NEW = 1, TAB_JUDGE = 2, TAB_THEMES = 3;
     .item { display: flex; flex-direction: column; gap: 8px; }
     .item app-challenge-card { flex: 1; }
     .item-actions { display: flex; gap: 8px; flex-wrap: wrap; min-height: 4px; }
-    .count { background: var(--th-accent); color: #fff; border-radius: 999px; padding: 0 7px; font-size: .75rem; margin-left: 6px; }
+    .count { background: var(--th-primary); color: var(--th-on-primary); border-radius: 999px; padding: 0 7px; font-size: .75rem; margin-left: 6px; }
     .pick { max-width: 480px; }
     .themes { list-style: none; padding: 0; margin: 0; }
     .themes li { display: flex; gap: 12px; align-items: flex-start; margin-bottom: 8px; }
-    .themes mat-icon { color: #f9a825; }
+    .themes mat-icon { color: var(--th-star); }
     mat-spinner { margin: 32px auto; }
   `
 })
 export class InfluencerPanelPage {
+  meta = inject(MetaStore);
+  private metaLoad = this.meta.loadMeta().catch(() => undefined);
   private api = inject(Api);
   private ui = inject(Ui);
   private route = inject(ActivatedRoute);

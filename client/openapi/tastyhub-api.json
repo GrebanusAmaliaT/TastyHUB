@@ -3377,9 +3377,15 @@
             "MetaDto": {
                 "required": [
                     "allergens",
+                    "antiWasteMinPercent",
                     "basicIngredientIds",
                     "categories",
+                    "costs",
+                    "difficulties",
                     "levels",
+                    "popularIngredientIds",
+                    "publicCollectionsMinLevel",
+                    "themeProposalMinLevel",
                     "units"
                 ],
                 "type": "object",
@@ -3414,6 +3420,37 @@
                             "type": "integer",
                             "format": "int32"
                         }
+                    },
+                    "difficulties": {
+                        "type": "array",
+                        "items": {
+                            "$ref": "#/components/schemas/OptionDto"
+                        }
+                    },
+                    "costs": {
+                        "type": "array",
+                        "items": {
+                            "$ref": "#/components/schemas/OptionDto"
+                        }
+                    },
+                    "antiWasteMinPercent": {
+                        "type": "integer",
+                        "format": "int32"
+                    },
+                    "popularIngredientIds": {
+                        "type": "array",
+                        "items": {
+                            "type": "integer",
+                            "format": "int32"
+                        }
+                    },
+                    "publicCollectionsMinLevel": {
+                        "type": "integer",
+                        "format": "int32"
+                    },
+                    "themeProposalMinLevel": {
+                        "type": "integer",
+                        "format": "int32"
                     }
                 },
                 "additionalProperties": false
@@ -3448,6 +3485,23 @@
                     "createdAt": {
                         "type": "string",
                         "format": "date-time"
+                    }
+                },
+                "additionalProperties": false
+            },
+            "OptionDto": {
+                "required": [
+                    "label",
+                    "value"
+                ],
+                "type": "object",
+                "properties": {
+                    "value": {
+                        "type": "integer",
+                        "format": "int32"
+                    },
+                    "label": {
+                        "type": "string"
                     }
                 },
                 "additionalProperties": false

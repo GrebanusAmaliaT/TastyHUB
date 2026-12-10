@@ -73,14 +73,15 @@ import { Ui } from '../../core/ui.service';
     }
   `,
   styles: `
+    @use 'breakpoints' as bp;
     h3 { margin: 0 0 4px; }
     .finalists { list-style: none; padding: 0; margin: 0 0 16px; }
-    .finalists li { display: flex; gap: 12px; align-items: center; padding: 8px 4px; border-bottom: 1px solid #f0e6e1; }
+    .finalists li { display: flex; gap: 12px; align-items: center; padding: 8px 4px; border-bottom: 1px solid var(--th-border); }
     .rank { width: 24px; text-align: center; font-weight: 700; color: var(--th-muted); }
     .info { flex: 1; min-width: 0; } .info a { font-weight: 600; text-decoration: none; }
     .count { white-space: nowrap; font-weight: 600; }
     .places { display: grid; grid-template-columns: 1fr; gap: 0 12px; }
-    @media (min-width: 800px) { .places { grid-template-columns: repeat(3, 1fr); } }
+    @include bp.desktop { .places { grid-template-columns: repeat(3, 1fr); } }
     mat-spinner { margin: 16px auto; }
   `
 })

@@ -12,7 +12,7 @@ import { AuthStore } from '../../core/auth.store';
 import { NotificationsStore } from '../../core/notifications.store';
 import { PantryStore } from '../../core/pantry.store';
 import { MetaStore } from '../../core/meta.store';
-import { Ui } from '../../core/ui.service';
+import { Ui, DIALOG } from '../../core/ui.service';
 import { quantity, recipeLink, unitLabel } from '../../core/format';
 import { RewardDialog } from '../../shared/reward';
 import { CookDialog } from '../recipe/dialogs';
@@ -88,24 +88,25 @@ import { CookDialog } from '../recipe/dialogs';
     }
   `,
   styles: `
-    .cook { min-height: calc(100vh - 60px); display: flex; flex-direction: column; background: #fff; max-width: 900px; margin: 0 auto; }
+    @use 'breakpoints' as bp;
+    .cook { min-height: calc(100dvh - var(--th-topbar-height)); display: flex; flex-direction: column; background: var(--th-surface); max-width: var(--th-page-narrow); margin: 0 auto; }
     header { padding: 8px 12px; gap: 8px; flex-wrap: nowrap; }
     .t { min-width: 0; }
     .title { font-weight: 600; font-size: 1.1rem; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
-    .ingredients { background: #fff7f2; padding: 8px 20px; font-size: 1.1rem; }
+    .ingredients { background: var(--th-surface-2); padding: 8px 20px; font-size: 1.1rem; }
     .ingredients li { margin: 6px 0; }
     .step { flex: 1; padding: 24px 20px; display: flex; flex-direction: column; gap: 16px; }
     .step.done { align-items: center; text-align: center; justify-content: center; }
-    .num { color: var(--th-accent); font-weight: 700; font-size: 1.1rem; }
+    .num { color: var(--th-primary); font-weight: 700; font-size: 1.1rem; }
     .text { font-size: 1.5rem; line-height: 1.5; margin: 0; }
-    @media (max-width: 599px) { .text { font-size: 1.3rem; } }
-    .big-icon { font-size: 72px; width: 72px; height: 72px; color: var(--th-accent); }
+    @include bp.phone { .text { font-size: 1.3rem; } }
+    .big-icon { font-size: 72px; width: 72px; height: 72px; color: var(--th-primary); }
     .timer { display: flex; align-items: center; gap: 12px; }
     .clock { font-size: 2rem; font-variant-numeric: tabular-nums; font-weight: 700; }
-    .clock.done { color: var(--th-miss); }
-    .nav { position: sticky; bottom: 64px; display: flex; gap: 12px; padding: 12px; background: #fff; border-top: 1px solid #eee; }
+    .clock.done { color: var(--th-danger); }
+    .nav { position: sticky; bottom: var(--th-bottomnav-height); display: flex; gap: 12px; padding: 12px; background: var(--th-surface); border-top: 1px solid var(--th-border); }
     .nav button { flex: 1; min-height: 56px; font-size: 1.05rem; }
-    @media (min-width: 900px) { .nav { bottom: 0; } }
+    @include bp.desktop { .nav { bottom: 0; } }
   `
 })
 export class CookModePage implements OnDestroy {
@@ -222,13 +223,13 @@ export class CookModePage implements OnDestroy {
     const ok = main.filter((i) => i.isBasic || (i.ingredientId != null && have.has(i.ingredientId))).length;
     const pct = this.pantry.ids().length && main.length ? Math.round((ok / main.length) * 100) : null;
     const res = await firstValueFrom(this.dialog.open(CookDialog, {
-      data: { title: r.title, fromPantry: (pct ?? 0) >= 70, matchPercent: pct }, width: '460px', maxWidth: '95vw'
+      data: { title: r.title, fromPantry: this.meta.isAntiWaste(pct), matchPercent: pct, minPercent: this.meta.antiWastePercent() }, ...DIALOG.md
     }).afterClosed());
     if (!res) return;
     try {
       const result = await this.api.invoke(apiRecipesIdCookedPost, { id: r.id, body: { fromPantry: !!res.fromPantry } });
       this.cooked.set(true);
-      this.dialog.open(RewardDialog, { data: { result, simple: this.auth.simpleMode() }, width: '420px', maxWidth: '95vw' });
+      this.dialog.open(RewardDialog, { data: { result, simple: this.auth.simpleMode() }, ...DIALOG.sm });
       void this.auth.refresh();
       void this.notif.refresh();
     } catch (e) { this.ui.error(e); }

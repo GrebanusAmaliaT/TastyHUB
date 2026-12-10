@@ -5,6 +5,14 @@ import { firstValueFrom } from 'rxjs';
 import { ConfirmDialog, ConfirmData } from '../shared/confirm-dialog';
 import { parseError } from './errors';
 
+/** Dimensiuni standard pentru dialoguri (o singură sursă, responsive prin maxWidth). */
+export const DIALOG = {
+  sm: { width: '420px', maxWidth: '95vw' },
+  md: { width: '460px', maxWidth: '95vw' },
+  lg: { width: '520px', maxWidth: '95vw' },
+  auto: { maxWidth: '95vw' },
+} as const;
+
 /** Mesaje scurte (snackbar) și dialoguri de confirmare. */
 @Injectable({ providedIn: 'root' })
 export class Ui {
@@ -25,7 +33,7 @@ export class Ui {
   }
 
   confirm(data: ConfirmData): Promise<boolean> {
-    return firstValueFrom(this.dialog.open(ConfirmDialog, { data, width: '420px', maxWidth: '95vw' }).afterClosed())
+    return firstValueFrom(this.dialog.open(ConfirmDialog, { data, ...DIALOG.sm }).afterClosed())
       .then((r) => !!r);
   }
 }

@@ -1,17 +1,19 @@
+@use 'breakpoints' as bp;
+
 :host { display: block; padding-top: 16px; }
 .toolbar { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; margin-bottom: 12px; }
 .toolbar mat-form-field { flex: 1 1 240px; }
 .list { display: flex; flex-direction: column; gap: 10px; }
-.item { background: #fff; border-radius: 12px; padding: 12px 14px; box-shadow: 0 1px 2px rgba(0,0,0,.08); }
+.item { background: var(--th-surface); border-radius: 12px; padding: 12px 14px; box-shadow: var(--th-shadow-1); }
 .item.dim { opacity: .65; }
 .item-head { display: flex; gap: 8px; align-items: flex-start; flex-wrap: wrap; }
 .item-title { font-weight: 600; flex: 1 1 200px; }
 .item-actions { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
 .item-actions button { min-height: 40px; }
-.quote { background: #faf5f2; border-left: 3px solid #e0cfc6; padding: 6px 10px; margin: 8px 0; font-size: .9rem; border-radius: 4px; white-space: pre-wrap; word-break: break-word; }
+.quote { background: var(--th-surface-2); border-left: 3px solid var(--th-border-strong); padding: 6px 10px; margin: 8px 0; font-size: .9rem; border-radius: 4px; white-space: pre-wrap; word-break: break-word; }
 .reasons { margin: 6px 0 0; padding-left: 18px; font-size: .9rem; }
 .pager { display: flex; align-items: center; gap: 8px; justify-content: center; margin-top: 12px; }
-.danger { color: #b3261e; }
+.danger { color: var(--th-danger); }
 .grid2 { display: grid; grid-template-columns: 1fr; gap: 0 12px; }
-@media (min-width: 600px) { .grid2 { grid-template-columns: 1fr 1fr; } }
+@include bp.tablet-up { .grid2 { grid-template-columns: 1fr 1fr; } }
 .links a { word-break: break-all; }

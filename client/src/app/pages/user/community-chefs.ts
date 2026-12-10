@@ -1,4 +1,5 @@
 import { Component, inject, OnInit, signal } from '@angular/core';
+import { MetaStore } from '../../core/meta.store';
 import { RouterLink } from '@angular/router';
 import { MatIconModule } from '@angular/material/icon';
 import { MatButtonModule } from '@angular/material/button';
@@ -14,13 +15,13 @@ import { Ui } from '../../core/ui.service';
   template: `
     <div class="page narrow">
       <h1>Bucătarii comunității</h1>
-      <p class="muted">Cei mai activi membri TastyHUB: bucătari care au atins nivelul Chef executiv.</p>
+      <p class="muted">Cei mai activi membri TastyHUB: bucătari care au atins nivelul {{ meta.topLevel()?.name }}.</p>
       @if (loading()) {
         <div class="center"><mat-spinner diameter="40"></mat-spinner></div>
       } @else if (chefs().length === 0) {
         <div class="empty" data-test="chefs-empty">
           <mat-icon>workspace_premium</mat-icon>
-          <p>Aici apar bucătarii care au atins nivelul Chef executiv (3000 de puncte). Încă nu a ajuns nimeni aici — poate vei fi tu primul!</p>
+          <p>Aici apar bucătarii care au atins nivelul {{ meta.topLevel()?.name }} ({{ meta.topLevel()?.threshold }} de puncte). Încă nu a ajuns nimeni aici — poate vei fi tu primul!</p>
           <a mat-flat-button routerLink="/cauta">Gătește ceva acum</a>
         </div>
       } @else {
@@ -41,10 +42,12 @@ import { Ui } from '../../core/ui.service';
   styles: `
     .list { display: flex; flex-direction: column; gap: 10px; }
     .chef { display: flex; align-items: center; gap: 12px; text-decoration: none; color: inherit; margin: 0; }
-    .av { color: var(--th-accent); } .name { flex: 1; } .verified { color: #1976d2; }
+    .av { color: var(--th-primary); } .name { flex: 1; } .verified { color: var(--th-info); }
   `
 })
 export class CommunityChefsPage implements OnInit {
+  meta = inject(MetaStore);
+  private metaLoad = this.meta.loadMeta().catch(() => undefined);
   private api = inject(Api);
   private ui = inject(Ui);
   chefs = signal<UserSummaryDto[]>([]);

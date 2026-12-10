@@ -18,8 +18,8 @@
         </div>
         <div class="facts">
           <span><mat-icon>schedule</mat-icon>{{ minutes(r.prepMinutes) }}</span>
-          <span><mat-icon>signal_cellular_alt</mat-icon>{{ DIFFICULTY[r.difficulty] }}</span>
-          <span><mat-icon>payments</mat-icon>{{ COST[r.costLevel] }}</span>
+          <span><mat-icon>signal_cellular_alt</mat-icon>{{ meta.difficultyLabel(r.difficulty) }}</span>
+          <span><mat-icon>payments</mat-icon>{{ meta.costLabel(r.costLevel) }}</span>
           <span><mat-icon>star</mat-icon>
             @if (r.ratingCount) { {{ r.avgRating.toFixed(1) }} ({{ r.ratingCount }}) } @else { fără evaluări }</span>
           <span data-test="cooked-count"><mat-icon>soup_kitchen</mat-icon>gătită de {{ r.cookedCount }} ori</span>

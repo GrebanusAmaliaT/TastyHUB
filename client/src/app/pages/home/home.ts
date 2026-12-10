@@ -82,7 +82,7 @@ import { IngredientPicker } from '../../shared/ingredient-picker';
         @if (!auth.isLoggedIn()) {
           <div class="panel cta">
             <h2>Gătește, strânge puncte, câștigă insigne</h2>
-            <p>Cu un cont gratuit îți salvezi cămara, marchezi rețetele gătite, participi la provocări și urci de la Ucenic la Chef executiv.</p>
+            <p>Cu un cont gratuit îți salvezi cămara, marchezi rețetele gătite, participi la provocări și urci de la {{ meta.firstLevel()?.name }} la {{ meta.topLevel()?.name }}.</p>
             <a mat-flat-button routerLink="/autentificare" [queryParams]="{ tab: 'inregistrare' }">Creează cont</a>
           </div>
         }
@@ -95,7 +95,8 @@ import { IngredientPicker } from '../../shared/ingredient-picker';
     </div>
   `,
   styles: `
-    .hero { background: linear-gradient(160deg, #fbe3d6 0%, #fffaf6 70%); }
+    @use 'breakpoints' as bp;
+    .hero { background: linear-gradient(160deg, var(--th-primary-soft) 0%, var(--th-bg) 70%); }
     .hero .page { padding-bottom: 8px; }
     .hero h1 { font-size: 1.8rem; margin-top: 12px; }
     .lead { font-size: 1.05rem; max-width: 640px; }
@@ -103,10 +104,10 @@ import { IngredientPicker } from '../../shared/ingredient-picker';
     .actions { margin-top: 12px; }
     mat-chip-set { display: block; margin-top: 8px; }
     .highlights { display: grid; gap: 16px; grid-template-columns: 1fr; margin-top: 8px; align-items: start; }
-    @media (min-width: 900px) { .highlights { grid-template-columns: 3fr 2fr; } .hero h1 { font-size: 2.2rem; } }
-    .challenge { display: block; text-decoration: none; color: inherit; border-left: 6px solid #f9a825; }
+    @include bp.desktop { .highlights { grid-template-columns: 3fr 2fr; } .hero h1 { font-size: 2.2rem; } }
+    .challenge { display: block; text-decoration: none; color: inherit; border-left: 6px solid var(--th-star); }
     .challenge h2 { margin: 6px 0; }
-    .label { display: flex; align-items: center; gap: 6px; font-weight: 600; color: var(--th-accent); }
+    .label { display: flex; align-items: center; gap: 6px; font-weight: 600; color: var(--th-primary); }
     .weekly .label { margin-bottom: 4px; }
     .stats { margin: 16px 0 0; }
     .cta { margin-top: 24px; text-align: center; }
@@ -115,7 +116,7 @@ import { IngredientPicker } from '../../shared/ingredient-picker';
 export class HomePage implements OnDestroy {
   private api = inject(Api);
   private router = inject(Router);
-  private meta = inject(MetaStore);
+  meta = inject(MetaStore);
   auth = inject(AuthStore);
   pantry = inject(PantryStore);
   home = signal<HomeDto | null>(null);

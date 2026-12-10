@@ -1,4 +1,5 @@
 import { Component, computed, effect, inject, input, signal } from '@angular/core';
+import { MetaStore } from '../../core/meta.store';
 import { RouterLink } from '@angular/router';
 import { firstValueFrom } from 'rxjs';
 import { MatDialog } from '@angular/material/dialog';
@@ -9,7 +10,7 @@ import { Api } from '../../api/api';
 import { apiCollectionsIdGet, apiCollectionsIdRecipesRecipeIdDelete } from '../../api/functions';
 import { CollectionDetailDto, RecipeCardDto } from '../../api/models';
 import { AuthStore } from '../../core/auth.store';
-import { Ui } from '../../core/ui.service';
+import { Ui, DIALOG } from '../../core/ui.service';
 import { parseError } from '../../core/errors';
 import { plural } from '../../core/format';
 import { RecipeCard } from '../../shared/recipe-card';
@@ -72,6 +73,8 @@ import { CollectionDialog } from './collection-dialog';
   `
 })
 export class CollectionDetailPage {
+  meta = inject(MetaStore);
+  private metaLoad = this.meta.loadMeta().catch(() => undefined);
   id = input.required<string>();
   private api = inject(Api);
   private ui = inject(Ui);
@@ -105,7 +108,7 @@ export class CollectionDetailPage {
     const c = this.c();
     if (!c) return;
     const r = await firstValueFrom(this.dialog.open(CollectionDialog, {
-      data: { canPublic: (this.auth.user()?.level ?? 0) >= 1, collection: c }, width: '440px', maxWidth: '95vw'
+      data: { canPublic: this.meta.canMakePublicCollections(this.auth.user()?.level), collection: c }, ...DIALOG.md
     }).afterClosed());
     if (r) {
       this.c.set({ ...c, name: r.name, isPublic: r.isPublic });

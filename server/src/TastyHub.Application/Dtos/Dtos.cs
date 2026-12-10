@@ -5,7 +5,9 @@ public record IngredientDto(int Id, string Name, string Category, int? ParentId,
     string[] Synonyms, int[] AllergenIds);
 public record CategoryDto(int Id, string Name);
 public record AllergenDto(int Id, string Code, string Name);
-public record MetaDto(string[] Units, CategoryDto[] Categories, AllergenDto[] Allergens, LevelDto[] Levels, int[] BasicIngredientIds);
+public record MetaDto(string[] Units, CategoryDto[] Categories, AllergenDto[] Allergens, LevelDto[] Levels, int[] BasicIngredientIds,
+    OptionDto[] Difficulties, OptionDto[] Costs, int AntiWasteMinPercent, int[] PopularIngredientIds, int PublicCollectionsMinLevel, int ThemeProposalMinLevel);
+public record OptionDto(int Value, string Label);
 public record LevelDto(int Index, string Name, int Threshold, string Unlocks);
 
 // ---------- Utilizatori ----------

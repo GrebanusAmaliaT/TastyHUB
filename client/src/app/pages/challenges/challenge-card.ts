@@ -39,16 +39,16 @@ import { PHASE_CLASS, RULE_ICON } from './challenge-common';
   `,
   styles: `
     :host { display: block; }
-    .card { display: flex; flex-direction: column; gap: 8px; height: 100%; box-sizing: border-box; background: #fff; border-radius: var(--th-card-radius);
-      padding: 14px 16px; text-decoration: none; color: inherit; box-shadow: 0 1px 3px rgba(0,0,0,.1); }
-    .card:hover { box-shadow: 0 4px 14px rgba(0,0,0,.14); }
+    .card { display: flex; flex-direction: column; gap: 8px; height: 100%; box-sizing: border-box; background: var(--th-surface); border-radius: var(--th-radius);
+      padding: 14px 16px; text-decoration: none; color: inherit; box-shadow: var(--th-shadow-1); }
+    .card:hover { box-shadow: var(--th-shadow-2); }
     .head { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
     h3 { margin: 0; font-size: 1.1rem; }
     .rule { font-size: .9rem; }
     .stats { display: flex; gap: 14px; flex-wrap: wrap; color: var(--th-muted); }
-    .verified { color: #1976d2; }
-    .winner { display: flex; gap: 10px; align-items: center; background: #fff8e1; border-radius: 10px; padding: 8px 10px; margin-top: auto; }
-    .winner mat-icon { color: #b8860b; }
+    .verified { color: var(--th-info); }
+    .winner { display: flex; gap: 10px; align-items: center; background: var(--th-accent-soft); border-radius: 10px; padding: 8px 10px; margin-top: auto; }
+    .winner mat-icon { color: var(--th-medal-gold); }
   `
 })
 export class ChallengeCard {

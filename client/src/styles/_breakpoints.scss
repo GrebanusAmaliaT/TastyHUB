@@ -1,0 +1,10 @@
+// Breakpoint-urile aplicației (mobile-first). Folosiți mixinurile, nu valori în pixeli scrise direct.
+// Telefon: < 600px · tabletă: 600–899px · desktop: ≥ 900px (navigarea de jos dispare, apare bara de sus).
+$tablet: 600px;
+$desktop: 900px;
+$wide: 1200px;
+
+@mixin phone { @media (max-width: #{$tablet - 1px}) { @content; } }
+@mixin tablet-up { @media (min-width: $tablet) { @content; } }
+@mixin desktop { @media (min-width: $desktop) { @content; } }
+@mixin wide { @media (min-width: $wide) { @content; } }

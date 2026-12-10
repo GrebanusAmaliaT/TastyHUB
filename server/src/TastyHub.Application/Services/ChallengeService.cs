@@ -244,7 +244,7 @@ public class ChallengeService(IAppDbContext db, IClock clock, ICurrentUser curre
     public async Task ProposeThemeAsync(ThemeProposalInput input, CancellationToken ct)
     {
         var me = await db.Members.FirstAsync(u => u.Id == Me, ct);
-        if (me.Level < LevelPolicy.SousChef) throw new ForbiddenException($"Poți propune teme de la nivelul {levels.NameOf(LevelPolicy.SousChef)}.");
+        if (me.Level < LevelPolicy.ThemeProposalLevel) throw new ForbiddenException($"Poți propune teme de la nivelul {levels.NameOf(LevelPolicy.ThemeProposalLevel)}.");
         var influencer = await db.Members.FirstOrDefaultAsync(u => u.Id == input.InfluencerId && u.IsInfluencer, ct)
                          ?? throw new NotFoundException("Influencerul nu există.");
         notifications.Notify(influencer.Id, NotificationTypes.ThemeProposal, $"{me.DisplayName} îți propune tema de provocare: „{input.Theme.Trim()}”.", "/panou-influencer");

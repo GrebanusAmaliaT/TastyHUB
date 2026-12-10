@@ -22,7 +22,18 @@ public class IngredientService(IAppDbContext db, LevelPolicy levels, IMatchingQu
         var cats = await db.Categories.AsNoTracking().OrderBy(c => c.SortOrder).ThenBy(c => c.Name).Select(c => new CategoryDto(c.Id, c.Name)).ToArrayAsync(ct);
         var allergens = await db.Allergens.AsNoTracking().OrderBy(a => a.Name).Select(a => new AllergenDto(a.Id, a.Code, a.Name)).ToArrayAsync(ct);
         var basic = await db.Ingredients.AsNoTracking().Where(i => i.IsBasic).Select(i => i.Id).ToArrayAsync(ct);
-        return new MetaDto(Units.All, cats, allergens, levels.Levels.Select(l => new LevelDto(l.Index, l.Name, l.Threshold, l.Unlocks)).ToArray(), basic);
+        // Cele mai folosite ingrediente din rețetele publicate (adăugare rapidă în cămară).
+        var popular = await db.RecipeIngredients.AsNoTracking()
+            .Where(ri => ri.IngredientId != null && !ri.Ingredient!.IsBasic && db.Recipes.Any(r => r.Id == ri.RecipeId && r.Status == RecipeStatus.Published))
+            .GroupBy(ri => ri.IngredientId!.Value).OrderByDescending(g => g.Count()).ThenBy(g => g.Key)
+            .Select(g => g.Key).Take(16).ToArrayAsync(ct);
+        int[] options = [1, 2, 3];
+        return new MetaDto(Units.All, cats, allergens,
+            levels.Levels.Select(l => new LevelDto(l.Index, l.Name, l.Threshold, l.Unlocks)).ToArray(), basic,
+            options.Select(v => new OptionDto(v, Labels.Difficulty(v))).ToArray(),
+            options.Select(v => new OptionDto(v, Labels.Cost(v))).ToArray(),
+            (int)Math.Round(PointRules.AntiWasteMinScore * 100), popular,
+            LevelPolicy.PublicCollectionsLevel, LevelPolicy.ThemeProposalLevel);
     }
 
     /// <summary>Sugestii tolerante la diacritice și la greșeli de tastare (pg_trgm).</summary>

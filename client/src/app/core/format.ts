@@ -1,6 +1,5 @@
 /** Utilitare de afișare în limba română. */
-export const DIFFICULTY = ['', 'Ușoară', 'Medie', 'Dificilă'];
-export const COST = ['', 'Ieftină', 'Medie', 'Scumpă'];
+// Etichetele de dificultate/cost și pragurile de joc vin de la server (MetaStore), nu sunt definite aici.
 
 export function minutes(m: number): string {
   if (m < 60) return `${m} min`;

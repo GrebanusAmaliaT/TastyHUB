@@ -41,3 +41,4 @@ tastyhub/
 - 2026-12-09: Etapele 0–1: soluția Clean Architecture, 22 de tabele, migrări, seed (352 ingrediente, 178 rețete, conturi demo, activitate simulată). Commit `70b644a`.
 - 2026-12-09: Etapele 2–6: client Angular (13 ecrane, mobile-first), scripturi locale, Docker Compose, CI, teste Selenium S1–S4 + Mod simplu. Commit `c707722`.
 - 2026-12-09: Etapa 7: 143 teste unitare (MatchingService 100%, GamificationService 100%, reguli de domeniu 98–100%), 19 teste de integrare pe PostgreSQL (inclusiv performanța: căutare < 2 s pe 1000 de rețete), 25 de teste UI (S1 pe 360px, S2–S4, Mod simplu, 15 ecrane fără scroll orizontal la 360px). README cu scriptul demo.
+- 2026-12-10: audit hardcodări/responsive/paletă: tokeni de culoare unici (D31), breakpoints și dimensiuni centralizate (D32), etichete/praguri din `/api/meta` (D33). Toate testele trec din nou (143 + 19 + 25).

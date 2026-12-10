@@ -21,9 +21,9 @@ import { PantryStore } from '../../core/pantry.store';
 import { MetaStore } from '../../core/meta.store';
 import { NotificationsStore } from '../../core/notifications.store';
 import { ShoppingStore } from '../../core/shopping.store';
-import { Ui } from '../../core/ui.service';
+import { Ui, DIALOG } from '../../core/ui.service';
 import { parseError } from '../../core/errors';
-import { COST, DIFFICULTY, minutes, quantity, recipeLink, relativeTime, unitLabel } from '../../core/format';
+import { minutes, quantity, recipeLink, relativeTime, unitLabel } from '../../core/format';
 import { RewardDialog } from '../../shared/reward';
 import { categoryLook } from '../../shared/recipe-card';
 import { CookDialog, ReportDialog } from './dialogs';
@@ -41,7 +41,7 @@ export class RecipeDetailPage {
   private router = inject(Router);
   private dialog = inject(MatDialog);
   private title = inject(Title);
-  private meta = inject(MetaStore);
+  meta = inject(MetaStore);
   private notif = inject(NotificationsStore);
   private shopping = inject(ShoppingStore);
   private ui = inject(Ui);
@@ -62,8 +62,6 @@ export class RecipeDetailPage {
   reviewError = signal<string | null>(null);
   savingReview = signal(false);
 
-  DIFFICULTY = DIFFICULTY;
-  COST = COST;
   minutes = minutes;
   relativeTime = relativeTime;
   look = categoryLook;
@@ -143,15 +141,15 @@ export class RecipeDetailPage {
     if (!this.requireLogin()) return;
     const r = this.recipe()!;
     const res = await firstValueFrom(this.dialog.open(CookDialog, {
-      data: { title: r.title, fromPantry: this.hasPantry() && (this.matchPercent() ?? 0) >= 70, matchPercent: this.matchPercent() },
-      width: '460px', maxWidth: '95vw'
+      data: { title: r.title, fromPantry: this.hasPantry() && this.meta.isAntiWaste(this.matchPercent()), matchPercent: this.matchPercent(), minPercent: this.meta.antiWastePercent() },
+      ...DIALOG.md
     }).afterClosed());
     if (!res) return;
     this.cooking.set(true);
     try {
       const result = await this.api.invoke(apiRecipesIdCookedPost, { id: r.id, body: { fromPantry: !!res.fromPantry } });
       this.recipe.update((x) => (x ? { ...x, hasCooked: true, cookedCount: x.cookedCount + 1 } : x));
-      this.dialog.open(RewardDialog, { data: { result, simple: this.auth.simpleMode() }, width: '420px', maxWidth: '95vw' });
+      this.dialog.open(RewardDialog, { data: { result, simple: this.auth.simpleMode() }, ...DIALOG.sm });
       void this.auth.refresh();
       void this.notif.refresh();
     } catch (e) {
@@ -197,7 +195,7 @@ export class RecipeDetailPage {
   async report(targetType: 'recipe' | 'review', targetId: number) {
     if (!this.requireLogin()) return;
     const reason = await firstValueFrom(this.dialog.open(ReportDialog, {
-      data: { what: targetType === 'recipe' ? 'rețeta' : 'evaluarea' }, width: '460px', maxWidth: '95vw'
+      data: { what: targetType === 'recipe' ? 'rețeta' : 'evaluarea' }, ...DIALOG.md
     }).afterClosed());
     if (!reason) return;
     try {

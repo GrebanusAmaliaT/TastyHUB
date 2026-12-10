@@ -11,9 +11,6 @@ import { ShoppingStore } from '../../core/shopping.store';
 import { Ui } from '../../core/ui.service';
 import { IngredientPicker } from '../../shared/ingredient-picker';
 
-const QUICK = ['ouă', 'lapte', 'făină', 'unt', 'ceapă', 'usturoi', 'roșii', 'cartofi', 'morcovi', 'telemea', 'cașcaval',
-  'piept de pui', 'orez', 'paste', 'smântână', 'iaurt', 'ardei gras', 'dovlecei', 'lămâie', 'pătrunjel'];
-
 /** E6 Cămara: ingredientele pe care le am (Vizitator: temporar pe dispozitiv; Bucătar: în cont) + lista de cumpărături. */
 @Component({
   selector: 'app-pantry',
@@ -97,10 +94,10 @@ const QUICK = ['ouă', 'lapte', 'făină', 'unt', 'ceapă', 'usturoi', 'roșii',
     .q { min-height: 36px; }
     .group { margin: 10px 0; }
     .cat { margin-bottom: 4px; text-transform: uppercase; letter-spacing: .04em; }
-    .item { display: inline-flex; align-items: center; background: #f4e7e1; border-radius: 999px; padding-left: 12px; }
+    .item { display: inline-flex; align-items: center; background: var(--th-surface-2); border-radius: 999px; padding-left: 12px; }
     .item button { transform: scale(.8); }
     .full-btn { width: 100%; margin-top: 12px; }
-    .shop-row { display: flex; align-items: center; border-bottom: 1px solid #f0e6e0; }
+    .shop-row { display: flex; align-items: center; border-bottom: 1px solid var(--th-border); }
     .done { text-decoration: line-through; color: var(--th-muted); }
   `
 })
@@ -131,8 +128,9 @@ export class PantryPage {
   basics = computed(() => this.all().filter((i) => i.isBasic).map((i) => i.name));
   quick = computed(() => {
     const have = new Set(this.pantry.ids());
-    const byName = new Map(this.all().map((i) => [i.name.toLowerCase(), i]));
-    return QUICK.map((n) => byName.get(n)).filter((i): i is IngredientDto => !!i && !have.has(i.id)).slice(0, 12);
+    // Cele mai folosite ingrediente din rețetele publicate (calculate pe server, /api/meta).
+    return (this.meta.meta()?.popularIngredientIds ?? []).map((id) => this.byId().get(id))
+      .filter((i): i is IngredientDto => !!i && !have.has(i.id)).slice(0, 12);
   });
   doneCount = computed(() => this.shopping.items().filter((i) => i.done).length);
 

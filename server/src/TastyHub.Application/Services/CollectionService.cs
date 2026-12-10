@@ -38,8 +38,8 @@ public class CollectionService(IAppDbContext db, IClock clock, ICurrentUser curr
     {
         if (!isPublic) return;
         var level = await db.Members.Where(u => u.Id == Me).Select(u => u.Level).FirstAsync(ct);
-        if (level < LevelPolicy.Cook)
-            throw ValidationAppException.For("isPublic", $"Colecțiile publice se deblochează de la nivelul {levels.NameOf(LevelPolicy.Cook)}.");
+        if (level < LevelPolicy.PublicCollectionsLevel)
+            throw ValidationAppException.For("isPublic", $"Colecțiile publice se deblochează de la nivelul {levels.NameOf(LevelPolicy.PublicCollectionsLevel)}.");
     }
 
     public async Task<CollectionDto> CreateAsync(CollectionInput input, CancellationToken ct)

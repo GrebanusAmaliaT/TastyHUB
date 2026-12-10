@@ -1,22 +1,92 @@
 @use '@angular/material' as mat;
+@use 'theme-colors' as theme;
+@use 'breakpoints' as bp;
 
+// =====================================================================================
+// Paleta TastyHUB — singura sursă de culori a aplicației.
+// Tema Material 3 este generată din culoarea brandului (teracotă #b23c17, accent muștar #c58b00)
+// în src/styles/_theme-colors.scss. Componentele folosesc DOAR variabilele --th-* de mai jos
+// (nicio culoare scrisă direct în componente).
+// =====================================================================================
 html {
   color-scheme: light;
   @include mat.theme((
     color: (
-      primary: mat.$red-palette,
-      tertiary: mat.$orange-palette,
+      primary: theme.$primary-palette,
+      tertiary: theme.$tertiary-palette,
       theme-type: light,
     ),
     typography: Roboto,
     density: 0,
   ));
-  --th-accent: #b23c17;
-  --th-bg: #fffaf6;
-  --th-muted: #6b5b55;
-  --th-ok: #2e7d32;
-  --th-miss: #c62828;
-  --th-card-radius: 16px;
+
+  // --- Brand (din tema Material) ---
+  --th-primary: var(--mat-sys-primary);
+  --th-on-primary: var(--mat-sys-on-primary);
+  --th-primary-soft: var(--mat-sys-primary-container);
+  --th-on-primary-soft: var(--mat-sys-on-primary-container);
+  --th-primary-softer: color-mix(in srgb, var(--mat-sys-primary-container) 45%, var(--mat-sys-surface-container-lowest));
+  --th-accent: var(--mat-sys-tertiary);
+  --th-on-accent: var(--mat-sys-on-tertiary);
+  --th-accent-soft: var(--mat-sys-tertiary-container);
+  --th-on-accent-soft: var(--mat-sys-on-tertiary-container);
+
+  // --- Suprafețe și text ---
+  --th-bg: var(--mat-sys-surface);
+  --th-surface: var(--mat-sys-surface-container-lowest);
+  --th-surface-2: var(--mat-sys-surface-container);
+  --th-surface-3: var(--mat-sys-surface-container-highest);
+  --th-border: var(--mat-sys-outline-variant);
+  --th-border-strong: var(--mat-sys-outline);
+  --th-text: var(--mat-sys-on-surface);
+  --th-muted: var(--mat-sys-on-surface-variant);
+  --th-disabled: color-mix(in srgb, var(--mat-sys-on-surface) 38%, transparent);
+  --th-placeholder-icon: color-mix(in srgb, var(--mat-sys-primary) 45%, var(--mat-sys-surface-container-highest));
+
+  // --- Culori semantice (aceeași luminozitate, armonizate cu brandul) ---
+  --th-danger: var(--mat-sys-error);
+  --th-danger-soft: var(--mat-sys-error-container);
+  --th-on-danger-soft: var(--mat-sys-on-error-container);
+  --th-success: #2e7d32;
+  --th-success-soft: #dcefdc;
+  --th-on-success-soft: #1b4d20;
+  --th-warning: #b26b00;
+  --th-warning-soft: #ffeed9;
+  --th-on-warning-soft: #5f4100;
+  --th-info: #2f6f95;
+  --th-info-soft: #dcebf5;
+  --th-on-info-soft: #17425c;
+  --th-star: #dda022;
+  --th-medal-gold: #c58b00;
+  --th-medal-silver: #8a8d91;
+  --th-medal-bronze: #a0522d;
+
+  // --- Ilustrațiile categoriilor (rețete fără poză): fundal deschis + iconiță închisă, aceeași luminozitate ---
+  --th-cat-breakfast-bg: #fff1cc;   --th-cat-breakfast-fg: #8a6100;
+  --th-cat-soup-bg: #fde3d3;        --th-cat-soup-fg: #a8441d;
+  --th-cat-meat-bg: #f9d9d4;        --th-cat-meat-fg: #8f2f22;
+  --th-cat-fish-bg: #d8ecf6;        --th-cat-fish-fg: #2f6f95;
+  --th-cat-veggie-bg: #dff1dc;      --th-cat-veggie-fg: #2f6b27;
+  --th-cat-grains-bg: #f6ead2;      --th-cat-grains-fg: #82591a;
+  --th-cat-salad-bg: #e3f4d7;       --th-cat-salad-fg: #3f7322;
+  --th-cat-appetizer-bg: #efecd6;   --th-cat-appetizer-fg: #5c5a1f;
+  --th-cat-dessert-bg: #fbe0ea;     --th-cat-dessert-fg: #9a3d63;
+  --th-cat-default-bg: var(--th-surface-3);
+  --th-cat-default-fg: var(--th-placeholder-icon);
+
+  // --- Formă și umbre ---
+  --th-radius: 16px;
+  --th-radius-md: 12px;
+  --th-radius-sm: 8px;
+  --th-shadow-1: 0 1px 3px color-mix(in srgb, var(--mat-sys-shadow) 12%, transparent);
+  --th-shadow-2: 0 4px 14px color-mix(in srgb, var(--mat-sys-shadow) 16%, transparent);
+  --th-shadow-3: 0 8px 24px color-mix(in srgb, var(--mat-sys-shadow) 22%, transparent);
+
+  // --- Dimensiuni de layout ---
+  --th-topbar-height: 60px;
+  --th-bottomnav-height: 64px;
+  --th-page-max: 1120px;
+  --th-page-narrow: 720px;
 }
 
 html, body { height: 100%; }
@@ -24,18 +94,23 @@ body {
   margin: 0;
   font-family: Roboto, 'Helvetica Neue', Arial, sans-serif;
   background: var(--th-bg);
-  color: var(--mat-sys-on-surface);
+  color: var(--th-text);
   -webkit-text-size-adjust: 100%;
 }
 
-a { color: var(--th-accent); }
+a { color: var(--th-primary); }
 h1, h2, h3 { line-height: 1.25; }
 h1 { font-size: 1.6rem; margin: 0 0 12px; }
 h2 { font-size: 1.25rem; margin: 20px 0 10px; }
+img { max-width: 100%; }
 
-.page { max-width: 1120px; margin: 0 auto; padding: 16px 16px 96px; box-sizing: border-box; }
-.page.narrow { max-width: 720px; }
-@media (min-width: 900px) { .page { padding-bottom: 32px; } }
+.page {
+  max-width: var(--th-page-max); margin: 0 auto; box-sizing: border-box;
+  padding: 16px 16px calc(var(--th-bottomnav-height) + 32px);
+  @include bp.tablet-up { padding-left: 24px; padding-right: 24px; }
+  @include bp.desktop { padding-bottom: 32px; }
+}
+.page.narrow { max-width: var(--th-page-narrow); }
 
 .muted { color: var(--th-muted); }
 .small { font-size: 0.875rem; }
@@ -44,21 +119,22 @@ h2 { font-size: 1.25rem; margin: 20px 0 10px; }
 .stack { display: flex; flex-direction: column; gap: 12px; }
 .full { width: 100%; }
 .center { text-align: center; }
-.ok { color: var(--th-ok); }
-.miss { color: var(--th-miss); }
+.ok { color: var(--th-success); }
+.miss { color: var(--th-danger); }
+.verified { color: var(--th-info); }
 
 .card-grid {
   display: grid;
   gap: 16px;
-  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  grid-template-columns: 1fr;
+  @include bp.tablet-up { grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); }
 }
-@media (max-width: 599px) { .card-grid { grid-template-columns: 1fr; } }
 
 .panel {
-  background: #fff;
-  border-radius: var(--th-card-radius);
+  background: var(--th-surface);
+  border-radius: var(--th-radius);
   padding: 16px;
-  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+  box-shadow: var(--th-shadow-1);
   margin-bottom: 16px;
 }
 
@@ -69,23 +145,23 @@ h2 { font-size: 1.25rem; margin: 20px 0 10px; }
   mat-icon { font-size: 48px; width: 48px; height: 48px; opacity: 0.6; }
 }
 
-.field-error { color: var(--mat-sys-error); font-size: 0.8rem; margin-top: -8px; margin-bottom: 8px; }
+.field-error { color: var(--th-danger); font-size: 0.8rem; margin-top: -8px; margin-bottom: 8px; }
 .form-error {
-  background: #fdecea; color: #8a1c1c; border-radius: 8px; padding: 10px 12px; margin-bottom: 12px;
+  background: var(--th-danger-soft); color: var(--th-on-danger-soft); border-radius: var(--th-radius-sm); padding: 10px 12px; margin-bottom: 12px;
 }
-.info-box { background: #fff4e5; border-radius: 8px; padding: 10px 12px; margin-bottom: 12px; }
+.info-box { background: var(--th-warning-soft); color: var(--th-on-warning-soft); border-radius: var(--th-radius-sm); padding: 10px 12px; margin-bottom: 12px; }
 
-button.big { min-height: 48px; }
+button.big, a.big { min-height: 48px; }
 .chip-list { display: flex; flex-wrap: wrap; gap: 6px; }
 .tag {
   display: inline-flex; align-items: center; gap: 4px;
-  background: #f4e7e1; color: #5d2a17; border-radius: 999px; padding: 2px 10px; font-size: 0.8rem;
+  background: var(--th-primary-soft); color: var(--th-on-primary-soft); border-radius: 999px; padding: 2px 10px; font-size: 0.8rem;
 }
-.tag.green { background: #e6f4ea; color: #1e5b26; }
-.tag.red { background: #fdecea; color: #8a1c1c; }
-.tag.gold { background: #fff3c4; color: #6d5200; }
+.tag.green { background: var(--th-success-soft); color: var(--th-on-success-soft); }
+.tag.red { background: var(--th-danger-soft); color: var(--th-on-danger-soft); }
+.tag.gold { background: var(--th-accent-soft); color: var(--th-on-accent-soft); }
 
-.snack-success { --mat-snack-bar-container-color: #2e7d32; }
-.snack-error { --mat-snack-bar-container-color: #b3261e; }
+.snack-success { --mat-snack-bar-container-color: var(--th-success); --mat-snack-bar-supporting-text-color: var(--th-on-primary); }
+.snack-error { --mat-snack-bar-container-color: var(--th-danger); --mat-snack-bar-supporting-text-color: var(--th-on-primary); }
 
 mat-form-field { width: 100%; }

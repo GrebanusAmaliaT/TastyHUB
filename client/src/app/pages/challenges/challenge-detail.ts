@@ -10,7 +10,7 @@ import { ChallengeDetailDto, ChallengeEntryDto } from '../../api/models';
 import { AuthStore } from '../../core/auth.store';
 import { parseError } from '../../core/errors';
 import { countdown, plural, recipeLink } from '../../core/format';
-import { Ui } from '../../core/ui.service';
+import { Ui, DIALOG } from '../../core/ui.service';
 import { EnterChallengeDialog } from './enter-dialog';
 import { PHASE_CLASS, RULE_ICON, formatDate, injectNow } from './challenge-common';
 
@@ -125,25 +125,25 @@ import { PHASE_CLASS, RULE_ICON, formatDate, injectNow } from './challenge-commo
   styles: `
     .back { display: inline-flex; align-items: center; gap: 4px; margin-bottom: 12px; text-decoration: none; }
     h1 { margin: 10px 0 4px; }
-    .verified { color: #1976d2; }
-    .rule { display: flex; gap: 10px; align-items: center; background: #fbe9e2; border-radius: 10px; padding: 10px 12px; margin: 12px 0; }
-    .rule mat-icon { color: var(--th-accent); }
+    .verified { color: var(--th-info); }
+    .rule { display: flex; gap: 10px; align-items: center; background: var(--th-primary-soft); border-radius: 10px; padding: 10px 12px; margin: 12px 0; }
+    .rule mat-icon { color: var(--th-primary); }
     .facts { display: flex; flex-wrap: wrap; gap: 6px 16px; color: var(--th-muted); }
-    .prizes { margin-top: 8px; color: #6d5200; }
+    .prizes { margin-top: 8px; color: var(--th-on-accent-soft); }
     .actions { display: flex; flex-wrap: wrap; gap: 10px; margin: 16px 0 4px; align-items: center; }
     .ranking { list-style: none; padding: 0; margin: 0; }
-    .ranking li { display: flex; gap: 12px; align-items: center; padding: 10px 4px; border-bottom: 1px solid #f0e6e1; }
-    .ranking li.mine { background: #fff8e1; }
+    .ranking li { display: flex; gap: 12px; align-items: center; padding: 10px 4px; border-bottom: 1px solid var(--th-border); }
+    .ranking li.mine { background: var(--th-accent-soft); }
     .rank { width: 28px; text-align: center; font-weight: 700; color: var(--th-muted); }
     .info { flex: 1; min-width: 0; }
     .info a { font-weight: 600; text-decoration: none; }
     .count { white-space: nowrap; font-weight: 600; }
     .podium { display: flex; flex-direction: column; gap: 8px; }
-    .place { display: flex; gap: 12px; align-items: center; padding: 10px; border-radius: 10px; background: #faf5f2; text-decoration: none; color: inherit; }
+    .place { display: flex; gap: 12px; align-items: center; padding: 10px; border-radius: 10px; background: var(--th-surface-2); text-decoration: none; color: inherit; }
     .place > div { flex: 1; }
-    .medal { width: 32px; height: 32px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: 700; color: #fff; background: #b08d57; }
-    .p1 .medal { background: #d4a017; } .p2 .medal { background: #9e9e9e; } .p3 .medal { background: #a0522d; }
-    .pts { color: #2e7d32; font-weight: 600; }
+    .medal { width: 32px; height: 32px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: 700; color: var(--th-on-primary); background: var(--th-muted); }
+    .p1 .medal { background: var(--th-medal-gold); } .p2 .medal { background: var(--th-medal-silver); } .p3 .medal { background: var(--th-medal-bronze); }
+    .pts { color: var(--th-success); font-weight: 600; }
     mat-spinner { margin: 32px auto; }
   `
 })
@@ -201,7 +201,7 @@ export class ChallengeDetailPage {
   openEnter() {
     const c = this.detail()!.challenge;
     this.dialog.open(EnterChallengeDialog, {
-      data: { challengeId: c.id, title: c.title, ruleText: c.ruleText }, width: '520px', maxWidth: '95vw'
+      data: { challengeId: c.id, title: c.title, ruleText: c.ruleText }, ...DIALOG.lg
     }).afterClosed().subscribe((entry) => {
       if (entry) {
         this.ui.ok(`„${entry.recipe.title}” a fost înscrisă în provocare.`);

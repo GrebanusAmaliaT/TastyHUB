@@ -60,11 +60,12 @@ import { AdminApplications } from './admin-applications';
     </div>
   `,
   styles: `
+    @use 'breakpoints' as bp;
     .stats { display: grid; grid-template-columns: repeat(auto-fill, minmax(130px, 1fr)); gap: 10px; margin-bottom: 16px; }
-    .stat { background: #fff; border-radius: 12px; padding: 10px 12px; box-shadow: 0 1px 2px rgba(0,0,0,.08); display: flex; flex-direction: column; font-size: .85rem; color: var(--th-muted); }
-    .stat .n { font-size: 1.5rem; font-weight: 700; color: #333; }
-    .stat.warn .n { color: var(--th-accent); }
-    @media (max-width: 599px) { .stats { grid-template-columns: repeat(2, 1fr); } }
+    .stat { background: var(--th-surface); border-radius: 12px; padding: 10px 12px; box-shadow: var(--th-shadow-1); display: flex; flex-direction: column; font-size: .85rem; color: var(--th-muted); }
+    .stat .n { font-size: 1.5rem; font-weight: 700; color: var(--th-text); }
+    .stat.warn .n { color: var(--th-primary); }
+    @include bp.phone { .stats { grid-template-columns: repeat(2, 1fr); } }
     .tabs { margin-top: 8px; }
   `
 })

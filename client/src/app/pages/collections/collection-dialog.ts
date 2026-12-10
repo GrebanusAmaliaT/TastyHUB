@@ -1,4 +1,5 @@
 import { Component, inject, signal } from '@angular/core';
+import { MetaStore } from '../../core/meta.store';
 import { FormBuilder, ReactiveFormsModule } from '@angular/forms';
 import { MAT_DIALOG_DATA, MatDialogModule, MatDialogRef } from '@angular/material/dialog';
 import { MatButtonModule } from '@angular/material/button';
@@ -34,7 +35,7 @@ export interface CollectionDialogData {
         <mat-slide-toggle formControlName="isPublic" data-test="collection-public">Colecție publică</mat-slide-toggle>
         <p class="muted small">
           @if (data.canPublic) { Colecțiile publice apar pe profilul tău și pot fi văzute de oricine. }
-          @else { Colecțiile publice se deblochează de la nivelul Bucătar (150 de puncte). }
+          @else if (meta.publicCollectionsLevel(); as l) { Colecțiile publice se deblochează de la nivelul {{ l.name }} ({{ l.threshold }} de puncte). }
         </p>
         @if (err('isPublic'); as e) { <div class="field-error">{{ e }}</div> }
       </mat-dialog-content>
@@ -46,6 +47,8 @@ export interface CollectionDialogData {
   `
 })
 export class CollectionDialog {
+  meta = inject(MetaStore);
+  private metaLoad = this.meta.loadMeta().catch(() => undefined);
   data = inject<CollectionDialogData>(MAT_DIALOG_DATA);
   private ref = inject(MatDialogRef<CollectionDialog, CollectionDto>);
   private api = inject(Api);

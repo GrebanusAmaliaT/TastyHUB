@@ -58,16 +58,16 @@ const ICONS: Record<string, string> = {
     .head h1 { margin: 0; }
     .head { margin-bottom: 12px; }
     .list { padding: 0; overflow: hidden; }
-    .item { display: flex; gap: 12px; align-items: flex-start; width: 100%; padding: 14px 16px; border: 0; border-bottom: 1px solid #f2ebe7;
-      background: #fff; text-align: left; font: inherit; color: inherit; cursor: pointer; min-height: 56px; }
+    .item { display: flex; gap: 12px; align-items: flex-start; width: 100%; padding: 14px 16px; border: 0; border-bottom: 1px solid var(--th-border);
+      background: var(--th-surface); text-align: left; font: inherit; color: inherit; cursor: pointer; min-height: 56px; }
     .item:last-child { border-bottom: 0; }
-    .item:hover { background: #fdf7f4; }
-    .item.unread { background: #fff3ec; }
+    .item:hover { background: var(--th-surface-2); }
+    .item.unread { background: var(--th-primary-softer); }
     .item.unread .msg { font-weight: 600; }
-    .ic { color: var(--th-accent); flex: none; }
-    .ic.insigna, .ic.nivel { color: #b8860b; } .ic.provocare { color: #6a1b9a; } .ic.reteta_stearsa { color: #c62828; }
+    .ic { color: var(--th-primary); flex: none; }
+    .ic.insigna, .ic.nivel { color: var(--th-medal-gold); } .ic.provocare { color: var(--th-accent); } .ic.reteta_stearsa { color: var(--th-danger); }
     .body { display: flex; flex-direction: column; gap: 2px; flex: 1; min-width: 0; }
-    .dot { width: 10px; height: 10px; border-radius: 50%; background: var(--th-accent); flex: none; margin-top: 6px; }
+    .dot { width: 10px; height: 10px; border-radius: 50%; background: var(--th-primary); flex: none; margin-top: 6px; }
   `
 })
 export class NotificationsPage implements OnInit {

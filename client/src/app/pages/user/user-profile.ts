@@ -74,15 +74,15 @@ import { RecipeCard } from '../../shared/recipe-card';
   `,
   styles: `
     .head { display: flex; gap: 14px; align-items: flex-start; flex-wrap: wrap; }
-    .avatar { width: 64px; height: 64px; border-radius: 50%; background: #f4e7e1; display: flex; align-items: center; justify-content: center; flex: none; }
-    .avatar mat-icon { font-size: 40px; width: 40px; height: 40px; color: var(--th-accent); }
+    .avatar { width: 64px; height: 64px; border-radius: 50%; background: var(--th-surface-2); display: flex; align-items: center; justify-content: center; flex: none; }
+    .avatar mat-icon { font-size: 40px; width: 40px; height: 40px; color: var(--th-primary); }
     .who { flex: 1; min-width: 200px; display: flex; flex-direction: column; gap: 4px; }
     .who h1 { margin: 0; display: flex; align-items: center; gap: 6px; }
-    .verified { color: #1976d2; }
+    .verified { color: var(--th-info); }
     .tag { align-self: flex-start; }
     .cols { display: grid; gap: 12px; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); }
     .col { display: flex; gap: 10px; align-items: center; text-decoration: none; color: inherit; margin: 0; }
-    .col mat-icon { color: var(--th-accent); }
+    .col mat-icon { color: var(--th-primary); }
   `
 })
 export class UserProfilePage {

@@ -1,3 +1,5 @@
+@use 'breakpoints' as bp;
+
 .ingredients .head { margin-bottom: 8px; }
 mat-chip-set { display: block; margin: 8px 0; }
 .k-row { display: flex; flex-direction: column; margin-top: 8px; }
@@ -15,7 +17,7 @@ mat-chip-set { display: block; margin: 8px 0; }
 .close-filters { width: 100%; margin-top: 8px; }
 .summary { margin: 4px 0 12px; }
 mat-paginator { margin-top: 16px; background: transparent; }
-@media (min-width: 900px) {
+@include bp.desktop {
   .layout { grid-template-columns: 280px 1fr; align-items: start; }
   .filters { display: block; position: sticky; top: 76px; }
   .filters-btn, .close-filters { display: none; }

@@ -39,6 +39,7 @@ export type { MapFreeTextInput } from './models/map-free-text-input';
 export type { MeDto } from './models/me-dto';
 export type { MetaDto } from './models/meta-dto';
 export type { NotificationDto } from './models/notification-dto';
+export type { OptionDto } from './models/option-dto';
 export type { PagedResultOfAdminUserDto } from './models/paged-result-of-admin-user-dto';
 export type { PagedResultOfIngredientDto } from './models/paged-result-of-ingredient-dto';
 export type { PagedResultOfPointTransactionDto } from './models/paged-result-of-point-transaction-dto';

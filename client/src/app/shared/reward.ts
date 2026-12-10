@@ -34,9 +34,9 @@ import { CookResultDto } from '../api/models';
     </mat-dialog-actions>
   `,
   styles: `
-    .points { font-size: 1.6rem; font-weight: 700; color: #2e7d32; margin: 8px 0; }
+    .points { font-size: 1.6rem; font-weight: 700; color: var(--th-success); margin: 8px 0; }
     .badge { font-size: 1.05rem; }
-    .badge mat-icon { color: #b8860b; }
+    .badge mat-icon { color: var(--th-medal-gold); }
   `
 })
 export class RewardDialog {

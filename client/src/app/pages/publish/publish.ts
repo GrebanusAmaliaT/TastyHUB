@@ -23,7 +23,7 @@ import { MetaStore } from '../../core/meta.store';
 import { Ui } from '../../core/ui.service';
 import { parseError } from '../../core/errors';
 import { RecipeLimits, V } from '../../core/validators';
-import { COST, DIFFICULTY, minutes, recipeLink, relativeTime } from '../../core/format';
+import { minutes, recipeLink, relativeTime } from '../../core/format';
 import { errorOf } from '../../shared/field-error';
 import { IngredientPicker } from '../../shared/ingredient-picker';
 
@@ -93,8 +93,6 @@ export class PublishPage implements OnInit, OnDestroy {
 
   stepper = viewChild<MatStepper>('stepper');
   errorOf = errorOf;
-  DIFFICULTY = DIFFICULTY;
-  COST = COST;
   minutes = minutes;
 
   editId = computed(() => {

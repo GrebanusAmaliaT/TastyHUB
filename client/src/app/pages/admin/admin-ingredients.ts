@@ -11,7 +11,7 @@ import { Api } from '../../api/api';
 import { apiAdminIngredientsGet, apiAdminIngredientsIdDelete } from '../../api/functions';
 import { IngredientDto } from '../../api/models';
 import { MetaStore } from '../../core/meta.store';
-import { Ui } from '../../core/ui.service';
+import { Ui, DIALOG } from '../../core/ui.service';
 import { IngredientDialog, IngredientDialogData } from './ingredient-dialog';
 
 @Component({
@@ -122,7 +122,7 @@ export class AdminIngredients implements OnInit {
       categories: [...new Set(this.meta.ingredients().map((x) => x.category))].sort((a, b) => a.localeCompare(b, 'ro')),
       parentName: i?.parentId ? this.nameOf(i.parentId) : null
     };
-    const saved = await firstValueFrom(this.dialog.open(IngredientDialog, { data, maxWidth: '95vw', autoFocus: 'first-tabbable' }).afterClosed());
+    const saved = await firstValueFrom(this.dialog.open(IngredientDialog, { data, ...DIALOG.auto, autoFocus: 'first-tabbable' }).afterClosed());
     if (saved) {
       this.ui.ok(i ? 'Ingredientul a fost actualizat.' : 'Ingredientul a fost adăugat în dicționar.');
       this.meta.invalidateIngredients();

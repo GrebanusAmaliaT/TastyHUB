@@ -23,7 +23,7 @@ export interface ConfirmData {
       </button>
     </mat-dialog-actions>
   `,
-  styles: `.danger { --mat-button-filled-container-color: #b3261e; }`
+  styles: `.danger { --mat-button-filled-container-color: var(--th-danger); }`
 })
 export class ConfirmDialog {
   data = inject<ConfirmData>(MAT_DIALOG_DATA);

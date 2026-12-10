@@ -63,9 +63,9 @@
       <div class="group">
         <div class="glabel">Dificultate</div>
         <mat-chip-listbox multiple aria-label="Dificultate">
-          @for (d of [1, 2, 3]; track d) {
-            <mat-chip-option [selected]="f().difficulty.includes(d)" (click)="toggle('difficulty', d)" [attr.data-test]="'difficulty-' + d">
-              {{ ['', 'Ușoară', 'Medie', 'Dificilă'][d] }}</mat-chip-option>
+          @for (d of meta.difficulties(); track d.value) {
+            <mat-chip-option [selected]="f().difficulty.includes(d.value)" (click)="toggle('difficulty', d.value)" [attr.data-test]="'difficulty-' + d.value">
+              {{ d.label }}</mat-chip-option>
           }
         </mat-chip-listbox>
       </div>
@@ -73,8 +73,8 @@
       <div class="group">
         <div class="glabel">Cost</div>
         <mat-chip-listbox multiple aria-label="Cost">
-          @for (c of [1, 2, 3]; track c) {
-            <mat-chip-option [selected]="f().cost.includes(c)" (click)="toggle('cost', c)">{{ ['', 'Ieftină', 'Medie', 'Scumpă'][c] }}</mat-chip-option>
+          @for (c of meta.costs(); track c.value) {
+            <mat-chip-option [selected]="f().cost.includes(c.value)" (click)="toggle('cost', c.value)">{{ c.label }}</mat-chip-option>
           }
         </mat-chip-listbox>
       </div>

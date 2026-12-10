@@ -50,7 +50,7 @@ public class ProfileService(IAppDbContext db, IClock clock, ICurrentUser current
             next, next is null ? null : levels.NameOf(u.Level + 1), levels.Progress(u.TotalPoints), antiWaste, cooked,
             await BadgesAsync(me, ct), recipes, app is null ? null : AppDto(app),
             !isInfluencer && (app is null || app.Status != ApplicationStatus.Pending),
-            u.Level >= LevelPolicy.SousChef, u.Level >= LevelPolicy.Cook);
+            u.Level >= LevelPolicy.ThemeProposalLevel, u.Level >= LevelPolicy.PublicCollectionsLevel);
     }
 
     public InfluencerApplicationDto AppDto(InfluencerApplication a) =>
@@ -137,7 +137,7 @@ public class ProfileService(IAppDbContext db, IClock clock, ICurrentUser current
     /// <summary>Pagina „Bucătarii comunității” (nivel Chef executiv).</summary>
     public async Task<List<UserSummaryDto>> CommunityChefsAsync(CancellationToken ct)
     {
-        var list = await db.Members.AsNoTracking().Where(u => u.Level >= LevelPolicy.ExecutiveChef && u.DeletedAt == null && !u.IsSuspended)
+        var list = await db.Members.AsNoTracking().Where(u => u.Level >= LevelPolicy.CommunityChefLevel && u.DeletedAt == null && !u.IsSuspended)
             .OrderByDescending(u => u.TotalPoints).Take(50).ToListAsync(ct);
         return list.Select(mapper.User).ToList();
     }

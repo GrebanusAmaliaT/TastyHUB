@@ -6,6 +6,8 @@ public record LevelDefinition(int Index, string Name, int Threshold, string Unlo
 public class LevelPolicy
 {
     public const int Apprentice = 0, Cook = 1, SousChef = 2, Chef = 3, ExecutiveChef = 4;
+    /// <summary>Beneficiile nivelurilor (3.7.b): colecții publice de la Bucătar, propuneri de teme de la Sous-chef.</summary>
+    public const int PublicCollectionsLevel = Cook, ThemeProposalLevel = SousChef, CommunityChefLevel = ExecutiveChef;
 
     public static readonly LevelDefinition[] Defaults =
     [

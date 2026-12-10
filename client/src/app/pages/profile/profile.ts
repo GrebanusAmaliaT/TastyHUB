@@ -237,35 +237,36 @@ const BADGE_ICONS: Record<string, string> = {
     </div>
   `,
   styles: `
+    @use 'breakpoints' as bp;
     .head { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; }
-    .avatar { width: 64px; height: 64px; border-radius: 50%; background: #f4e7e1; display: flex; align-items: center; justify-content: center; }
-    .avatar mat-icon { font-size: 40px; width: 40px; height: 40px; color: var(--th-accent); }
+    .avatar { width: 64px; height: 64px; border-radius: 50%; background: var(--th-surface-2); display: flex; align-items: center; justify-content: center; }
+    .avatar mat-icon { font-size: 40px; width: 40px; height: 40px; color: var(--th-primary); }
     .who { flex: 1; min-width: 180px; } .who h1 { margin: 0; display: flex; align-items: center; gap: 6px; }
-    .verified { color: #1976d2; }
+    .verified { color: var(--th-info); }
     .level { display: flex; flex-direction: column; gap: 10px; }
-    .level-name { font-size: 1.4rem; font-weight: 700; color: var(--th-accent); }
+    .level-name { font-size: 1.4rem; font-weight: 700; color: var(--th-primary); }
     .pts strong { font-size: 1.4rem; }
     .stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin-top: 6px; }
-    .stat { display: flex; flex-direction: column; align-items: center; text-align: center; background: #fbf3ee; border-radius: 12px; padding: 10px 4px; font-size: .8rem; }
-    .stat strong { font-size: 1.3rem; } .stat mat-icon { color: var(--th-accent); }
+    .stat { display: flex; flex-direction: column; align-items: center; text-align: center; background: var(--th-surface-2); border-radius: 12px; padding: 10px 4px; font-size: .8rem; }
+    .stat strong { font-size: 1.3rem; } .stat mat-icon { color: var(--th-primary); }
     .badges { display: grid; gap: 10px; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); }
-    .badge { display: flex; gap: 10px; align-items: flex-start; border: 1px solid #f0e2da; border-radius: 12px; padding: 10px; }
-    .badge mat-icon { font-size: 32px; width: 32px; height: 32px; color: #b8860b; flex: none; }
-    .badge mat-icon.bronze { color: #a0522d; } .badge mat-icon.silver { color: #8a8d91; } .badge mat-icon.gold { color: #d4a017; }
-    .badge.locked { opacity: .55; } .badge.locked mat-icon { color: #999; }
+    .badge { display: flex; gap: 10px; align-items: flex-start; border: 1px solid var(--th-border); border-radius: 12px; padding: 10px; }
+    .badge mat-icon { font-size: 32px; width: 32px; height: 32px; color: var(--th-medal-gold); flex: none; }
+    .badge mat-icon.bronze { color: var(--th-medal-bronze); } .badge mat-icon.silver { color: var(--th-medal-silver); } .badge mat-icon.gold { color: var(--th-medal-gold); }
+    .badge.locked { opacity: .55; } .badge.locked mat-icon { color: var(--th-disabled); }
     .b-name { font-weight: 600; }
     .stats-simple { display: flex; gap: 20px; flex-wrap: wrap; }
     .tabs { padding: 0; } .tab-body { padding: 16px; }
     .mine { display: flex; flex-direction: column; }
-    .tx { display: flex; gap: 12px; align-items: center; padding: 10px 0; border-bottom: 1px solid #f2ebe7; }
-    .amt { font-weight: 700; color: #2e7d32; min-width: 44px; text-align: right; } .amt.neg { color: #c62828; }
+    .tx { display: flex; gap: 12px; align-items: center; padding: 10px 0; border-bottom: 1px solid var(--th-border); }
+    .amt { font-weight: 700; color: var(--th-success); min-width: 44px; text-align: right; } .amt.neg { color: var(--th-danger); }
     .tx-body { flex: 1; min-width: 0; } .when { white-space: nowrap; }
     .settings h3 { margin-top: 24px; }
     .setting p { margin: 6px 0 0; }
     .levels { display: flex; flex-direction: column; gap: 6px; }
-    .lvl { padding: 8px 10px; border-radius: 8px; background: #faf6f3; } .lvl.current { background: #fbe0d4; border-left: 4px solid var(--th-accent); }
-    .danger { color: #b3261e; } .danger-title { color: #b3261e; }
-    @media (max-width: 599px) { .when { display: none; } }
+    .lvl { padding: 8px 10px; border-radius: 8px; background: var(--th-surface-2); } .lvl.current { background: var(--th-primary-soft); border-left: 4px solid var(--th-primary); }
+    .danger { color: var(--th-danger); } .danger-title { color: var(--th-danger); }
+    @include bp.phone { .when { display: none; } }
   `
 })
 export class ProfilePage implements OnInit {

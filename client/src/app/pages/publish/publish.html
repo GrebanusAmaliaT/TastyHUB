@@ -65,7 +65,7 @@
           <div class="toggle-field">
             <span class="label">Dificultate</span>
             <mat-button-toggle-group formControlName="difficulty" aria-label="Dificultate" data-test="recipe-difficulty">
-              @for (d of [1, 2, 3]; track d) { <mat-button-toggle [value]="d">{{ DIFFICULTY[d] }}</mat-button-toggle> }
+              @for (d of metaStore.difficulties(); track d.value) { <mat-button-toggle [value]="d.value">{{ d.label }}</mat-button-toggle> }
             </mat-button-toggle-group>
             <div class="field-error">{{ about.controls.difficulty.touched ? errorOf(about.controls.difficulty) : '' }}</div>
           </div>
@@ -73,7 +73,7 @@
           <div class="toggle-field">
             <span class="label">Cost</span>
             <mat-button-toggle-group formControlName="costLevel" aria-label="Cost" data-test="recipe-cost">
-              @for (d of [1, 2, 3]; track d) { <mat-button-toggle [value]="d">{{ COST[d] }}</mat-button-toggle> }
+              @for (d of metaStore.costs(); track d.value) { <mat-button-toggle [value]="d.value">{{ d.label }}</mat-button-toggle> }
             </mat-button-toggle-group>
             <div class="field-error">{{ about.controls.costLevel.touched ? errorOf(about.controls.costLevel) : '' }}</div>
           </div>
@@ -220,8 +220,8 @@
           <div class="chip-list">
             <span class="tag">{{ categoryName() }}</span>
             @if (about.controls.prepMinutes.value) { <span class="tag">{{ minutes(+about.controls.prepMinutes.value) }}</span> }
-            <span class="tag">{{ DIFFICULTY[about.controls.difficulty.value ?? 0] }}</span>
-            <span class="tag">{{ COST[about.controls.costLevel.value ?? 0] }}</span>
+            <span class="tag">{{ metaStore.difficultyLabel(about.controls.difficulty.value) }}</span>
+            <span class="tag">{{ metaStore.costLabel(about.controls.costLevel.value) }}</span>
             <span class="tag">{{ about.controls.servings.value }} porții</span>
           </div>
           <p class="small">

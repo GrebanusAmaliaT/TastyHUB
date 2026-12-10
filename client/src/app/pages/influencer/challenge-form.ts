@@ -100,7 +100,8 @@ function ruleValueValidator(type: string): ValidatorFn | null {
       </div>
     </form>
   `,
-  styles: `.two { display: grid; grid-template-columns: 1fr; gap: 0 12px; } @media (min-width: 600px) { .two { grid-template-columns: 1fr 1fr; } }`
+  styles: `
+    @use 'breakpoints' as bp;.two { display: grid; grid-template-columns: 1fr; gap: 0 12px; } @include bp.tablet-up { .two { grid-template-columns: 1fr 1fr; } }`
 })
 export class ChallengeForm {
   created = output<ChallengeDto>();

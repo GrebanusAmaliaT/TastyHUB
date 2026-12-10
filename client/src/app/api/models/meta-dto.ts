@@ -4,10 +4,17 @@
 import { AllergenDto } from '../models/allergen-dto';
 import { CategoryDto } from '../models/category-dto';
 import { LevelDto } from '../models/level-dto';
+import { OptionDto } from '../models/option-dto';
 export interface MetaDto {
   allergens: Array<AllergenDto>;
+  antiWasteMinPercent: number;
   basicIngredientIds: Array<number>;
   categories: Array<CategoryDto>;
+  costs: Array<OptionDto>;
+  difficulties: Array<OptionDto>;
   levels: Array<LevelDto>;
+  popularIngredientIds: Array<number>;
+  publicCollectionsMinLevel: number;
+  themeProposalMinLevel: number;
   units: Array<string>;
 }

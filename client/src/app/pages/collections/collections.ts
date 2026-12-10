@@ -1,4 +1,5 @@
 import { Component, computed, inject, OnInit, signal } from '@angular/core';
+import { MetaStore } from '../../core/meta.store';
 import { RouterLink } from '@angular/router';
 import { firstValueFrom } from 'rxjs';
 import { MatDialog } from '@angular/material/dialog';
@@ -10,7 +11,7 @@ import { Api } from '../../api/api';
 import { apiCollectionsGet, apiCollectionsIdDelete } from '../../api/functions';
 import { CollectionDto } from '../../api/models';
 import { AuthStore } from '../../core/auth.store';
-import { Ui } from '../../core/ui.service';
+import { Ui, DIALOG } from '../../core/ui.service';
 import { plural } from '../../core/format';
 import { CollectionDialog, CollectionDialogData } from './collection-dialog';
 
@@ -61,20 +62,23 @@ import { CollectionDialog, CollectionDialogData } from './collection-dialog';
     </div>
   `,
   styles: `
+    @use 'breakpoints' as bp;
     .head h1 { margin: 0; }
     .grid { display: grid; gap: 16px; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); }
-    @media (max-width: 599px) { .grid { grid-template-columns: 1fr; } }
-    .col { background: #fff; border-radius: var(--th-card-radius); overflow: hidden; box-shadow: 0 1px 3px rgba(0,0,0,.1);
+    @include bp.phone { .grid { grid-template-columns: 1fr; } }
+    .col { background: var(--th-surface); border-radius: var(--th-radius); overflow: hidden; box-shadow: var(--th-shadow-1);
       display: grid; grid-template-columns: 1fr auto; }
-    .cover { grid-column: 1 / -1; aspect-ratio: 16 / 9; background: #f3e5dc; display: flex; align-items: center; justify-content: center; }
+    .cover { grid-column: 1 / -1; aspect-ratio: 16 / 9; background: var(--th-surface-3); display: flex; align-items: center; justify-content: center; }
     .cover img { width: 100%; height: 100%; object-fit: cover; }
-    .cover mat-icon { font-size: 44px; width: 44px; height: 44px; color: #c79a85; }
+    .cover mat-icon { font-size: 44px; width: 44px; height: 44px; color: var(--th-placeholder-icon); }
     .info { padding: 10px 12px; min-width: 0; }
     .name { font-weight: 600; color: inherit; text-decoration: none; font-size: 1.05rem; }
     .col button { align-self: center; margin-right: 4px; }
   `
 })
 export class CollectionsPage implements OnInit {
+  meta = inject(MetaStore);
+  private metaLoad = this.meta.loadMeta().catch(() => undefined);
   private api = inject(Api);
   private ui = inject(Ui);
   private dialog = inject(MatDialog);
@@ -83,7 +87,7 @@ export class CollectionsPage implements OnInit {
   items = signal<CollectionDto[]>([]);
   loading = signal(true);
   /** Colecțiile publice se deblochează de la nivelul Bucătar (nivelul 1); serverul verifică din nou. */
-  canPublic = computed(() => (this.auth.user()?.level ?? 0) >= 1);
+  canPublic = computed(() => this.meta.canMakePublicCollections(this.auth.user()?.level));
 
   ngOnInit() { void this.load(); }
 
@@ -100,7 +104,7 @@ export class CollectionsPage implements OnInit {
   count(n: number) { return plural(n, 'rețetă', 'rețete'); }
 
   private open(data: CollectionDialogData) {
-    return firstValueFrom(this.dialog.open(CollectionDialog, { data, width: '440px', maxWidth: '95vw' }).afterClosed());
+    return firstValueFrom(this.dialog.open(CollectionDialog, { data, ...DIALOG.md }).afterClosed());
   }
 
   async create() {

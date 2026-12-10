@@ -19,6 +19,7 @@ public static class Units
 
 public static class Labels
 {
-    public static string Difficulty(int d) => d switch { 1 => "Ușor", 2 => "Mediu", 3 => "Dificil", _ => "" };
-    public static string Cost(int c) => c switch { 1 => "Ieftin", 2 => "Mediu", 3 => "Scump", _ => "" };
+    // Etichetele pentru rețete (substantiv feminin: „rețetă ușoară”), trimise clientului prin /api/meta.
+    public static string Difficulty(int d) => d switch { 1 => "Ușoară", 2 => "Medie", 3 => "Dificilă", _ => "" };
+    public static string Cost(int c) => c switch { 1 => "Ieftină", 2 => "Medie", 3 => "Scumpă", _ => "" };
 }
