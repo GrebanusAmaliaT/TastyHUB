@@ -1,11 +1,13 @@
 @use '@angular/material' as mat;
 @use 'theme-colors' as theme;
 @use 'breakpoints' as bp;
+@use 'sass:map';
 
 // =====================================================================================
 // Paleta TastyHUB — singura sursă de culori a aplicației.
-// Tema Material 3 este generată din culoarea brandului (teracotă #b23c17, accent muștar #c58b00)
-// în src/styles/_theme-colors.scss. Componentele folosesc DOAR variabilele --th-* de mai jos
+// Regula 60-30-10: ~60% fundal neutru cald (crem), ~30% suprafețe albe + text închis,
+// ~10% culoarea brandului (roșu-roșie #e4572e) doar pe acțiuni și stări active; galbenul (#f2a900)
+// apare punctual (stele, „Rețeta săptămânii”). Tema Material 3 este generată în src/styles/_theme-colors.scss. Componentele folosesc DOAR variabilele --th-* de mai jos
 // (nicio culoare scrisă direct în componente).
 // =====================================================================================
 html {
@@ -21,18 +23,29 @@ html {
   ));
 
   // --- Brand (din tema Material) ---
+  // Butoanele folosesc tonul 50 (mai viu decât tonul 40 implicit din M3, contrast bun cu textul alb).
+  --mat-sys-primary: #{map.get(theme.$primary-palette, 50)};
   --th-primary: var(--mat-sys-primary);
   --th-on-primary: var(--mat-sys-on-primary);
-  --th-primary-soft: var(--mat-sys-primary-container);
-  --th-on-primary-soft: var(--mat-sys-on-primary-container);
-  --th-primary-softer: color-mix(in srgb, var(--mat-sys-primary-container) 45%, var(--mat-sys-surface-container-lowest));
-  --th-accent: var(--mat-sys-tertiary);
-  --th-on-accent: var(--mat-sys-on-tertiary);
-  --th-accent-soft: var(--mat-sys-tertiary-container);
-  --th-on-accent-soft: var(--mat-sys-on-tertiary-container);
+  --th-primary-strong: #{map.get(theme.$primary-palette, 40)};
+  --th-primary-soft: #{map.get(theme.$primary-palette, 90)};
+  --th-on-primary-soft: #{map.get(theme.$primary-palette, 30)};
+  --th-primary-softer: #{map.get(theme.$primary-palette, 95)};
+  --th-accent: #{map.get(theme.$tertiary-palette, 80)};
+  --th-on-accent: #{map.get(theme.$tertiary-palette, 10)};
+  --th-accent-soft: #{map.get(theme.$tertiary-palette, 90)};
+  --th-on-accent-soft: #{map.get(theme.$tertiary-palette, 30)};
+
+  // --- Selecții în componentele Material: nuanța deschisă a brandului ---
+  --mat-button-toggle-selected-state-background-color: var(--th-primary-soft);
+  --mat-button-toggle-selected-state-text-color: var(--th-on-primary-soft);
+  --mat-chip-elevated-selected-container-color: var(--th-primary-soft);
+  --mat-chip-selected-label-text-color: var(--th-on-primary-soft);
+  --mat-chip-with-icon-selected-icon-color: var(--th-on-primary-soft);
+  --mat-chip-selected-trailing-icon-color: var(--th-on-primary-soft);
 
   // --- Suprafețe și text ---
-  --th-bg: var(--mat-sys-surface);
+  --th-bg: #{map.get(theme.$primary-palette, neutral, 98)};
   --th-surface: var(--mat-sys-surface-container-lowest);
   --th-surface-2: var(--mat-sys-surface-container);
   --th-surface-3: var(--mat-sys-surface-container-highest);
@@ -41,7 +54,7 @@ html {
   --th-text: var(--mat-sys-on-surface);
   --th-muted: var(--mat-sys-on-surface-variant);
   --th-disabled: color-mix(in srgb, var(--mat-sys-on-surface) 38%, transparent);
-  --th-placeholder-icon: color-mix(in srgb, var(--mat-sys-primary) 45%, var(--mat-sys-surface-container-highest));
+  --th-placeholder-icon: var(--th-on-primary);
 
   // --- Culori semantice (aceeași luminozitate, armonizate cu brandul) ---
   --th-danger: var(--mat-sys-error);
@@ -56,23 +69,23 @@ html {
   --th-info: #2f6f95;
   --th-info-soft: #dcebf5;
   --th-on-info-soft: #17425c;
-  --th-star: #dda022;
-  --th-medal-gold: #c58b00;
+  --th-star: #{map.get(theme.$tertiary-palette, 70)};
+  --th-medal-gold: #{map.get(theme.$tertiary-palette, 60)};
   --th-medal-silver: #8a8d91;
   --th-medal-bronze: #a0522d;
 
-  // --- Ilustrațiile categoriilor (rețete fără poză): fundal deschis + iconiță închisă, aceeași luminozitate ---
-  --th-cat-breakfast-bg: #fff1cc;   --th-cat-breakfast-fg: #8a6100;
-  --th-cat-soup-bg: #fde3d3;        --th-cat-soup-fg: #a8441d;
-  --th-cat-meat-bg: #f9d9d4;        --th-cat-meat-fg: #8f2f22;
-  --th-cat-fish-bg: #d8ecf6;        --th-cat-fish-fg: #2f6f95;
-  --th-cat-veggie-bg: #dff1dc;      --th-cat-veggie-fg: #2f6b27;
-  --th-cat-grains-bg: #f6ead2;      --th-cat-grains-fg: #82591a;
-  --th-cat-salad-bg: #e3f4d7;       --th-cat-salad-fg: #3f7322;
-  --th-cat-appetizer-bg: #efecd6;   --th-cat-appetizer-fg: #5c5a1f;
-  --th-cat-dessert-bg: #fbe0ea;     --th-cat-dessert-fg: #9a3d63;
-  --th-cat-default-bg: var(--th-surface-3);
-  --th-cat-default-fg: var(--th-placeholder-icon);
+  // --- Ilustrațiile categoriilor (rețete fără poză): tonuri de mijloc, „culori de mâncare”, iconiță albă ---
+  --th-cat-breakfast-bg: #e3a33b;   --th-cat-breakfast-fg: #ffffff;
+  --th-cat-soup-bg: #d9763f;        --th-cat-soup-fg: #ffffff;
+  --th-cat-meat-bg: #b8503f;        --th-cat-meat-fg: #ffffff;
+  --th-cat-fish-bg: #4a7fa3;        --th-cat-fish-fg: #ffffff;
+  --th-cat-veggie-bg: #5a9a62;      --th-cat-veggie-fg: #ffffff;
+  --th-cat-grains-bg: #b98d52;      --th-cat-grains-fg: #ffffff;
+  --th-cat-salad-bg: #82a656;       --th-cat-salad-fg: #ffffff;
+  --th-cat-appetizer-bg: #9b7b58;   --th-cat-appetizer-fg: #ffffff;
+  --th-cat-dessert-bg: #c4637f;     --th-cat-dessert-fg: #ffffff;
+  --th-cat-default-bg: #{map.get(theme.$primary-palette, neutral, 60)};
+  --th-cat-default-fg: #ffffff;
 
   // --- Formă și umbre ---
   --th-radius: 16px;
@@ -98,7 +111,7 @@ body {
   -webkit-text-size-adjust: 100%;
 }
 
-a { color: var(--th-primary); }
+a { color: var(--th-primary-strong); }
 h1, h2, h3 { line-height: 1.25; }
 h1 { font-size: 1.6rem; margin: 0 0 12px; }
 h2 { font-size: 1.25rem; margin: 20px 0 10px; }
@@ -155,7 +168,7 @@ button.big, a.big { min-height: 48px; }
 .chip-list { display: flex; flex-wrap: wrap; gap: 6px; }
 .tag {
   display: inline-flex; align-items: center; gap: 4px;
-  background: var(--th-primary-soft); color: var(--th-on-primary-soft); border-radius: 999px; padding: 2px 10px; font-size: 0.8rem;
+  background: var(--th-primary-soft); color: var(--th-on-primary-soft); border-radius: 999px; padding: 2px 10px; font-size: 0.8rem; font-weight: 500;
 }
 .tag.green { background: var(--th-success-soft); color: var(--th-on-success-soft); }
 .tag.red { background: var(--th-danger-soft); color: var(--th-on-danger-soft); }

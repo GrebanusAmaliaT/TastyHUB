@@ -68,7 +68,7 @@ import { CollectionDialog, CollectionDialogData } from './collection-dialog';
     @include bp.phone { .grid { grid-template-columns: 1fr; } }
     .col { background: var(--th-surface); border-radius: var(--th-radius); overflow: hidden; box-shadow: var(--th-shadow-1);
       display: grid; grid-template-columns: 1fr auto; }
-    .cover { grid-column: 1 / -1; aspect-ratio: 16 / 9; background: var(--th-surface-3); display: flex; align-items: center; justify-content: center; }
+    .cover { grid-column: 1 / -1; aspect-ratio: 16 / 9; background: var(--th-cat-default-bg); display: flex; align-items: center; justify-content: center; }
     .cover img { width: 100%; height: 100%; object-fit: cover; }
     .cover mat-icon { font-size: 44px; width: 44px; height: 44px; color: var(--th-placeholder-icon); }
     .info { padding: 10px 12px; min-width: 0; }

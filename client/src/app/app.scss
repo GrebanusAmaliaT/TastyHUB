@@ -4,11 +4,14 @@
 .topbar {
   position: sticky; top: 0; z-index: 100; background: var(--th-surface); border-bottom: 1px solid var(--th-border);
   gap: 4px; padding: 0 8px; height: var(--th-topbar-height);
+  --mat-toolbar-container-background-color: var(--th-surface);
+  --mat-toolbar-container-text-color: var(--th-text);
 }
-.logo { display: flex; align-items: center; gap: 6px; text-decoration: none; color: var(--th-primary); font-size: 1.3rem; margin-right: 12px; }
-.logo b { color: var(--th-text); }
+.logo { display: flex; align-items: center; gap: 6px; text-decoration: none; color: var(--th-primary); font-size: 1.3rem; font-weight: 500; margin-right: 12px; }
+.logo b { color: var(--th-text); font-weight: 800; }
 .desktop-nav { display: none; gap: 2px; }
-.desktop-nav a.active { background: var(--th-primary-soft); }
+.desktop-nav a { font-weight: 500; }
+.topbar .desktop-nav a.active.mat-mdc-button-base.mat-mdc-button-base { background: var(--th-primary-softer); --mat-button-text-label-text-color: var(--th-primary-strong); font-weight: 600; }
 .count { background: var(--th-primary); color: var(--th-on-primary); border-radius: 999px; padding: 0 7px; font-size: .75rem; margin-left: 4px; }
 .spacer { flex: 1; }
 .user-name { display: none; margin-left: 4px; }

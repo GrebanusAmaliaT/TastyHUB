@@ -56,7 +56,7 @@ import { MetaStore } from '../core/meta.store';
     .photo mat-icon { font-size: 44px; width: 44px; height: 44px; color: var(--th-placeholder-icon); }
     .match { position: absolute; top: 8px; right: 8px; background: var(--th-warning); color: var(--th-on-primary); font-weight: 700; border-radius: 999px; padding: 4px 10px; }
     .match.full { background: var(--th-success); }
-    .ribbon { position: absolute; top: 8px; left: 8px; background: var(--th-accent); color: var(--th-on-primary); border-radius: 6px; padding: 2px 8px; font-size: .75rem; }
+    .ribbon { position: absolute; top: 8px; left: 8px; background: var(--th-accent); color: var(--th-on-accent); border-radius: 6px; padding: 2px 8px; font-size: .75rem; font-weight: 700; }
     .body { padding: 12px 14px; display: flex; flex-direction: column; gap: 6px; flex: 1; }
     .title { font-weight: 600; font-size: 1.05rem; }
     .meta { display: flex; flex-wrap: wrap; gap: 10px; font-size: .85rem; color: var(--th-muted); }

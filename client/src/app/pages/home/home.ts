@@ -105,8 +105,8 @@ import { IngredientPicker } from '../../shared/ingredient-picker';
   `,
   styles: `
     @use 'breakpoints' as bp;
-    .hero { background: linear-gradient(160deg, var(--th-primary-soft) 0%, var(--th-bg) 70%); }
-    .hero .page { padding-bottom: 8px; }
+    .hero { background: linear-gradient(180deg, var(--th-primary-softer) 0%, var(--th-bg) 100%); }
+    .hero .page { padding-bottom: 16px; }
     .hero h1 { font-size: 1.8rem; margin-top: 12px; }
     .lead { font-size: 1.05rem; max-width: 640px; }
     .search-box { max-width: 720px; }
@@ -126,8 +126,8 @@ import { IngredientPicker } from '../../shared/ingredient-picker';
                  border-radius: var(--th-radius); box-shadow: var(--th-shadow-1); overflow: hidden; transition: box-shadow .15s; }
     .challenge:hover { box-shadow: var(--th-shadow-2); }
     .banner { position: relative; flex: 1; min-height: 120px; display: flex; align-items: center; justify-content: center;
-              background: linear-gradient(135deg, var(--th-accent-soft), var(--th-primary-soft)); }
-    .trophy { font-size: 56px; width: 56px; height: 56px; color: var(--th-medal-gold); }
+              background: linear-gradient(135deg, var(--th-accent-soft), var(--th-accent)); }
+    .trophy { font-size: 64px; width: 64px; height: 64px; color: var(--th-primary-strong); }
     .when { position: absolute; top: 10px; left: 10px; background: var(--th-surface); display: inline-flex; align-items: center; gap: 4px; }
     .when mat-icon { font-size: 16px; width: 16px; height: 16px; }
     .body { padding: 12px 16px 14px; display: flex; flex-direction: column; gap: 6px; }
