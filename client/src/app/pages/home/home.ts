@@ -51,23 +51,32 @@ import { IngredientPicker } from '../../shared/ingredient-picker';
       @if (home(); as h) {
         <div class="highlights">
           @if (!auth.simpleMode() && h.activeChallenge; as c) {
-            <a class="panel challenge" [routerLink]="['/provocari', c.id]" data-test="home-challenge">
+            <section class="col">
               <div class="label"><mat-icon>emoji_events</mat-icon> Provocarea săptămânii</div>
-              <h2>{{ c.title }}</h2>
-              <p class="muted">{{ c.ruleText }}</p>
-              <div class="row small">
-                <span class="tag gold">Se încheie în {{ left(c.endsAt) }}</span>
-                <span class="tag">{{ c.participants }} rețete înscrise</span>
-                <span class="muted">organizată de {{ c.influencer.displayName }}</span>
-              </div>
-            </a>
+              <p class="muted small sub">organizată de {{ c.influencer.displayName }}</p>
+              <a class="challenge" [routerLink]="['/provocari', c.id]" data-test="home-challenge">
+                <div class="banner">
+                  <span class="tag gold when"><mat-icon>schedule</mat-icon> Se încheie în {{ left(c.endsAt) }}</span>
+                  <mat-icon class="trophy">emoji_events</mat-icon>
+                </div>
+                <div class="body">
+                  <h3>{{ c.title }}</h3>
+                  <p class="rule"><mat-icon>rule</mat-icon> {{ c.ruleText }}</p>
+                  <div class="row small"><span class="tag">{{ c.participants }} rețete înscrise</span></div>
+                  <span class="go">Vezi provocarea <mat-icon>arrow_forward</mat-icon></span>
+                </div>
+              </a>
+            </section>
           }
           @if (h.weeklyRecipe; as w) {
-            <div class="weekly" data-test="home-weekly">
+            <section class="col weekly" data-test="home-weekly">
               <div class="label"><mat-icon>workspace_premium</mat-icon> Rețeta săptămânii</div>
-              @if (h.weeklyRecipeChallenge && !auth.simpleMode()) { <p class="muted small">Câștigătoarea provocării „{{ h.weeklyRecipeChallenge }}”</p> }
+              <p class="muted small sub">
+                @if (h.weeklyRecipeChallenge && !auth.simpleMode()) { Câștigătoarea provocării „{{ h.weeklyRecipeChallenge }}” }
+                @else { Aleasă de comunitate }
+              </p>
               <app-recipe-card [recipe]="w" badge="Rețeta săptămânii" />
-            </div>
+            </section>
           }
         </div>
 
@@ -103,12 +112,30 @@ import { IngredientPicker } from '../../shared/ingredient-picker';
     .search-box { max-width: 720px; }
     .actions { margin-top: 12px; }
     mat-chip-set { display: block; margin-top: 8px; }
-    .highlights { display: grid; gap: 16px; grid-template-columns: 1fr; margin-top: 8px; align-items: start; }
-    @include bp.desktop { .highlights { grid-template-columns: 3fr 2fr; } .hero h1 { font-size: 2.2rem; } }
-    .challenge { display: block; text-decoration: none; color: inherit; border-left: 6px solid var(--th-star); }
-    .challenge h2 { margin: 6px 0; }
+    .highlights { display: grid; gap: 16px; grid-template-columns: 1fr; margin-top: 16px; }
+    @include bp.tablet-up {
+      .highlights { grid-template-columns: 1fr 1fr; gap: 24px; }
+      .highlights > .col:only-child { grid-column: 1 / -1; width: 50%; }
+    }
+    @include bp.desktop { .hero h1 { font-size: 2.2rem; } }
+    .col { display: flex; flex-direction: column; min-width: 0; }
+    .col > :last-child { flex: 1; }
     .label { display: flex; align-items: center; gap: 6px; font-weight: 600; color: var(--th-primary); }
-    .weekly .label { margin-bottom: 4px; }
+    .sub { margin: 2px 0 8px; }
+    .challenge { display: flex; flex-direction: column; text-decoration: none; color: inherit; background: var(--th-surface);
+                 border-radius: var(--th-radius); box-shadow: var(--th-shadow-1); overflow: hidden; transition: box-shadow .15s; }
+    .challenge:hover { box-shadow: var(--th-shadow-2); }
+    .banner { position: relative; flex: 1; min-height: 120px; display: flex; align-items: center; justify-content: center;
+              background: linear-gradient(135deg, var(--th-accent-soft), var(--th-primary-soft)); }
+    .trophy { font-size: 56px; width: 56px; height: 56px; color: var(--th-medal-gold); }
+    .when { position: absolute; top: 10px; left: 10px; background: var(--th-surface); display: inline-flex; align-items: center; gap: 4px; }
+    .when mat-icon { font-size: 16px; width: 16px; height: 16px; }
+    .body { padding: 12px 16px 14px; display: flex; flex-direction: column; gap: 6px; }
+    .body h3 { margin: 0; font-size: 1.15rem; }
+    .rule { display: flex; gap: 6px; margin: 0; color: var(--th-muted); }
+    .rule mat-icon { font-size: 18px; width: 18px; height: 18px; flex: none; margin-top: 1px; }
+    .go { display: inline-flex; align-items: center; gap: 4px; margin-top: 4px; font-weight: 600; color: var(--th-primary); }
+    .go mat-icon { font-size: 18px; width: 18px; height: 18px; }
     .stats { margin: 16px 0 0; }
     .cta { margin-top: 24px; text-align: center; }
   `
