@@ -24,6 +24,7 @@ import { ShoppingStore } from '../../core/shopping.store';
 import { Ui, DIALOG } from '../../core/ui.service';
 import { parseError } from '../../core/errors';
 import { minutes, quantity, recipeLink, relativeTime, unitLabel } from '../../core/format';
+import { countedIngredients, matchPercent } from '../../core/matching';
 import { RewardDialog } from '../../shared/reward';
 import { categoryLook } from '../../shared/recipe-card';
 import { CookDialog, ReportDialog } from './dialogs';
@@ -74,12 +75,9 @@ export class RecipeDetailPage {
   hasPantry = computed(() => this.pantry.ids().length > 0);
   mainIngredients = computed(() => (this.recipe()?.ingredients ?? []).filter((i) => !i.isOptional));
   optionalIngredients = computed(() => (this.recipe()?.ingredients ?? []).filter((i) => i.isOptional));
-  missing = computed(() => this.mainIngredients().filter((i) => !this.inPantry(i)));
-  matchPercent = computed(() => {
-    const main = this.mainIngredients();
-    if (!this.hasPantry() || !main.length) return null;
-    return Math.round(((main.length - this.missing().length) / main.length) * 100);
-  });
+  /** Ce lipsește, numărat ca în căutare: principalele din dicționar, fără cele de bază și fără cele scrise liber. */
+  missing = computed(() => countedIngredients(this.mainIngredients()).filter((i) => !this.inPantry(i)));
+  matchPercent = computed(() => this.hasPantry() ? matchPercent(this.mainIngredients(), this.have()) : null);
   isAuthor = computed(() => this.recipe()?.author.id === this.auth.user()?.id);
   otherReviews = computed(() => this.reviews().filter((r) => !r.isMine));
 
@@ -132,7 +130,9 @@ export class RecipeDetailPage {
 
   addMissingToShopping() {
     const r = this.recipe()!;
-    const list = this.missing().length ? this.missing() : this.mainIngredients();
+    // în listă intră și ingredientele scrise liber (nu se pot verifica în cămară), dar nu și cele de bază
+    const freeText = this.mainIngredients().filter((i) => i.isFreeText);
+    const list = this.missing().length ? [...this.missing(), ...freeText] : this.mainIngredients().filter((i) => !i.isBasic);
     const added = this.shopping.addMany(list.map((i) => ({ name: i.name, amount: this.qty(i), ingredientId: i.ingredientId, recipe: r.title })));
     this.ui.ok(added ? `Am adăugat ${added} ${added === 1 ? 'ingredient' : 'ingrediente'} în lista de cumpărături.` : 'Ingredientele sunt deja în lista de cumpărături.');
   }

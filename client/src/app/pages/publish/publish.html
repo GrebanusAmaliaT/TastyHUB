@@ -210,6 +210,9 @@
               <button mat-button type="button" (click)="removeExistingPhoto.set(false)">Păstrează fotografia</button>
             }
           </div>
+          @if (!auth.simpleMode()) {
+            <p class="photo-hint small" data-test="photo-points-hint"><mat-icon inline>stars</mat-icon> Rețetele cu fotografie aduc mai multe puncte.</p>
+          }
           <p class="muted small">O singură fotografie, JPEG sau PNG, de cel mult 5 MB.</p>
           @if (photoError()) { <div class="field-error" role="alert" data-test="photo-error">{{ photoError() }}</div> }
         </div>

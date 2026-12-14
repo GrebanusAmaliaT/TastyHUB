@@ -32,6 +32,9 @@ public class S1VisitorTests : IDisposable
         Assert.True(percents.Count >= 3, "Ar trebui să existe mai multe rezultate");
         Assert.Equal(percents.OrderByDescending(p => p), percents);
         Assert.True(b.Exists("[data-test='missing']") || percents.All(p => p == 100));
+        // Eticheta rămâne o „pastilă” mică, inclusiv cea verde de 100% (nu se întinde pe tot cardul tăind „10” din „100%”).
+        foreach (var badge in b.All("[data-test='match-percent']"))
+            Assert.True(badge.Size.Width < 120, $"Eticheta „{badge.Text}” are {badge.Size.Width}px lățime");
 
         // 3. Filtrează după timp (≤ 30 min) și dificultate (ușoară).
         b.Click("toggle-filters");
@@ -42,6 +45,7 @@ public class S1VisitorTests : IDisposable
         b.Wait().Until(d => d.Url.Contains("dif=1"));
         b.WaitText("[data-test='result-count']", "găsit");
         var first = b.El("app-recipe-card a");
+        var cardPercent = int.Parse(first.FindElement(By.CssSelector("[data-test='match-percent']")).Text.TrimEnd('%'));
 
         // 4. Deschide rețeta, ajustează porțiile.
         b.Click(first);
@@ -55,6 +59,9 @@ public class S1VisitorTests : IDisposable
         b.Wait().Until(_ => b.T("servings").Text != servingsBefore);
         Assert.NotEqual(qtyBefore, b.T("ingredient-qty").Text);
         Assert.True(b.Exists("[data-test='pantry-summary']"), "Pagina rețetei arată ce ai și ce îți lipsește din cămară");
+        // Același procent ca pe card: ingredientele de bază (sare, ulei...) nu se numără nici pe pagina rețetei.
+        var summary = b.T("pantry-summary").Text;
+        Assert.Contains(cardPercent == 100 ? "toate ingredientele principale" : $"Ai {cardPercent}%", summary);
 
         // 5. Mod de gătit pas cu pas.
         b.Click("start-cooking");

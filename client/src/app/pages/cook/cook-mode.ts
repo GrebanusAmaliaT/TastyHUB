@@ -14,6 +14,7 @@ import { PantryStore } from '../../core/pantry.store';
 import { MetaStore } from '../../core/meta.store';
 import { Ui, DIALOG } from '../../core/ui.service';
 import { quantity, recipeLink, unitLabel } from '../../core/format';
+import { matchPercent } from '../../core/matching';
 import { RewardDialog } from '../../shared/reward';
 import { CookDialog } from '../recipe/dialogs';
 
@@ -218,10 +219,7 @@ export class CookModePage implements OnDestroy {
       return;
     }
     const r = this.recipe()!;
-    const have = this.meta.expandPantry(this.pantry.ids());
-    const main = r.ingredients.filter((i) => !i.isOptional);
-    const ok = main.filter((i) => i.isBasic || (i.ingredientId != null && have.has(i.ingredientId))).length;
-    const pct = this.pantry.ids().length && main.length ? Math.round((ok / main.length) * 100) : null;
+    const pct = this.pantry.ids().length ? matchPercent(r.ingredients, this.meta.expandPantry(this.pantry.ids())) : null;
     const res = await firstValueFrom(this.dialog.open(CookDialog, {
       data: { title: r.title, fromPantry: this.meta.isAntiWaste(pct), matchPercent: pct, minPercent: this.meta.antiWastePercent() }, ...DIALOG.md
     }).afterClosed());

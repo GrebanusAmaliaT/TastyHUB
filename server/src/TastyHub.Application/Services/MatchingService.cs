@@ -49,7 +49,7 @@ public class MatchingService(IAppDbContext db, IMatchingQuery query, IngredientG
         var byId = cards.ToDictionary(c => c.Id);
         var missing = hasIngredients ? await query.MissingAsync(ids, expanded, basic, ct) : new Dictionary<int, List<string>>();
         var items = result.Rows.Where(r => byId.ContainsKey(r.RecipeId)).Select(r => mapper.Card(byId[r.RecipeId],
-            hasIngredients ? (int)Math.Round(r.Score * 100) : null,
+            hasIngredients ? Matching.Percent(r.Score) : null,
             hasIngredients ? (missing.TryGetValue(r.RecipeId, out var m) ? m.ToArray() : []) : null)).ToList();
 
         return new SearchResultDto(items, result.Total, page, Matching.PageSize, closest, k, sw.ElapsedMilliseconds);

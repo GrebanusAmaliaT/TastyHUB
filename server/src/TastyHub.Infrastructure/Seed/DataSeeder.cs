@@ -63,21 +63,43 @@ public class DataSeeder(IServiceProvider root, IConfiguration config, IHostEnvir
     private static readonly string[] Founders = ["radu", "elena", "andrei", "maria", "cristina", "vlad", "alexandra", "george", "diana", "mihai"];
     private static readonly string[] Figurants = ["elena", "andrei", "maria", "cristina", "vlad", "alexandra", "george", "diana", "sorin"];
 
-    private static readonly string[] LongComments =
+    /// <summary>Comentariu de seed, folosit doar la rețetele la care are sens (ingredient, timp, mod de preparare).</summary>
+    private record SeedComment(string Text, Func<RecipeInfo, bool> Fits);
+
+    private static readonly SeedComment[] LongComments =
     [
-        "Mi-a ieșit exact ca în descriere, toată familia a cerut porție dublă!",
-        "Am urmat pașii întocmai și a ieșit foarte gustos. Mulțumesc pentru rețetă!",
-        "Foarte bună rețeta, data viitoare pun puțin mai mult usturoi.",
-        "Simplă și rapidă, perfectă pentru o cină în timpul săptămânii.",
-        "Am folosit ce aveam prin frigider și a ieșit minunat, nimic aruncat.",
-        "Cantitățile sunt corecte, porțiile chiar ajung pentru toată lumea.",
-        "Gustul mi-a amintit de mâncarea bunicii. Recomand cu drag!",
-        "A ieșit bine, dar am lăsat-o cu zece minute mai mult pe foc.",
-        "Excelentă! Am făcut-o deja de două ori săptămâna aceasta.",
-        "Pașii sunt explicați clar, chiar și eu, începător, am reușit din prima.",
-        "Am înlocuit smântâna cu iaurt grecesc și a ieșit la fel de bine."
+        new("Mi-a ieșit exact ca în descriere, toată familia a cerut porție dublă!", _ => true),
+        new("Am urmat pașii întocmai și a ieșit foarte gustos. Mulțumesc pentru rețetă!", _ => true),
+        new("Foarte bună rețeta, data viitoare pun puțin mai mult usturoi.", r => r.Has("usturoi")),
+        new("Simplă și rapidă, perfectă pentru o cină în timpul săptămânii.",
+            r => r.PrepMinutes <= 30 && r.Category is not ("Deserturi" or "Mic dejun")),
+        new("Am folosit ce aveam prin frigider și a ieșit minunat, nimic aruncat.", _ => true),
+        new("Cantitățile sunt corecte, porțiile chiar ajung pentru toată lumea.", _ => true),
+        new("Gustul mi-a amintit de mâncarea bunicii. Recomand cu drag!", _ => true),
+        new("A ieșit bine, dar am lăsat-o cu zece minute mai mult pe foc.", r => r.StepsMention("foc")),
+        new("Excelentă! Am făcut-o deja de două ori săptămâna aceasta.", _ => true),
+        new("Pașii sunt explicați clar, chiar și eu, începător, am reușit din prima.", _ => true),
+        new("Am înlocuit smântâna cu iaurt grecesc și a ieșit la fel de bine.", r => r.Has("smântână")),
+        new("Am ținut-o cu vreo zece minute mai mult în cuptor și a ieșit perfectă.", r => r.StepsMention("cuptor")),
+        new("Cu roșii de grădină, coapte bine, e cu totul altceva!", r => r.Has("roșii")),
+        new("Am pus mai mult mărar, ne place tare mult.", r => r.Has("mărar")),
+        new("Am folosit telemea de oaie, puțin mai sărată, și s-a potrivit foarte bine.", r => r.Has("telemea"))
     ];
-    private static readonly string[] ShortComments = ["Foarte bună!", "Gustoasă.", "Bună, dar cam sărată.", "Rapidă și bună.", "Recomand!"];
+    private static readonly SeedComment[] ShortComments =
+    [
+        new("Foarte bună!", _ => true), new("Gustoasă.", _ => true), new("Bună, dar cam sărată.", r => r.Has("sare")),
+        new("Rapidă și bună.", r => r.PrepMinutes <= 30), new("Recomand!", _ => true)
+    ];
+
+    /// <summary>
+    /// Alege comentariul cu indicele dat dintre cele potrivite rețetei. Indicele vine din același apel _rng.Next(lista.Length)
+    /// ca înainte, deci secvența aleatoare (și restul datelor demo) rămâne neschimbată.
+    /// </summary>
+    private static string Pick(SeedComment[] list, RecipeInfo r, int index)
+    {
+        var fits = list.Where(c => c.Fits(r)).ToList();
+        return fits[index % fits.Count].Text;
+    }
 
     public async Task SeedAsync(CancellationToken ct = default)
     {
@@ -192,7 +214,12 @@ public class DataSeeder(IServiceProvider root, IConfiguration config, IHostEnvir
     private record SeedRecipe(string Key, string? Author, string Title, string Category, string Description, int PrepMinutes,
         int Difficulty, int Cost, int Servings, List<SeedIngredient> Ingredients, List<string> Steps);
 
-    public record RecipeInfo(int Id, string Key, int AuthorId, string Category, int PrepMinutes, DateTime CreatedAt, HashSet<int> Main);
+    public record RecipeInfo(int Id, string Key, int AuthorId, string Category, int PrepMinutes, DateTime CreatedAt, HashSet<int> Main,
+        HashSet<string> IngredientNames, string StepsText)
+    {
+        public bool Has(string ingredient) => IngredientNames.Contains(ingredient);
+        public bool StepsMention(string word) => System.Text.RegularExpressions.Regex.IsMatch(StepsText, $@"\b{word}");
+    }
 
     private async Task<List<RecipeInfo>> SeedRecipesAsync(string seedDir, Dictionary<string, int> users, CancellationToken ct)
     {
@@ -251,7 +278,8 @@ public class DataSeeder(IServiceProvider root, IConfiguration config, IHostEnvir
                 return recipeId;
             });
             var main = s.Ingredients.Where(i => !i.Optional && !i.FreeText).Select(i => ingredientIds[i.Name]).Where(i => !basic.Contains(i)).ToHashSet();
-            result.Add(new RecipeInfo(id, s.Key, users[authorKey], s.Category, s.PrepMinutes, created, main));
+            result.Add(new RecipeInfo(id, s.Key, users[authorKey], s.Category, s.PrepMinutes, created, main,
+                s.Ingredients.Select(i => i.Name).ToHashSet(), string.Join(" ", s.Steps).ToLowerInvariant()));
         }
         return result;
     }
@@ -295,7 +323,7 @@ public class DataSeeder(IServiceProvider root, IConfiguration config, IHostEnvir
             if (review)
             {
                 stars = _rng.NextDouble() < 0.8 ? 4 + _rng.Next(2) : 3;
-                comment = _rng.NextDouble() < 0.75 ? LongComments[_rng.Next(LongComments.Length)] : ShortComments[_rng.Next(ShortComments.Length)];
+                comment = _rng.NextDouble() < 0.75 ? Pick(LongComments, r, _rng.Next(LongComments.Length)) : Pick(ShortComments, r, _rng.Next(ShortComments.Length));
             }
             acts.Add(new CookAct(at, userId, r.Id, fromPantry, stars, comment));
         }
@@ -320,7 +348,7 @@ public class DataSeeder(IServiceProvider root, IConfiguration config, IHostEnvir
         foreach (var r in ioanaFromPantry)
         {
             cookedPairs.Add((ioana, r.Id));
-            acts.Add(new CookAct(RandomAfter(r.CreatedAt.AddDays(1), _now.AddDays(-3)), ioana, r.Id, true, 5, LongComments[ioanaReviews % LongComments.Length]));
+            acts.Add(new CookAct(RandomAfter(r.CreatedAt.AddDays(1), _now.AddDays(-3)), ioana, r.Id, true, 5, Pick(LongComments, r, ioanaReviews)));
             ioanaCooks++; ioanaReviews++;
         }
         foreach (var r in recipes.Where(r => Eligible(r, ioana) && Score(r, pantries[ioana], ing) < 0.6).OrderBy(_ => _rng.Next()).Take(16 - ioanaCooks))
@@ -328,7 +356,7 @@ public class DataSeeder(IServiceProvider root, IConfiguration config, IHostEnvir
             var review = ioanaReviews < 10;
             cookedPairs.Add((ioana, r.Id));
             acts.Add(new CookAct(RandomAfter(r.CreatedAt.AddDays(1), _now.AddDays(-3)), ioana, r.Id, false,
-                review ? 4 + _rng.Next(2) : null, review ? LongComments[(ioanaReviews + 3) % LongComments.Length] : null));
+                review ? 4 + _rng.Next(2) : null, review ? Pick(LongComments, r, ioanaReviews + 3) : null));
             if (review) ioanaReviews++;
         }
 

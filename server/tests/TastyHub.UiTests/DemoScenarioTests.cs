@@ -160,6 +160,7 @@ public class DemoScenarioTests : IDisposable
         var photo = Path.Combine(AppContext.BaseDirectory, "assets", "paste-dovlecei.jpg");
         b.Driver.FindElement(By.CssSelector("[data-test='photo-input']")).SendKeys(photo);
         b.T("photo-preview");
+        b.WaitText("[data-test='photo-points-hint']", "Rețetele cu fotografie aduc mai multe puncte");
         b.Click("publish-submit");
         b.WaitText(".field-error, mat-error", "Confirmă că ești autorul rețetei");
         b.Check("rights-checkbox");

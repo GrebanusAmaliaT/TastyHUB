@@ -88,13 +88,14 @@
         }
         <ul class="ing-list">
           @for (i of mainIngredients(); track i.id) {
-            <li [class.missing]="hasPantry() && !inPantry(i)" data-test="ingredient-row">
-              @if (hasPantry()) {
+            <li [class.missing]="hasPantry() && !i.isFreeText && !inPantry(i)" data-test="ingredient-row">
+              @if (hasPantry() && !i.isFreeText) {
                 <mat-icon class="state" [class.ok]="inPantry(i)" [class.miss]="!inPantry(i)">{{ inPantry(i) ? 'check_circle' : 'radio_button_unchecked' }}</mat-icon>
               }
               <span class="qty" data-test="ingredient-qty">{{ qty(i) }}</span>
               <span class="name">{{ i.name }}</span>
               @if (i.isBasic) { <span class="muted small">(de bază)</span> }
+              @else if (i.isFreeText && hasPantry()) { <span class="muted small" matTooltip="Ingredientele scrise liber nu intră în potrivirea cu cămara.">(scris liber)</span> }
             </li>
           }
         </ul>

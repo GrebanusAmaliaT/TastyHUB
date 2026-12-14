@@ -86,7 +86,7 @@ export class PublishPage implements OnInit, OnDestroy {
 
   private fb = inject(NonNullableFormBuilder);
   private api = inject(Api);
-  private auth = inject(AuthStore);
+  auth = inject(AuthStore);
   private router = inject(Router);
   private ui = inject(Ui);
   metaStore = inject(MetaStore);

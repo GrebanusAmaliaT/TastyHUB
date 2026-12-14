@@ -11,6 +11,9 @@ public static class Matching
     public const int FallbackCount = 10;
     public const int PageSize = 20;
 
+    /// <summary>Scorul (0..1) ca procent întreg, rotunjit „de la jumătate în sus”, la fel ca Math.round din client.</summary>
+    public static int Percent(double score) => (int)Math.Round(score * 100, MidpointRounding.AwayFromZero);
+
     /// <summary>H' = H ∪ strămoși(H) ∪ B. O variantă satisface ingredientul general, nu invers.</summary>
     public static HashSet<int> ExpandPantry(IEnumerable<int> have, IReadOnlyDictionary<int, int?> parentOf, IEnumerable<int> basic)
     {

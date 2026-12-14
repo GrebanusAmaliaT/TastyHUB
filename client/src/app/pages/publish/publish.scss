@@ -41,6 +41,7 @@ mat-button-toggle-group { flex-wrap: wrap; }
 .cdk-drag-animating, .steps.cdk-drop-list-dragging .step-row:not(.cdk-drag-placeholder) { transition: transform 200ms ease; }
 
 .photo-box { display: flex; flex-direction: column; gap: 8px; margin-bottom: 16px; }
+.photo-hint { margin: 0; font-weight: 600; color: var(--th-success); display: flex; align-items: center; gap: 6px; }
 .preview { width: 100%; max-height: 320px; object-fit: cover; border-radius: 12px; }
 .photo-empty { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 6px; height: 160px;
   border: 2px dashed var(--th-border-strong); border-radius: 12px; color: var(--th-muted); }

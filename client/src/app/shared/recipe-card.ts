@@ -16,7 +16,7 @@ import { MetaStore } from '../core/meta.store';
         @if (r.photoUrl) { <img [src]="r.photoUrl" [alt]="r.title" loading="lazy"> }
         @else { <mat-icon [style.color]="look().fg">{{ look().icon }}</mat-icon> }
         @if (r.matchPercent != null) {
-          <span class="match" [class.full]="r.missingCount === 0" data-test="match-percent">{{ r.matchPercent }}%</span>
+          <span class="match" [class.complete]="r.missingCount === 0" data-test="match-percent">{{ r.matchPercent }}%</span>
         }
         @if (badge()) { <span class="ribbon">{{ badge() }}</span> }
       </div>
@@ -54,8 +54,9 @@ import { MetaStore } from '../core/meta.store';
     .photo img { width: 100%; height: 100%; object-fit: cover; }
     .photo.placeholder { aspect-ratio: 16 / 7; }
     .photo mat-icon { font-size: 44px; width: 44px; height: 44px; color: var(--th-placeholder-icon); }
-    .match { position: absolute; top: 8px; right: 8px; background: var(--th-warning); color: var(--th-on-primary); font-weight: 700; border-radius: 999px; padding: 4px 10px; }
-    .match.full { background: var(--th-success); }
+    .match { position: absolute; top: 8px; right: 8px; background: var(--th-warning); color: var(--th-on-primary); font-weight: 700; border-radius: 999px; padding: 4px 10px; white-space: nowrap; }
+    /* nu „.full”: clasa globală .full din styles.scss pune width: 100% și ascundea „10” din „100%” */
+    .match.complete { background: var(--th-success); }
     .ribbon { position: absolute; top: 8px; left: 8px; background: var(--th-accent); color: var(--th-on-accent); border-radius: 6px; padding: 2px 8px; font-size: .75rem; font-weight: 700; }
     .body { padding: 12px 14px; display: flex; flex-direction: column; gap: 6px; flex: 1; }
     .title { font-weight: 600; font-size: 1.05rem; }

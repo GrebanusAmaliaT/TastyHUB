@@ -207,7 +207,7 @@ public class RecipeService(
         var msg = antiWaste
             ? $"Bravo! Ai gătit din cămară și ai evitat risipa. +{pts} puncte"
             : $"Mulțumim! Autorul a aflat că rețeta lui funcționează. +{pts} puncte";
-        return new CookResultDto(pts, antiWaste, (int)Math.Round((score ?? 0) * 100), rewards.BadgesFor(userId), rewards.LevelUpFor(userId), msg);
+        return new CookResultDto(pts, antiWaste, Matching.Percent(score ?? 0), rewards.BadgesFor(userId), rewards.LevelUpFor(userId), msg);
     }
 
     // ------------------------------------------------------------ Evaluări
