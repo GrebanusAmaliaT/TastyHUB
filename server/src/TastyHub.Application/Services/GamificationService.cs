@@ -1,6 +1,7 @@
 using Microsoft.EntityFrameworkCore;
 using Microsoft.Extensions.Options;
 using TastyHub.Application.Common;
+using TastyHub.Domain.Common;
 using TastyHub.Domain.Entities;
 using TastyHub.Domain.Events;
 using TastyHub.Domain.Rules;
@@ -84,8 +85,11 @@ public class GamificationService(
         foreach (var e in entries) e.CookedInChallenge++;
 
         // 6. Notificarea autorului.
+        // În Modul simplu autorul nu vede puncte (3.4), nici în textul notificării.
+        var authorSimple = await db.Members.Where(u => u.Id == ev.AuthorId).Select(u => u.SimpleMode).FirstOrDefaultAsync(ct);
         var msg = $"{cook.DisplayName} a gătit rețeta ta „{recipe.Title}”."
-                  + (authorPoints > 0 ? $" +{authorPoints} puncte" + (firstBonus ? " (inclusiv bonusul de rețetă validată)." : ".") : "");
+                  + (authorPoints > 0 && !authorSimple
+                      ? $" {RomanianText.Points(authorPoints)}" + (firstBonus ? " (inclusiv bonusul de rețetă validată)." : ".") : "");
         notifications.Notify(ev.AuthorId, NotificationTypes.RecipeCooked, msg, RecipeLink(recipe));
     }
 
@@ -130,8 +134,8 @@ public class GamificationService(
                 recipeId, challenge.Id, null, ev.OccurredAt, ct);
             await AwardBadgeAsync(userId, BadgeCodes.ChallengeWinner, challenge.Title, ev.OccurredAt, ct, forceNoteUpdate: true);
             notifications.Notify(userId, NotificationTypes.Challenge,
-                $"Felicitări! Ai obținut locul {place} în provocarea „{challenge.Title}”. +{pts} puncte"
-                + (place == 1 ? " Rețeta ta este „Rețeta săptămânii” pe pagina principală." : "."),
+                $"Felicitări! Ai obținut locul {place} în provocarea „{challenge.Title}”: {RomanianText.Points(pts)}."
+                + (place == 1 ? " Rețeta ta este „Rețeta săptămânii” pe pagina principală." : ""),
                 $"/provocari/{challenge.Id}");
             winners.Add(userId);
         }

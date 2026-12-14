@@ -40,6 +40,8 @@ public static class DependencyInjection
         services.AddScoped<ReportService>();
         services.AddScoped<AdminService>();
         services.AddScoped<HomeService>();
+        // Orice regulă fără mesaj propriu primește mesajul implicit în română, nu în engleză (RC2).
+        ValidatorOptions.Global.LanguageManager.Culture = new System.Globalization.CultureInfo("ro");
         services.AddValidatorsFromAssemblyContaining<Validation.RecipeInputValidator>(ServiceLifetime.Singleton);
         return services;
     }

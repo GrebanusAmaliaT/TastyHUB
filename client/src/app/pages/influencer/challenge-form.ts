@@ -35,7 +35,7 @@ function ruleValueValidator(type: string): ValidatorFn | null {
       @if (formError()) { <div class="form-error" role="alert">{{ formError() }}</div> }
       <mat-form-field>
         <mat-label>Tema provocării</mat-label>
-        <input matInput formControlName="title" maxlength="100" placeholder="ex. Cină în sub 30 de minute" data-test="cf-title">
+        <input matInput formControlName="title" maxlength="100" placeholder="ex. Cină în mai puțin de 30 de minute" data-test="cf-title">
         @if (err('title'); as m) { <mat-error>{{ m }}</mat-error> }
       </mat-form-field>
       <mat-form-field>

@@ -1,7 +1,7 @@
 <div class="page narrow">
   <h1>{{ editId() ? 'Editează rețeta' : 'Publică o rețetă' }}</h1>
   @if (!editId()) {
-    <p class="muted intro">Rețeta apare imediat pe site. Primești puncte când alți bucătari o gătesc.</p>
+    <p class="muted intro">Rețeta apare imediat pe site.@if (!auth.simpleMode()) { Primești puncte când alți bucătari o gătesc.}</p>
   }
 
   @if (draftOffer(); as d) {
@@ -225,12 +225,12 @@
             @if (about.controls.prepMinutes.value) { <span class="tag">{{ minutes(+about.controls.prepMinutes.value) }}</span> }
             <span class="tag">{{ metaStore.difficultyLabel(about.controls.difficulty.value) }}</span>
             <span class="tag">{{ metaStore.costLabel(about.controls.costLevel.value) }}</span>
-            <span class="tag">{{ about.controls.servings.value }} porții</span>
+            <span class="tag">{{ +(about.controls.servings.value ?? 0) | count:'porție':'porții' }}</span>
           </div>
           <p class="small">
-            {{ mainCount() }} ingrediente principale, {{ optionalCount() }} opționale
-            @if (freeTextCount() > 0) { · {{ freeTextCount() }} scrise liber }
-            · {{ stepCount() }} pași
+            {{ mainCount() | count:'ingredient principal':'ingrediente principale' }}, {{ optionalCount() | count:'opțional':'opționale' }}
+            @if (freeTextCount() > 0) { · {{ freeTextCount() | count:'scris liber':'scrise liber' }} }
+            · {{ stepCount() | count:'pas':'pași' }}
           </p>
         </div>
 

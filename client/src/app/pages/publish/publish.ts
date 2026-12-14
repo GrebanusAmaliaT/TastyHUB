@@ -26,6 +26,7 @@ import { RecipeLimits, V } from '../../core/validators';
 import { minutes, recipeLink, relativeTime } from '../../core/format';
 import { errorOf } from '../../shared/field-error';
 import { IngredientPicker } from '../../shared/ingredient-picker';
+import { CountPipe } from '../../shared/count.pipe';
 
 type IngredientRow = FormGroup<{
   ingredientId: FormControl<number | null>;
@@ -75,8 +76,7 @@ const stepTextValidator: ValidatorFn = (c) => {
   selector: 'app-publish',
   imports: [
     ReactiveFormsModule, RouterLink, DragDropModule, TextFieldModule, MatStepperModule, MatFormFieldModule, MatInputModule, MatSelectModule,
-    MatButtonModule, MatButtonToggleModule, MatIconModule, MatCheckboxModule, MatProgressSpinnerModule, IngredientPicker
-  ],
+    MatButtonModule, MatButtonToggleModule, MatIconModule, MatCheckboxModule, MatProgressSpinnerModule, IngredientPicker, CountPipe],
   templateUrl: './publish.html',
   styleUrl: './publish.scss'
 })
@@ -268,7 +268,8 @@ export class PublishPage implements OnInit, OnDestroy {
   private defaultUnit(i: IngredientDto): string {
     const cat = i.category.toLowerCase();
     if (i.isBasic && /sare|piper/.test(i.name)) return 'praf';
-    if (/ulei|lapte|apă|oțet|vin|suc/.test(i.name)) return 'ml';
+    // cuvinte întregi: „ceapă” conține „apă” și „vinete” conține „vin”, dar nu sunt lichide
+    if (/(^|\s)(ulei|lapte|apă|oțet|vin|suc)(\s|$)/.test(i.name)) return 'ml';
     if (/ouă|ou\b/.test(i.name) || /fructe|legume/.test(cat)) return /legume|fructe/.test(cat) ? 'g' : 'bucată';
     return 'g';
   }

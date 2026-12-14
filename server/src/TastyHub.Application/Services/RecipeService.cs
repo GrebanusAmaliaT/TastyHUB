@@ -205,8 +205,9 @@ public class RecipeService(
         var antiWaste = PointRules.IsAntiWaste(usedPantry, score);
         var pts = rewards.PointsFor(userId);
         var msg = antiWaste
-            ? $"Bravo! Ai gătit din cămară și ai evitat risipa. +{pts} puncte"
-            : $"Mulțumim! Autorul a aflat că rețeta lui funcționează. +{pts} puncte";
+            ? "Bravo! Ai gătit din cămară și ai evitat risipa."
+            : "Mulțumim! Autorul a aflat că rețeta lui funcționează.";
+        // Punctele nu intră în mesaj: clientul le afișează separat și le ascunde în Modul simplu (3.4).
         return new CookResultDto(pts, antiWaste, Matching.Percent(score ?? 0), rewards.BadgesFor(userId), rewards.LevelUpFor(userId), msg);
     }
 

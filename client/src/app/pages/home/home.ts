@@ -12,11 +12,12 @@ import { MetaStore } from '../../core/meta.store';
 import { countdown } from '../../core/format';
 import { RecipeCard } from '../../shared/recipe-card';
 import { IngredientPicker } from '../../shared/ingredient-picker';
+import { CountPipe } from '../../shared/count.pipe';
 
 /** E1 Acasă: căutarea „Ce pot găti?”, provocarea activă, rețeta săptămânii, rețete populare. */
 @Component({
   selector: 'app-home',
-  imports: [RouterLink, MatButtonModule, MatIconModule, MatChipsModule, RecipeCard, IngredientPicker],
+  imports: [RouterLink, MatButtonModule, MatIconModule, MatChipsModule, RecipeCard, IngredientPicker, CountPipe],
   template: `
     <section class="hero">
       <div class="page">
@@ -41,7 +42,7 @@ import { IngredientPicker } from '../../shared/ingredient-picker';
             <button mat-flat-button class="big" (click)="search()" [disabled]="!pantry.ids().length" data-test="home-search">
               <mat-icon>restaurant_menu</mat-icon> Ce pot găti?
             </button>
-            <a mat-button routerLink="/cauta" [queryParams]="{ sort: 'cooked' }">Răsfoiește toate rețetele</a>
+            <a mat-button routerLink="/cauta" [queryParams]="{ sort: 'cooked', toate: 1 }">Răsfoiește toate rețetele</a>
           </div>
         </div>
       </div>
@@ -62,7 +63,7 @@ import { IngredientPicker } from '../../shared/ingredient-picker';
                 <div class="body">
                   <h3>{{ c.title }}</h3>
                   <p class="rule"><mat-icon>rule</mat-icon> {{ c.ruleText }}</p>
-                  <div class="row small"><span class="tag">{{ c.participants }} rețete înscrise</span></div>
+                  <div class="row small"><span class="tag">{{ c.participants | count:'rețetă înscrisă':'rețete înscrise' }}</span></div>
                   <span class="go">Vezi provocarea <mat-icon>arrow_forward</mat-icon></span>
                 </div>
               </a>
@@ -81,7 +82,7 @@ import { IngredientPicker } from '../../shared/ingredient-picker';
         </div>
 
         <div class="stats muted small">
-          {{ h.recipeCount }} rețete · {{ h.ingredientCount }} ingrediente în dicționar · {{ h.cookedTotal }} preparări raportate
+          {{ h.recipeCount | count:'rețetă':'rețete' }} · {{ h.ingredientCount | count:'ingredient':'ingrediente' }} în dicționar · {{ h.cookedTotal | count:'preparare raportată':'preparări raportate' }}
         </div>
 
         <h2>Cele mai gătite rețete</h2>

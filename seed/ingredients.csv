@@ -145,7 +145,7 @@ ouă,Lactate și ouă,,ou|oua|ou de găină,oua,0,1,0
 ouă de prepeliță,Lactate și ouă,ouă,,oua,0,1,0
 lapte,Lactate și ouă,,lapte de vacă|lapte integral,lapte,0,1,0
 lapte bătut,Lactate și ouă,,,lapte,0,1,0
-sana,Lactate și ouă,,chefir,lapte,0,1,0
+sana,Lactate și ouă,,,lapte,0,1,0
 iaurt,Lactate și ouă,,iaurt natural,lapte,0,1,0
 iaurt grecesc,Lactate și ouă,iaurt,,lapte,0,1,0
 smântână,Lactate și ouă,,smantana|smântână fermentată,lapte,0,1,0
@@ -180,10 +180,10 @@ paste,Cereale și paste,,paste făinoase,gluten,0,0,0
 spaghete,Cereale și paste,paste,spaghetti,gluten,0,0,0
 penne,Cereale și paste,paste,,gluten,0,0,0
 fusilli,Cereale și paste,paste,spirale,gluten,0,0,0
-tagliatelle,Cereale și paste,paste,,gluten|oua,0,0,0
+tagliatelle,Cereale și paste,paste,,gluten|oua,0,1,0
 macaroane,Cereale și paste,paste,,gluten,0,0,0
-foi de lasagna,Cereale și paste,paste,lasagna,gluten|oua,0,0,0
-tăiței,Cereale și paste,paste,taitei|tăiței de casă|fidea,gluten|oua,0,0,0
+foi de lasagna,Cereale și paste,paste,lasagna,gluten|oua,0,1,0
+tăiței,Cereale și paste,paste,taitei|tăiței de casă|fidea,gluten|oua,0,1,0
 cuscus,Cereale și paste,,couscous,gluten,0,0,0
 bulgur,Cereale și paste,,,gluten,0,0,0
 quinoa,Cereale și paste,,,,0,0,0
@@ -339,7 +339,7 @@ brânză de capră,Lactate și ouă,brânză,,lapte,0,1,0
 halloumi,Lactate și ouă,brânză,,lapte,0,1,0
 emmentaler,Lactate și ouă,brânză,,lapte,0,1,0
 iaurt de băut,Lactate și ouă,iaurt,,lapte,0,1,0
-kefir,Lactate și ouă,,,lapte,0,1,0
+kefir,Lactate și ouă,,chefir,lapte,0,1,0
 smântână de cocos,Lactate și ouă,,,,0,0,0
 ardei jalapeno,Legume,ardei iute,jalapeno,,0,0,0
 dovlecei mini,Legume,dovlecei,,,0,0,0

@@ -24,7 +24,7 @@
       <div class="menu-head">
         <strong>{{ auth.user()?.displayName }}</strong>
         @if (!auth.simpleMode()) {
-          <div class="muted small">{{ auth.user()?.levelName }} · {{ auth.user()?.totalPoints }} puncte</div>
+          <div class="muted small">{{ auth.user()?.levelName }} · {{ auth.user()?.totalPoints | count:'punct':'puncte' }}</div>
         }
       </div>
       <mat-divider></mat-divider>

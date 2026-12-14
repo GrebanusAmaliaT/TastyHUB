@@ -31,7 +31,7 @@ public class RegisterInputValidator : AbstractValidator<RegisterInput>
     public RegisterInputValidator()
     {
         RuleFor(x => x.Email).NotEmpty().WithMessage("Emailul este obligatoriu.")
-            .EmailAddress().WithMessage("Introdu o adresă de email validă.").MaximumLength(120);
+            .EmailAddress().WithMessage("Introdu o adresă de email validă.").MaximumLength(120).WithMessage("Emailul poate avea cel mult 120 de caractere.");
         RuleFor(x => x.Password).Must(PasswordRules.IsValid).WithMessage(PasswordRules.Message);
         RuleFor(x => x.DisplayName).NotEmpty().WithMessage("Numele afișat este obligatoriu.")
             .MinimumLength(2).WithMessage("Numele afișat trebuie să aibă cel puțin 2 caractere.")
@@ -61,7 +61,7 @@ public class ResetPasswordInputValidator : AbstractValidator<ResetPasswordInput>
 {
     public ResetPasswordInputValidator()
     {
-        RuleFor(x => x.Email).NotEmpty().EmailAddress().WithMessage("Introdu o adresă de email validă.");
+        RuleFor(x => x.Email).NotEmpty().WithMessage("Emailul este obligatoriu.").EmailAddress().WithMessage("Introdu o adresă de email validă.");
         RuleFor(x => x.Token).NotEmpty().WithMessage("Linkul de resetare este invalid.");
         RuleFor(x => x.NewPassword).Must(PasswordRules.IsValid).WithMessage(PasswordRules.Message);
     }

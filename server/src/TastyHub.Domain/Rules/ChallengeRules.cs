@@ -78,9 +78,14 @@ public static class ChallengeRules
 
     public static bool IsInChallengeWindow(Challenge c, DateTime atUtc) => atUtc >= c.StartsAt && atUtc < c.EndsAt;
 
-    /// <summary>Validează podiumul ales de Influencer: 3 finaliste distincte.</summary>
+    /// <summary>
+    /// Validează podiumul ales de Influencer: 1–3 finaliste distincte. O provocare fără nicio rețetă înscrisă se închide
+    /// cu podium gol (altfel ar rămâne la nesfârșit în jurizare).
+    /// </summary>
     public static string? ValidatePodium(IReadOnlyList<int> podiumEntryIds, IReadOnlyCollection<int> finalistEntryIds)
     {
+        if (finalistEntryIds.Count == 0)
+            return podiumEntryIds.Count == 0 ? null : "Provocarea nu are rețete înscrise, deci nici podium.";
         if (podiumEntryIds.Count is < 1 or > 3) return "Alege între 1 și 3 rețete pentru podium.";
         if (podiumEntryIds.Distinct().Count() != podiumEntryIds.Count) return "O rețetă nu poate ocupa două locuri.";
         if (podiumEntryIds.Any(id => !finalistEntryIds.Contains(id))) return "Podiumul se alege doar dintre finaliste.";

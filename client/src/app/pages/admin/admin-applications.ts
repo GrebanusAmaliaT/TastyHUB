@@ -1,5 +1,5 @@
 import { Component, OnInit, inject, output, signal } from '@angular/core';
-import { DatePipe, DecimalPipe } from '@angular/common';
+import { DatePipe } from '@angular/common';
 import { RouterLink } from '@angular/router';
 import { MatButtonModule } from '@angular/material/button';
 import { MatButtonToggleModule } from '@angular/material/button-toggle';
@@ -11,10 +11,11 @@ import {
 } from '../../api/functions';
 import { InfluencerApplicationDto } from '../../api/models';
 import { Ui } from '../../core/ui.service';
+import { CountPipe } from '../../shared/count.pipe';
 
 @Component({
   selector: 'app-admin-applications',
-  imports: [DatePipe, DecimalPipe, RouterLink, MatButtonModule, MatButtonToggleModule, MatIconModule, MatProgressSpinnerModule],
+  imports: [DatePipe, RouterLink, MatButtonModule, MatButtonToggleModule, MatIconModule, MatProgressSpinnerModule, CountPipe],
   styleUrl: './admin.scss',
   template: `
     <div class="toolbar">
@@ -33,8 +34,8 @@ import { Ui } from '../../core/ui.service';
           <div class="item" [attr.data-test]="'application-' + a.id">
             <div class="item-head">
               <div class="item-title"><a [routerLink]="'/utilizator/' + a.user.id">{{ a.user.displayName }}</a></div>
-              <span class="tag">{{ a.user.levelName }} · {{ a.userPoints }} puncte</span>
-              @if (a.followers != null) { <span class="tag gold">{{ a.followers | number: '1.0-0' : 'ro' }} urmăritori</span> }
+              <span class="tag">{{ a.user.levelName }} · {{ a.userPoints | count:'punct':'puncte' }}</span>
+              @if (a.followers != null) { <span class="tag gold">{{ a.followers | count:'urmăritor':'urmăritori' }}</span> }
               <span class="tag" [class.green]="a.status === 'Aprobată'" [class.red]="a.status === 'Respinsă'">{{ a.status }}</span>
             </div>
             <div class="small links"><strong>Rețele:</strong>

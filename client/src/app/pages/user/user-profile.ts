@@ -10,10 +10,11 @@ import { AuthStore } from '../../core/auth.store';
 import { parseError } from '../../core/errors';
 import { plural } from '../../core/format';
 import { RecipeCard } from '../../shared/recipe-card';
+import { CountPipe } from '../../shared/count.pipe';
 
 @Component({
   selector: 'app-user-profile-page',
-  imports: [RouterLink, MatIconModule, MatButtonModule, MatProgressSpinnerModule, RecipeCard],
+  imports: [RouterLink, MatIconModule, MatButtonModule, MatProgressSpinnerModule, RecipeCard, CountPipe],
   template: `
     <div class="page">
       @if (loading()) {
@@ -28,7 +29,7 @@ import { RecipeCard } from '../../shared/recipe-card';
               @if (p.user.isInfluencer) { <mat-icon class="verified" title="Influencer verificat">verified</mat-icon> }
             </h1>
             @if (!simple() && !p.user.isDeleted) {
-              <div class="muted" data-test="public-level">{{ p.user.levelName }} · {{ p.totalPoints }} puncte</div>
+              <div class="muted" data-test="public-level">{{ p.user.levelName }} · {{ p.totalPoints | count:'punct':'puncte' }}</div>
             }
             @if (p.user.isInfluencer) { <span class="tag">Influencer</span> }
             @if (p.user.socialLink) {

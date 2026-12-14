@@ -1,4 +1,5 @@
 import { Component, inject, signal } from '@angular/core';
+import { AuthStore } from '../../core/auth.store';
 import { MetaStore } from '../../core/meta.store';
 import { FormBuilder, ReactiveFormsModule } from '@angular/forms';
 import { MAT_DIALOG_DATA, MatDialogModule, MatDialogRef } from '@angular/material/dialog';
@@ -12,6 +13,7 @@ import { CollectionDto } from '../../api/models';
 import { V } from '../../core/validators';
 import { applyServerErrors, parseError } from '../../core/errors';
 import { errorOf } from '../../shared/field-error';
+import { CountPipe } from '../../shared/count.pipe';
 
 export interface CollectionDialogData {
   collection?: { id: number; name: string; isPublic: boolean };
@@ -21,7 +23,7 @@ export interface CollectionDialogData {
 /** Creare / redenumire colecție (cu opțiunea „publică” de la nivelul Bucătar). */
 @Component({
   selector: 'app-collection-dialog',
-  imports: [ReactiveFormsModule, MatDialogModule, MatButtonModule, MatFormFieldModule, MatInputModule, MatSlideToggleModule],
+  imports: [ReactiveFormsModule, MatDialogModule, MatButtonModule, MatFormFieldModule, MatInputModule, MatSlideToggleModule, CountPipe],
   template: `
     <h2 mat-dialog-title>{{ data.collection ? 'Editează colecția' : 'Colecție nouă' }}</h2>
     <form [formGroup]="form" (ngSubmit)="save()" novalidate>
@@ -35,7 +37,7 @@ export interface CollectionDialogData {
         <mat-slide-toggle formControlName="isPublic" data-test="collection-public">Colecție publică</mat-slide-toggle>
         <p class="muted small">
           @if (data.canPublic) { Colecțiile publice apar pe profilul tău și pot fi văzute de oricine. }
-          @else if (meta.publicCollectionsLevel(); as l) { Colecțiile publice se deblochează de la nivelul {{ l.name }} ({{ l.threshold }} de puncte). }
+          @else if (!auth.simpleMode() && meta.publicCollectionsLevel(); as l) { Colecțiile publice se deblochează de la nivelul {{ l.name }} ({{ l.threshold | count:'punct':'puncte' }}). }
         </p>
         @if (err('isPublic'); as e) { <div class="field-error">{{ e }}</div> }
       </mat-dialog-content>
@@ -48,6 +50,7 @@ export interface CollectionDialogData {
 })
 export class CollectionDialog {
   meta = inject(MetaStore);
+  auth = inject(AuthStore);
   private metaLoad = this.meta.loadMeta().catch(() => undefined);
   data = inject<CollectionDialogData>(MAT_DIALOG_DATA);
   private ref = inject(MatDialogRef<CollectionDialog, CollectionDto>);

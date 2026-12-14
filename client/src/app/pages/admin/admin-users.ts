@@ -13,10 +13,11 @@ import { apiAdminUsersGet, apiAdminUsersIdRolesPut, apiAdminUsersIdSuspendPost, 
 import { AdminUserDto } from '../../api/models';
 import { AuthStore } from '../../core/auth.store';
 import { Ui } from '../../core/ui.service';
+import { CountPipe } from '../../shared/count.pipe';
 
 @Component({
   selector: 'app-admin-users',
-  imports: [DatePipe, FormsModule, RouterLink, MatButtonModule, MatCheckboxModule, MatFormFieldModule, MatIconModule, MatInputModule, MatProgressSpinnerModule],
+  imports: [DatePipe, FormsModule, RouterLink, MatButtonModule, MatCheckboxModule, MatFormFieldModule, MatIconModule, MatInputModule, MatProgressSpinnerModule, CountPipe],
   styleUrl: './admin.scss',
   template: `
     <div class="toolbar">
@@ -26,7 +27,7 @@ import { Ui } from '../../core/ui.service';
         <input matInput [(ngModel)]="q" (ngModelChange)="search()" data-test="admin-user-search">
       </mat-form-field>
     </div>
-    <p class="muted small">{{ total() }} utilizatori</p>
+    <p class="muted small">{{ total() | count:'utilizator':'utilizatori' }}</p>
     @if (loading()) {
       <div class="center"><mat-spinner diameter="36"></mat-spinner></div>
     } @else {
@@ -42,7 +43,7 @@ import { Ui } from '../../core/ui.service';
               @if (u.isSuspended) { <span class="tag red">suspendat</span> }
               @if (u.isDeleted) { <span class="tag red">șters</span> }
             </div>
-            <div class="muted small">Înscris {{ u.createdAt | date: 'd MMM y' }} · {{ u.recipeCount }} rețete</div>
+            <div class="muted small">Înscris {{ u.createdAt | date: 'd MMM y' }} · {{ u.recipeCount | count:'rețetă':'rețete' }}</div>
             @if (!u.isDeleted) {
               <div class="item-actions roles">
                 <mat-checkbox [checked]="true" disabled>Bucătar</mat-checkbox>

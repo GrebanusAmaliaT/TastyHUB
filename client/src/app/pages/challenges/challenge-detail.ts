@@ -13,11 +13,12 @@ import { countdown, plural, recipeLink } from '../../core/format';
 import { Ui, DIALOG } from '../../core/ui.service';
 import { EnterChallengeDialog } from './enter-dialog';
 import { PHASE_CLASS, RULE_ICON, formatDate, injectNow } from './challenge-common';
+import { CountPipe } from '../../shared/count.pipe';
 
 /** Detaliile unei provocări: regula, clasamentul, înscrierea și (pentru organizator) închiderea. */
 @Component({
   selector: 'app-challenge-detail',
-  imports: [RouterLink, MatButtonModule, MatIconModule, MatProgressSpinnerModule],
+  imports: [RouterLink, MatButtonModule, MatIconModule, MatProgressSpinnerModule, CountPipe],
   template: `
     <div class="page narrow">
       <a routerLink="/provocari" class="back small"><mat-icon inline>arrow_back</mat-icon> Toate provocările</a>
@@ -46,7 +47,7 @@ import { PHASE_CLASS, RULE_ICON, formatDate, injectNow } from './challenge-commo
           </div>
           @if (!auth.simpleMode() && d.prizes.length) {
             <div class="prizes small">
-              <mat-icon inline>military_tech</mat-icon> Premii: locul 1 +{{ d.prizes[0] }}, locul 2 +{{ d.prizes[1] }}, locul 3 +{{ d.prizes[2] }} puncte
+              <mat-icon inline>military_tech</mat-icon> Premii: locul 1 +{{ d.prizes[0] | count:'punct':'puncte' }}, locul 2 +{{ d.prizes[1] | count:'punct':'puncte' }}, locul 3 +{{ d.prizes[2] | count:'punct':'puncte' }}
             </div>
           }
 
@@ -99,7 +100,7 @@ import { PHASE_CLASS, RULE_ICON, formatDate, injectNow } from './challenge-commo
           <h2>Clasament</h2>
           <p class="muted small">Ordonat după numărul de „Am gătit-o!” primite de la alți utilizatori în timpul provocării.</p>
           @if (d.ranking.length === 0) {
-            <div class="empty"><mat-icon>hourglass_empty</mat-icon><p>Nicio rețetă înscrisă încă. Fii primul!</p></div>
+            <div class="empty"><mat-icon>hourglass_empty</mat-icon><p>Nicio rețetă înscrisă încă.@if (c.phase === 'Active') { Fii primul!}</p></div>
           } @else {
             <ol class="ranking" data-test="challenge-ranking">
               @for (e of d.ranking; track e.id) {

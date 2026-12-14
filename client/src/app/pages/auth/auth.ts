@@ -15,11 +15,12 @@ import { Ui } from '../../core/ui.service';
 import { applyServerErrors, parseError } from '../../core/errors';
 import { V } from '../../core/validators';
 import { errorOf } from '../../shared/field-error';
+import { CountPipe } from '../../shared/count.pipe';
 
 /** E9 Autentificare / Înregistrare (cu acord GDPR) / Am uitat parola. */
 @Component({
   selector: 'app-auth',
-  imports: [RouterLink, ReactiveFormsModule, MatTabsModule, MatFormFieldModule, MatInputModule, MatButtonModule, MatCheckboxModule, MatIconModule],
+  imports: [RouterLink, ReactiveFormsModule, MatTabsModule, MatFormFieldModule, MatInputModule, MatButtonModule, MatCheckboxModule, MatIconModule, CountPipe],
   template: `
     <div class="page narrow">
       <div class="panel box">
@@ -68,7 +69,7 @@ import { errorOf } from '../../shared/field-error';
             <form [formGroup]="reg" (ngSubmit)="doRegister()" class="stack form" novalidate>
               @if (formError()) { <div class="form-error" role="alert" data-test="register-error">{{ formError() }}</div> }
               @if (pantry.localIds().length) {
-                <div class="info-box small">Cele {{ pantry.localIds().length }} ingrediente din cămara temporară vor fi mutate în contul tău.</div>
+                <div class="info-box small">@if (pantry.localIds().length === 1) { Ingredientul din cămara temporară va fi mutat în contul tău. } @else { Cele {{ pantry.localIds().length | count:'ingredient':'ingrediente' }} din cămara temporară vor fi mutate în contul tău. }</div>
               }
               <mat-form-field>
                 <mat-label>Nume afișat</mat-label>

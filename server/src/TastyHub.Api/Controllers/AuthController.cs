@@ -22,7 +22,12 @@ public class AuthController(IAuthService auth, ICurrentUser current, IConfigurat
     [HttpPost("forgot-password")]
     public Task<ForgotPasswordResponse> Forgot(ForgotPasswordInput input, CancellationToken ct)
     {
-        var origin = Request.Headers.Origin.FirstOrDefault() ?? config["App:ClientUrl"] ?? $"{Request.Scheme}://{Request.Host}";
+        // Linkul din email se construiește doar din adrese de încredere: headerul Origin e acceptat numai dacă apare în
+        // Cors:Origins (altfel oricine ar putea trimite victimei un link valid către site-ul lui).
+        var trusted = config.GetSection("Cors:Origins").Get<string[]>() ?? [];
+        var origin = Request.Headers.Origin.FirstOrDefault();
+        if (origin is null || !trusted.Contains(origin.TrimEnd('/'), StringComparer.OrdinalIgnoreCase))
+            origin = config["App:ClientUrl"] ?? $"{Request.Scheme}://{Request.Host}";
         return auth.ForgotPasswordAsync(input, origin, ct);
     }
 

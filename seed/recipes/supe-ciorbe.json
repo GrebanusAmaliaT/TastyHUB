@@ -623,8 +623,7 @@
       {
         "name": "smântână",
         "qty": 100,
-        "unit": "g",
-        "optional": true
+        "unit": "g"
       },
       {
         "name": "pătrunjel",
@@ -700,7 +699,7 @@
       }
     ],
     "steps": [
-      "Taie ceapa și morcovul mărunt și caleste-le în ulei 5 minute.",
+      "Taie ceapa și morcovul mărunt și călește-le în ulei 5 minute.",
       "Adaugă roșiile tăiate cuburi și călește încă 5 minute.",
       "Toarnă apa, adaugă orezul spălat, sarea și zahărul.",
       "Fierbe 15 minute, până orezul este moale.",
@@ -815,8 +814,7 @@
       {
         "name": "ouă",
         "qty": 1,
-        "unit": "bucată",
-        "optional": true
+        "unit": "bucată"
       }
     ],
     "steps": [
@@ -1077,7 +1075,7 @@
     "steps": [
       "Taie ceapa și morcovii mărunt.",
       "Încălzește uleiul și călește ceapa, morcovii și usturoiul 5 minute.",
-      "Adaugă chimionul, linte spălată și apa.",
+      "Adaugă chimionul, lintea spălată și apa.",
       "Fierbe 20 de minute, până lintea este moale.",
       "Mixează supa cu blenderul și adaugă sarea.",
       "Servește cu câteva picături de lămâie."

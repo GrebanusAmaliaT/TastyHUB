@@ -246,7 +246,7 @@ public class GamificationServiceTests : IDisposable
 
     private Challenge Challenge(int id = 1)
     {
-        var c = new Challenge { Id = id, InfluencerId = Other, Title = "Cină în sub 30 de minute", RuleType = ChallengeRuleType.MaxMinutes,
+        var c = new Challenge { Id = id, InfluencerId = Other, Title = "Cină în mai puțin de 30 de minute", RuleType = ChallengeRuleType.MaxMinutes,
             RuleValue = "30", StartsAt = TestDb.Now.AddDays(-3), EndsAt = TestDb.Now.AddDays(4), Status = ChallengeStatus.Published };
         t.Db.Challenges.Add(c);
         t.Db.SaveChanges();
@@ -267,7 +267,7 @@ public class GamificationServiceTests : IDisposable
         var tx = Assert.Single(t.Tx(Author));
         Assert.Equal(PointRules.ChallengeEntry, tx.Amount);
         Assert.Equal(1, tx.ChallengeId);
-        Assert.Contains("Cină în sub 30 de minute", tx.Description);
+        Assert.Contains("Cină în mai puțin de 30 de minute", tx.Description);
     }
 
     [Fact]

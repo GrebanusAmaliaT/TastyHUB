@@ -17,11 +17,12 @@ import { quantity, recipeLink, unitLabel } from '../../core/format';
 import { matchPercent } from '../../core/matching';
 import { RewardDialog } from '../../shared/reward';
 import { CookDialog } from '../recipe/dialogs';
+import { CountPipe } from '../../shared/count.pipe';
 
 /** E4 Mod de gătit: un pas pe ecran, text mare, butoane de 48px, ecranul nu se stinge (Wake Lock). */
 @Component({
   selector: 'app-cook-mode',
-  imports: [RouterLink, MatButtonModule, MatIconModule, MatProgressBarModule],
+  imports: [RouterLink, MatButtonModule, MatIconModule, MatProgressBarModule, CountPipe],
   template: `
     @if (recipe(); as r) {
       <div class="cook">
@@ -29,7 +30,7 @@ import { CookDialog } from '../recipe/dialogs';
           <a mat-icon-button [routerLink]="back()" aria-label="Închide modul de gătit" data-test="cook-close"><mat-icon>close</mat-icon></a>
           <div class="t">
             <div class="title">{{ r.title }}</div>
-            <div class="muted small">{{ portions() }} {{ portions() === 1 ? 'porție' : 'porții' }}
+            <div class="muted small">{{ portions() | count:'porție':'porții' }}
               @if (wakeLock()) { · ecranul rămâne aprins }</div>
           </div>
           <span class="spacer"></span>
@@ -221,7 +222,7 @@ export class CookModePage implements OnDestroy {
     const r = this.recipe()!;
     const pct = this.pantry.ids().length ? matchPercent(r.ingredients, this.meta.expandPantry(this.pantry.ids())) : null;
     const res = await firstValueFrom(this.dialog.open(CookDialog, {
-      data: { title: r.title, fromPantry: this.meta.isAntiWaste(pct), matchPercent: pct, minPercent: this.meta.antiWastePercent() }, ...DIALOG.md
+      data: { title: r.title, fromPantry: this.meta.isAntiWaste(pct), matchPercent: pct, minPercent: this.meta.antiWastePercent(), simple: this.auth.simpleMode() }, ...DIALOG.md
     }).afterClosed());
     if (!res) return;
     try {

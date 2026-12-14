@@ -1,4 +1,5 @@
 import { Component, computed, inject, input } from '@angular/core';
+import { DecimalPipe } from '@angular/common';
 import { RouterLink } from '@angular/router';
 import { MatIconModule } from '@angular/material/icon';
 import { RecipeCardDto } from '../api/models';
@@ -8,7 +9,7 @@ import { MetaStore } from '../core/meta.store';
 
 @Component({
   selector: 'app-recipe-card',
-  imports: [RouterLink, MatIconModule],
+  imports: [RouterLink, DecimalPipe, MatIconModule],
   template: `
     @let r = recipe();
     <a class="card" [routerLink]="link()" [attr.data-test]="'recipe-card-' + r.id">
@@ -26,14 +27,14 @@ import { MetaStore } from '../core/meta.store';
           <span><mat-icon inline>schedule</mat-icon> {{ time() }}</span>
           <span>{{ diff() }}</span>
           <span>{{ cost() }}</span>
-          @if (r.ratingCount > 0) { <span><mat-icon inline class="star">star</mat-icon> {{ r.avgRating.toFixed(1) }}</span> }
+          @if (r.ratingCount > 0) { <span><mat-icon inline class="star">star</mat-icon> {{ r.avgRating | number:'1.1-1' }}</span> }
         </div>
         @if (r.missing != null) {
           @if (r.missing.length === 0) {
             <div class="have ok">Ai toate ingredientele principale</div>
           } @else {
             <div class="missing" data-test="missing">
-              Îți lipsește: <strong>{{ r.missing.join(', ') }}</strong>
+              Îți {{ r.missing.length === 1 ? 'lipsește' : 'lipsesc' }}: <strong>{{ r.missing.join(', ') }}</strong>
             </div>
           }
         }

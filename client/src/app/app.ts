@@ -10,10 +10,11 @@ import { AuthStore } from './core/auth.store';
 import { NotificationsStore } from './core/notifications.store';
 import { PantryStore } from './core/pantry.store';
 import { MetaStore } from './core/meta.store';
+import { CountPipe } from './shared/count.pipe';
 
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet, RouterLink, RouterLinkActive, MatToolbarModule, MatButtonModule, MatIconModule, MatMenuModule, MatBadgeModule, MatDividerModule],
+  imports: [RouterOutlet, RouterLink, RouterLinkActive, MatToolbarModule, MatButtonModule, MatIconModule, MatMenuModule, MatBadgeModule, MatDividerModule, CountPipe],
   templateUrl: './app.html',
   styleUrl: './app.scss'
 })

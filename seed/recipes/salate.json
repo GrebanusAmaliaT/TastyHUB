@@ -130,7 +130,7 @@
     "key": "salata-orientala",
     "title": "Salată orientală",
     "category": "Salate",
-    "description": "Cartofi fierți cu ceapă, ouă și măsline, într-o vinegretă simplă. O salată clasică de post sau de garnitură.",
+    "description": "Cartofi fierți cu ceapă și măsline, într-o vinegretă simplă, cu ouă fierte după gust. Fără ouă, e o salată clasică de post.",
     "prepMinutes": 40,
     "difficulty": 1,
     "cost": 1,
@@ -240,7 +240,7 @@
       }
     ],
     "steps": [
-      "Spală roșiile și taie-le felii sau felii mari.",
+      "Spală roșiile și taie-le felii sau cuburi mari.",
       "Taie ceapa subțire, pene sau rondele.",
       "Așază roșiile și ceapa într-un bol.",
       "Adaugă sare, piper, ulei și oțet și amestecă ușor.",
@@ -251,7 +251,7 @@
     "key": "salata-greceasca",
     "title": "Salată grecească",
     "category": "Salate",
-    "description": "Roșii, castraveți, ardei și feta, cu măsline și oregano, în stil mediteranean.",
+    "description": "Roșii, castraveți, ceapă roșie și feta, cu măsline și oregano, în stil mediteranean.",
     "prepMinutes": 15,
     "difficulty": 1,
     "cost": 2,

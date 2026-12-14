@@ -13,10 +13,11 @@ import { IngredientDto } from '../../api/models';
 import { MetaStore } from '../../core/meta.store';
 import { Ui, DIALOG } from '../../core/ui.service';
 import { IngredientDialog, IngredientDialogData } from './ingredient-dialog';
+import { CountPipe } from '../../shared/count.pipe';
 
 @Component({
   selector: 'app-admin-ingredients',
-  imports: [FormsModule, MatButtonModule, MatFormFieldModule, MatIconModule, MatInputModule, MatProgressSpinnerModule],
+  imports: [FormsModule, MatButtonModule, MatFormFieldModule, MatIconModule, MatInputModule, MatProgressSpinnerModule, CountPipe],
   styleUrl: './admin.scss',
   template: `
     <div class="toolbar">
@@ -27,7 +28,7 @@ import { IngredientDialog, IngredientDialogData } from './ingredient-dialog';
       </mat-form-field>
       <button mat-flat-button class="big" (click)="edit(null)" data-test="admin-ing-new"><mat-icon>add</mat-icon> Ingredient nou</button>
     </div>
-    <p class="muted small">{{ total() }} ingrediente</p>
+    <p class="muted small">{{ total() | count:'ingredient':'ingrediente' }}</p>
     @if (loading()) {
       <div class="center"><mat-spinner diameter="36"></mat-spinner></div>
     } @else {

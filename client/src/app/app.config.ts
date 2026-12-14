@@ -8,6 +8,9 @@ import { provideNativeDateAdapter, MAT_DATE_LOCALE } from '@angular/material/cor
 import { routes } from './app.routes';
 import { jwtInterceptor } from './core/jwt.interceptor';
 import { ApiConfiguration } from './api/api-configuration';
+import { MatPaginatorIntl } from '@angular/material/paginator';
+import { MatDatepickerIntl } from '@angular/material/datepicker';
+import { RoDatepickerIntl, RoPaginatorIntl } from './core/ro-intl';
 
 registerLocaleData(localeRo);
 
@@ -20,6 +23,8 @@ export const appConfig: ApplicationConfig = {
     { provide: LOCALE_ID, useValue: 'ro' },
     { provide: MAT_DATE_LOCALE, useValue: 'ro-RO' },
     { provide: MAT_FORM_FIELD_DEFAULT_OPTIONS, useValue: { appearance: 'outline' } },
-    { provide: ApiConfiguration, useValue: { rootUrl: '' } }
+    { provide: ApiConfiguration, useValue: { rootUrl: '' } },
+    { provide: MatPaginatorIntl, useClass: RoPaginatorIntl },
+    { provide: MatDatepickerIntl, useClass: RoDatepickerIntl }
   ]
 };

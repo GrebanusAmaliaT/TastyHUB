@@ -6,7 +6,7 @@
       <strong>Ingredientele mele</strong>
       <span class="muted small">(din cămară — se salvează automat)</span>
       <span class="spacer"></span>
-      @if (hasIngredients()) { <button mat-button (click)="pantry.clear()" data-test="clear-ingredients">Golește</button> }
+      @if (hasIngredients()) { <button mat-button (click)="clearPantry()" data-test="clear-ingredients">Golește</button> }
     </div>
     <app-ingredient-picker label="Adaugă un ingredient" [exclude]="pantry.ids()" (picked)="addIngredient($event)" testId="search-ingredient-input" />
     @if (hasIngredients()) {
@@ -22,6 +22,9 @@
           <input matSliderThumb id="k-slider" [ngModel]="f().k" (ngModelChange)="set('k', $event)" data-test="k-slider">
         </mat-slider>
       </div>
+    } @else if (f().all && pantry.ids().length) {
+      <p class="muted small" data-test="all-mode">Arăt toate rețetele, fără să țin cont de cămara ta.
+        <button mat-button type="button" (click)="set('all', false)" data-test="use-pantry">Caută după cămara mea</button></p>
     } @else {
       <p class="muted small">Adaugă ingredientele pe care le ai ca să vezi rețetele ordonate după potrivire.</p>
     }
@@ -114,7 +117,7 @@
         } @else {
           <p class="muted small summary" data-test="result-count">
             {{ plural(r.total, 'rețetă găsită', 'rețete găsite') }}
-            @if (hasIngredients()) { · ordonate după potrivire cu cămara ta } · {{ r.elapsedMs }} ms
+            @if (hasIngredients() && (f().sort || 'match') === 'match') { · ordonate după potrivire cu cămara ta } · {{ r.elapsedMs }} ms
           </p>
         }
         @if (r.items.length) {

@@ -51,8 +51,12 @@ export function relativeTime(iso: string): string {
   if (m < 60) return m === 1 ? 'acum un minut' : `acum ${m} ${m < 20 ? 'minute' : 'de minute'}`;
   const h = Math.round(m / 60);
   if (h < 24) return h === 1 ? 'acum o oră' : `acum ${h} ${h < 20 ? 'ore' : 'de ore'}`;
-  const days = Math.round(h / 24);
-  if (days < 30) return days === 1 ? 'ieri' : `acum ${days} ${days < 20 ? 'zile' : 'de zile'}`;
+  // „ieri” = ziua calendaristică de dinainte, nu „acum ~24–35 de ore”
+  const day = (t: number) => { const x = new Date(t); x.setHours(0, 0, 0, 0); return x.getTime(); };
+  const days = Math.round((day(Date.now()) - day(d)) / 86400000);
+  if (days === 0) return `acum ${plural(h, 'oră', 'ore')}`;
+  if (days === 1) return 'ieri';
+  if (days < 30) return `acum ${plural(days, 'zi', 'zile')}`;
   return new Date(iso).toLocaleDateString('ro-RO');
 }
 
@@ -62,14 +66,19 @@ export function countdown(iso: string, now = Date.now()): string {
   const d = Math.floor(s / 86400); s -= d * 86400;
   const h = Math.floor(s / 3600); s -= h * 3600;
   const m = Math.floor(s / 60);
-  if (d > 0) return `${d} ${d === 1 ? 'zi' : 'zile'} ${h} ${h === 1 ? 'oră' : 'ore'}`;
-  if (h > 0) return `${h} ${h === 1 ? 'oră' : 'ore'} ${m} min`;
+  if (d > 0) return `${plural(d, 'zi', 'zile')} ${plural(h, 'oră', 'ore')}`;
+  if (h > 0) return `${plural(h, 'oră', 'ore')} ${m} min`;
   return `${m} min`;
 }
 
 /** Plural românesc: „1 rețetă”, „5 rețete”, „25 de rețete”. */
 export function plural(n: number, one: string, few: string): string {
-  if (n === 1) return `1 ${one}`;
+  return `${n} ${noun(n, one, few)}`;
+}
+
+/** Doar substantivul acordat cu n: „rețetă”, „rețete” sau „de rețete” (când numărul e afișat separat). */
+export function noun(n: number, one: string, few: string): string {
+  if (n === 1) return one;
   const r = n % 100;
-  return n === 0 || (r >= 1 && r <= 19) ? `${n} ${few}` : `${n} de ${few}`;
+  return n === 0 || (r >= 1 && r <= 19) ? few : `de ${few}`;
 }

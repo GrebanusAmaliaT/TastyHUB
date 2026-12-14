@@ -10,11 +10,12 @@ import { MetaStore } from '../../core/meta.store';
 import { ShoppingStore } from '../../core/shopping.store';
 import { Ui } from '../../core/ui.service';
 import { IngredientPicker } from '../../shared/ingredient-picker';
+import { CountPipe } from '../../shared/count.pipe';
 
 /** E6 Cămara: ingredientele pe care le am (Vizitator: temporar pe dispozitiv; Bucătar: în cont) + lista de cumpărături. */
 @Component({
   selector: 'app-pantry',
-  imports: [RouterLink, MatButtonModule, MatIconModule, MatCheckboxModule, IngredientPicker],
+  imports: [RouterLink, MatButtonModule, MatIconModule, MatCheckboxModule, IngredientPicker, CountPipe],
   template: `
     <div class="page narrow">
       <h1>Cămara mea</h1>
@@ -84,7 +85,7 @@ import { IngredientPicker } from '../../shared/ingredient-picker';
         }
         @if (doneCount()) {
           <button mat-stroked-button (click)="boughtToPantry()" data-test="bought-to-pantry">
-            <mat-icon>move_to_inbox</mat-icon> Am cumpărat {{ doneCount() }} — mută-le în cămară</button>
+            <mat-icon>move_to_inbox</mat-icon> Am cumpărat {{ doneCount() | count:'ingredient':'ingrediente' }} — mută-le în cămară</button>
         }
       </div>
     </div>

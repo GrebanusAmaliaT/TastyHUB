@@ -15,10 +15,10 @@ import { MatInputModule } from '@angular/material/input';
     <h2 mat-dialog-title>Ai gătit „{{ data.title }}”?</h2>
     <mat-dialog-content>
       <p>Marchează rețeta ca gătită. Autorul primește confirmarea că rețeta funcționează.</p>
-      <mat-checkbox [(ngModel)]="fromPantry" data-test="from-pantry">Am gătit-o din ce aveam deja în cămară (anti-risipă)</mat-checkbox>
+      <mat-checkbox [(ngModel)]="fromPantry" data-test="from-pantry">Am gătit-o din ce aveam deja în cămară@if (!data.simple) { (anti-risipă)}</mat-checkbox>
       @if (data.matchPercent !== null) {
         <p class="muted small">Potrivirea cu cămara ta: {{ data.matchPercent }}% din ingredientele principale.
-          @if (data.minPercent !== null) { Bonusul anti-risipă se acordă când ai cel puțin {{ data.minPercent }}% din ingredientele principale. }</p>
+          @if (data.minPercent !== null && !data.simple) { Bonusul anti-risipă se acordă când ai cel puțin {{ data.minPercent }}% din ingredientele principale. }</p>
       }
     </mat-dialog-content>
     <mat-dialog-actions align="end">
@@ -28,7 +28,7 @@ import { MatInputModule } from '@angular/material/input';
   `
 })
 export class CookDialog {
-  data = inject<{ title: string; fromPantry: boolean; matchPercent: number | null; minPercent: number | null }>(MAT_DIALOG_DATA);
+  data = inject<{ title: string; fromPantry: boolean; matchPercent: number | null; minPercent: number | null; simple?: boolean }>(MAT_DIALOG_DATA);
   fromPantry = this.data.fromPantry;
 }
 

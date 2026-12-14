@@ -12,18 +12,21 @@ import { ChallengeDetailDto, ChallengeDto, ChallengeEntryDto } from '../../api/m
 import { parseError } from '../../core/errors';
 import { recipeLink } from '../../core/format';
 import { Ui } from '../../core/ui.service';
+import { CountPipe } from '../../shared/count.pipe';
 
 /** Jurizarea: cele mai gătite 10 rețete (finalistele) și alegerea locurilor 1–3. */
 @Component({
   selector: 'app-judging',
-  imports: [FormsModule, RouterLink, MatFormFieldModule, MatSelectModule, MatButtonModule, MatIconModule, MatProgressSpinnerModule],
+  imports: [FormsModule, RouterLink, MatFormFieldModule, MatSelectModule, MatButtonModule, MatIconModule, MatProgressSpinnerModule, CountPipe],
   template: `
     @let c = challenge();
     <h3>{{ c.title }}</h3>
-    <p class="muted small">Regula: {{ c.ruleText }} · {{ c.participants }} înscrieri. Finalistele sunt cele mai gătite
-      {{ finalists().length || 10 }} rețete; alege podiumul (locul 1 este obligatoriu).</p>
+    <p class="muted small">Regula: {{ c.ruleText }} · {{ c.participants | count:'înscriere':'înscrieri' }}. Finalistele sunt primele
+      {{ (finalists().length || 10) | count:'rețetă':'rețete' }} în clasament; alege podiumul (locul 1 este obligatoriu).</p>
     @if (loading()) {
       <mat-spinner diameter="32"></mat-spinner>
+    } @else if (closedEmpty()) {
+      <div class="info-box" data-test="closed-empty">Provocarea a fost încheiată fără câștigător (nu a avut rețete înscrise).</div>
     } @else if (result(); as r) {
       <div class="info-box" data-test="podium-confirmed">
         <strong>Podiumul a fost confirmat.</strong> Câștigătorii au primit punctele și notificările.
@@ -34,7 +37,12 @@ import { Ui } from '../../core/ui.service';
       </ol>
       <a mat-stroked-button [routerLink]="['/provocari', c.id]">Vezi provocarea</a>
     } @else if (finalists().length === 0) {
-      <div class="empty"><mat-icon>inbox</mat-icon><p>{{ error() ?? 'Nicio rețetă înscrisă — nu există finaliste.' }}</p></div>
+      <div class="empty"><mat-icon>inbox</mat-icon><p>{{ error() ?? 'Nicio rețetă înscrisă — nu există finaliste.' }}</p>
+        @if (!error()) {
+          <button mat-stroked-button (click)="closeEmpty()" [disabled]="saving()" data-test="close-empty">
+            <mat-icon>event_busy</mat-icon> Încheie provocarea fără câștigător</button>
+        }
+      </div>
     } @else {
       <ol class="finalists" data-test="finalists">
         @for (e of finalists(); track e.id) {
@@ -96,6 +104,7 @@ export class Judging {
   saving = signal(false);
   error = signal<string | null>(null);
   result = signal<ChallengeDetailDto | null>(null);
+  closedEmpty = signal(false);
   link = (e: ChallengeEntryDto) => recipeLink(e.recipe);
 
   private cid = computed(() => this.challenge().id);
@@ -110,6 +119,7 @@ export class Judging {
   async load(id: number) {
     this.loading.set(true);
     this.result.set(null);
+    this.closedEmpty.set(false);
     this.places.set([null, null, null]);
     this.error.set(null);
     try {
@@ -133,6 +143,26 @@ export class Judging {
 
   podiumOf(r: ChallengeDetailDto) {
     return r.ranking.filter((e) => e.place != null).sort((a, b) => a.place! - b.place!);
+  }
+
+  /** Fără rețete înscrise nu există podium: provocarea se închide fără câștigător, ca să nu rămână blocată în jurizare. */
+  async closeEmpty() {
+    const ok = await this.ui.confirm({
+      title: 'Închei provocarea?', message: 'Provocarea nu are rețete înscrise, așa că se încheie fără câștigător. Acțiunea nu poate fi anulată.',
+      confirm: 'Încheie provocarea'
+    });
+    if (!ok) return;
+    this.saving.set(true);
+    try {
+      const r = await this.api.invoke(apiChallengesIdPodiumPost, { id: this.challenge().id, body: { entryIds: [] } });
+      this.closedEmpty.set(true);
+      this.ui.ok('Provocarea a fost încheiată.');
+      this.done.emit(r);
+    } catch (e) {
+      this.error.set(parseError(e).message);
+    } finally {
+      this.saving.set(false);
+    }
   }
 
   async confirm() {

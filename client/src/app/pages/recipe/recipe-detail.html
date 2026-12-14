@@ -21,13 +21,13 @@
           <span><mat-icon>signal_cellular_alt</mat-icon>{{ meta.difficultyLabel(r.difficulty) }}</span>
           <span><mat-icon>payments</mat-icon>{{ meta.costLabel(r.costLevel) }}</span>
           <span><mat-icon>star</mat-icon>
-            @if (r.ratingCount) { {{ r.avgRating.toFixed(1) }} ({{ r.ratingCount }}) } @else { fără evaluări }</span>
-          <span data-test="cooked-count"><mat-icon>soup_kitchen</mat-icon>gătită de {{ r.cookedCount }} ori</span>
+            @if (r.ratingCount) { {{ r.avgRating | number:'1.1-1' }} ({{ r.ratingCount }}) } @else { fără evaluări }</span>
+          <span data-test="cooked-count"><mat-icon>soup_kitchen</mat-icon>@switch (r.cookedCount) { @case (0) { încă negătită } @case (1) { gătită o dată } @default { gătită de {{ r.cookedCount | count:'dată':'ori' }} } }</span>
         </div>
         <div class="chip-list">
           @if (r.isVegetarian) { <span class="tag green">Vegetarian</span> }
           @if (r.isFasting) { <span class="tag green">De post</span> }
-          @for (a of r.allergens; track a) { <span class="tag red">Conține {{ a }}</span> }
+          @for (a of r.allergens; track a) { <span class="tag red">Conține {{ a | lowercase }}</span> }
         </div>
         @if (r.description) { <p class="desc">{{ r.description }}</p> }
 
@@ -81,7 +81,7 @@
         @if (hasPantry()) {
           <p class="pantry-sum small" data-test="pantry-summary">
             @if (missing().length === 0) { <span class="ok"><mat-icon inline>check_circle</mat-icon> Ai în cămară toate ingredientele principale.</span> }
-            @else { Ai {{ matchPercent() }}% din ingredientele principale. Îți lipsesc: <strong class="miss">{{ missing().length }}</strong>. }
+            @else { Ai {{ matchPercent() }}% din ingredientele principale. Îți {{ missing().length === 1 ? 'lipsește' : 'lipsesc' }} <strong class="miss">{{ missing().length | count:'ingredient':'ingrediente' }}</strong>. }
           </p>
         } @else {
           <p class="muted small">Adaugă ingrediente în <a routerLink="/camara">cămară</a> ca să vezi ce ai și ce îți lipsește.</p>
@@ -121,13 +121,13 @@
     </div>
 
     <section class="panel reviews" id="evaluari">
-      <h2>Evaluări @if (r.ratingCount) { <span class="muted small">· {{ r.avgRating.toFixed(1) }} din 5 ({{ r.ratingCount }})</span> }</h2>
+      <h2>Evaluări @if (r.ratingCount) { <span class="muted small">· {{ r.avgRating | number:'1.1-1' }} din 5 ({{ r.ratingCount }})</span> }</h2>
       @if (auth.isLoggedIn() && !isAuthor()) {
         <div class="my-review" data-test="review-form">
           <div class="muted small">{{ r.myReview ? 'Evaluarea ta (o poți modifica)' : 'Ai gătit-o? Spune-le și altora cum ți-a ieșit.' }}</div>
           <div class="stars-input" role="radiogroup" aria-label="Stele">
             @for (n of [1, 2, 3, 4, 5]; track n) {
-              <button mat-icon-button type="button" (click)="stars.set(n)" [attr.aria-label]="n + ' stele'" [attr.aria-checked]="stars() === n" role="radio" [attr.data-test]="'star-' + n">
+              <button mat-icon-button type="button" (click)="stars.set(n)" [attr.aria-label]="n === 1 ? '1 stea' : n + ' stele'" [attr.aria-checked]="stars() === n" role="radio" [attr.data-test]="'star-' + n">
                 <mat-icon [class.on]="n <= stars()">{{ n <= stars() ? 'star' : 'star_border' }}</mat-icon></button>
             }
           </div>
@@ -156,7 +156,7 @@
           @if (rv.comment) { <p>{{ rv.comment }}</p> }
         </div>
       } @empty {
-        @if (!r.myReview) { <p class="muted">Nicio evaluare încă. Fii primul care o gătește!</p> }
+        @if (!r.myReview) { <p class="muted">Nicio evaluare încă.@if (!isAuthor()) { Fii primul care o evaluează!}</p> }
       }
     </section>
   </article>

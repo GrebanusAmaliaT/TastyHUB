@@ -20,9 +20,10 @@ import { MetaStore } from '../../core/meta.store';
 import { Ui } from '../../core/ui.service';
 import { V } from '../../core/validators';
 import { applyServerErrors, parseError } from '../../core/errors';
-import { plural } from '../../core/format';
+import { noun, plural } from '../../core/format';
 import { RecipeCard } from '../../shared/recipe-card';
 import { errorOf } from '../../shared/field-error';
+import { CountPipe } from '../../shared/count.pipe';
 
 const BADGE_ICONS: Record<string, string> = {
   BUCATAR_FONDATOR: 'workspace_premium',
@@ -37,8 +38,7 @@ const BADGE_ICONS: Record<string, string> = {
   selector: 'app-profile-page',
   imports: [
     ReactiveFormsModule, RouterLink, DatePipe, DecimalPipe, MatTabsModule, MatProgressBarModule, MatIconModule, MatButtonModule,
-    MatSlideToggleModule, MatFormFieldModule, MatInputModule, MatProgressSpinnerModule, RecipeCard
-  ],
+    MatSlideToggleModule, MatFormFieldModule, MatInputModule, MatProgressSpinnerModule, RecipeCard, CountPipe],
   template: `
     <div class="page">
       @if (loading()) {
@@ -64,11 +64,11 @@ const BADGE_ICONS: Record<string, string> = {
                 <div class="level-name" data-test="level-name">{{ p.levelName }}</div>
               </div>
               <span class="spacer"></span>
-              <div class="pts"><strong data-test="total-points">{{ p.totalPoints }}</strong> <span class="muted">puncte</span></div>
+              <div class="pts"><strong data-test="total-points">{{ p.totalPoints | number }}</strong> <span class="muted">{{ noun(p.totalPoints, 'punct', 'puncte') }}</span></div>
             </div>
             <mat-progress-bar mode="determinate" [value]="p.progress * 100"></mat-progress-bar>
             @if (p.nextThreshold != null) {
-              <div class="muted small">Încă {{ p.nextThreshold - p.totalPoints }} puncte până la <strong>{{ p.nextLevelName }}</strong> ({{ p.nextThreshold }})</div>
+              <div class="muted small">Încă {{ p.nextThreshold - p.totalPoints | count:'punct':'puncte' }} până la <strong>{{ p.nextLevelName }}</strong> (de la {{ p.nextThreshold | count:'punct':'puncte' }})</div>
             } @else {
               <div class="muted small">Ai atins cel mai înalt nivel. Felicitări!</div>
             }
@@ -154,7 +154,7 @@ const BADGE_ICONS: Record<string, string> = {
                 <mat-slide-toggle [checked]="p.simpleMode" (change)="toggleSimple($event.checked)" [disabled]="saving()" data-test="simple-mode-toggle">
                   Mod simplu
                 </mat-slide-toggle>
-                <p class="muted small">Ascunde punctele, nivelurile, insignele și clasamentele. Rămân căutarea, rețetele și modul de gătit.</p>
+                <p class="muted small">Ascunde punctele, nivelurile, insignele, clasamentele și provocările. Rămân căutarea, rețetele și modul de gătit.</p>
               </div>
 
               <h3>Datele contului</h3>
@@ -184,7 +184,7 @@ const BADGE_ICONS: Record<string, string> = {
               @if (p.canApplyInfluencer) {
                 <h3>Devino Influencer</h3>
                 @if (!showApply()) {
-                  <p class="muted small">Influencerii organizează provocări culinare. Poți cere statutul de la nivelul Chef sau dacă ai cel puțin 1000 de urmăritori.</p>
+                  <p class="muted small">Influencerii organizează provocări culinare. Poți cere statutul @if (!simple()) { de la nivelul Chef sau } dacă ai cel puțin 1.000 de urmăritori.</p>
                   <button mat-stroked-button (click)="showApply.set(true)" data-test="influencer-apply-open"><mat-icon>campaign</mat-icon> Cere statutul de Influencer</button>
                 } @else {
                   <form [formGroup]="applyForm" (ngSubmit)="apply()" class="stack" novalidate>
@@ -217,7 +217,7 @@ const BADGE_ICONS: Record<string, string> = {
                 <div class="levels">
                   @for (l of levels(); track l.index) {
                     <div class="lvl" [class.current]="l.index === p.level">
-                      <strong>{{ l.name }}</strong> <span class="muted small">de la {{ l.threshold | number }} puncte</span>
+                      <strong>{{ l.name }}</strong> <span class="muted small">de la {{ l.threshold | count:'punct':'puncte' }}</span>
                       <div class="small">{{ l.unlocks }}</div>
                     </div>
                   }
@@ -290,6 +290,7 @@ export class ProfilePage implements OnInit {
   simple = computed(() => this.p()?.simpleMode ?? this.auth.simpleMode());
   isInfluencer = computed(() => this.p()?.roles.includes('Influencer') ?? false);
   levels = computed(() => this.meta.meta()?.levels ?? []);
+  noun = noun;
   cookedText = computed(() => plural(this.p()?.cookedCount ?? 0, 'rețetă gătită', 'rețete gătite'));
   recipesText = computed(() => plural(this.p()?.myRecipes.length ?? 0, 'rețetă publicată', 'rețete publicate'));
 

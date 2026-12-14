@@ -190,7 +190,7 @@
     "steps": [
       "Taie pieptul de pui cubulețe de 2-3 cm și ceapa mărunt.",
       "Încinge uleiul într-o oală și rumenește carnea 4 minute, apoi scoate-o într-un castron.",
-      "În aceeași oală căliște ceapa 3 minute, adaugă usturoiul tocat, boiaua și pasta de tomate.",
+      "În aceeași oală călește ceapa 3 minute, adaugă usturoiul tocat, boiaua și pasta de tomate.",
       "Pune carnea la loc, toarnă apa, sare și piper și lasă să fiarbă la foc mediu 15 minute, până sosul se îngroașă.",
       "Presară pătrunjel tocat și servește cu mămăligă sau orez."
     ]
@@ -199,7 +199,7 @@
     "key": "ficatei-cu-ceapa",
     "title": "Ficăței de pui cu ceapă",
     "category": "Feluri principale cu carne",
-    "description": "Ficăței moi, călițiți cu ceapă multă și un strop de vin alb. Un preparat rapid și gustos, ideal cu piure.",
+    "description": "Ficăței moi, căliți cu ceapă multă și un strop de vin alb. Un preparat rapid și gustos, ideal cu piure.",
     "prepMinutes": 25,
     "difficulty": 1,
     "cost": 1,
@@ -248,9 +248,9 @@
       }
     ],
     "steps": [
-      "Curăță ficăților pielițele, spală-i și taie-i în bucăți mari.",
+      "Curăță ficățeii de pielițe, spală-i și taie-i în bucăți mari.",
       "Taie ceapa felii subțiri și călește-o în ulei 5 minute, până devine moale și aurie, apoi pune-o deoparte.",
-      "Tăvălește ficăței prin făină și prăjește-i în tigaie încinsă 3-4 minute pe fiecare parte.",
+      "Tăvălește ficățeii prin făină și prăjește-i în tigaie încinsă 3-4 minute pe fiecare parte.",
       "Toarnă vinul și lasă-l să se evapore un minut.",
       "Adaugă ceapa, sare și piper, amestecă și mai gătește 3 minute, apoi presară pătrunjel."
     ]
@@ -461,7 +461,7 @@
       "Taie roșia și ceapa roșie felii, iar chiflele pe jumătate.",
       "Încinge uleiul într-o tigaie și prăjește burgerii 4-5 minute pe fiecare parte.",
       "Pune pe fiecare câte o felie de cașcaval în ultimul minut și acoperă tigaia până se topește.",
-      "Încălzește chiflele în tigaie sau la cuptor, ungele cu ketchup și muștar.",
+      "Încălzește chiflele în tigaie sau la cuptor, unge-le cu ketchup și muștar.",
       "Asamblează burgerii cu salată, roșii și ceapă și servește imediat."
     ]
   },
@@ -849,7 +849,7 @@
     "steps": [
       "Taie mușchiul în medalioane de 2 cm și presară sare și piper.",
       "Rumenește medalioanele în ulei încins 3 minute pe fiecare parte și scoate-le din tigaie.",
-      "Căleste ceapa tocată mărunt în același ulei 3 minute.",
+      "Călește ceapa tocată mărunt în același ulei 3 minute.",
       "Toarnă vinul, lasă-l să scadă puțin, apoi adaugă smântâna și muștarul.",
       "Pune carnea înapoi în sos și mai fierbe 4 minute la foc mic.",
       "Servește cu piure sau paste."
@@ -1042,7 +1042,7 @@
     ],
     "steps": [
       "Taie pulpele în bucăți și sărează-le.",
-      "Căleste ceapa tocată mărunt în ulei 5 minute, apoi ia oala de pe foc și amestecă boiaua.",
+      "Călește ceapa tocată mărunt în ulei 5 minute, apoi ia oala de pe foc și amestecă boiaua.",
       "Adaugă pasta de tomate și carnea și rumenește 5 minute.",
       "Toarnă apa, acoperă și fierbe 25 de minute, până carnea e fragedă.",
       "Amestecă smântâna cu puțin sos fierbinte și toarn-o în oală.",
@@ -1114,7 +1114,7 @@
     "steps": [
       "Taie pulpele în bucăți mai mici și sărează-le.",
       "Rumenește puiul în ulei într-o cratiță 8 minute și scoate-l.",
-      "Căleste ceapa tocată 4 minute, adaugă pasta de tomate și roșiile și fierbe 5 minute.",
+      "Călește ceapa tocată 4 minute, adaugă pasta de tomate și roșiile și fierbe 5 minute.",
       "Pune puiul înapoi, adaugă apa și acoperă.",
       "Fierbe la foc mic 25 de minute, până carnea e fragedă.",
       "Adaugă usturoiul pisat, piperul și pătrunjelul tocat și mai ține 2 minute pe foc."
@@ -1265,7 +1265,7 @@
     ],
     "steps": [
       "Desprinde foile de varză murată, taie nervurile groase și clătește-le dacă sunt prea acre.",
-      "Căleste ceapa tocată în ulei 5 minute și lasă-o să se răcească.",
+      "Călește ceapa tocată în ulei 5 minute și lasă-o să se răcească.",
       "Amestecă carnea cu orezul spălat, ceapa, boia, sare și piper.",
       "Pune o lingură de compoziție pe fiecare foaie și rulează, îndoind marginile.",
       "Așază într-o oală pe un pat de varză tocată sarmalele și afumătura, adaugă pasta de tomate diluată cu apă și dafinul.",
@@ -1417,7 +1417,7 @@
     "title": "Friptură de porc la cuptor",
     "category": "Feluri principale cu carne",
     "description": "Friptură suculentă de porc cu usturoi, boia și cimbru, coaptă lent la cuptor până se rumenește frumos.",
-    "prepMinutes": 120,
+    "prepMinutes": 150,
     "difficulty": 2,
     "cost": 2,
     "servings": 6,
@@ -1473,9 +1473,9 @@
       "Înțeapă carnea cu un cuțit și introdu felii de usturoi în tăieturi.",
       "Freacă bucata de carne cu sare, piper, boia, cimbru și ulei.",
       "Lasă carnea la marinat cel puțin 30 de minute.",
-      "Pune carnea într-o tavă cu apă, acoperită cu folie, și coace la 180°C timp de o oră jumătate.",
+      "Pune carnea într-o tavă cu apă, acoperită cu folie, și coace la 180°C timp de o oră și jumătate.",
       "Scoate folia, adaugă cartofii dacă folosești, și rumenește încă 20 de minute, ungând carnea cu sucul din tavă.",
-      "Lasă fripturea 10 minute să se odihnească și taie-o felii."
+      "Lasă friptura 10 minute să se odihnească și taie-o felii."
     ]
   },
   {
@@ -1616,7 +1616,7 @@
     "steps": [
       "Taie carnea de vită în cuburi de 3 cm.",
       "Rumenește carnea în ulei încins, pe loturi, apoi pune-o deoparte.",
-      "Căleste ceapa tocată 6 minute, adaugă usturoiul, boiaua și pasta de tomate.",
+      "Călește ceapa tocată 6 minute, adaugă usturoiul, boiaua și pasta de tomate.",
       "Pune carnea la loc, adaugă morcovii, dafinul, sare, piper și apa.",
       "Fierbe acoperit la foc mic 90 de minute, până carnea e foarte fragedă.",
       "Servește cu mămăligă."
@@ -1691,7 +1691,7 @@
     ],
     "steps": [
       "Fierbe cartofii 15 minute, cojește-i și taie-i felii.",
-      "Căleste ceapa în ulei, adaugă carnea și rumenește 10 minute, apoi adaugă roșiile rase, sare și piper.",
+      "Călește ceapa în ulei, adaugă carnea și rumenește 10 minute, apoi adaugă roșiile rase, sare și piper.",
       "Pune în tavă jumătate din cartofi, peste ei compoziția de carne, apoi restul de cartofi.",
       "Pentru sos, amestecă laptele cu făina și ouăle, apoi toarnă peste cartofi.",
       "Coace la 190°C timp de 40 de minute, până se rumenește.",
@@ -1839,7 +1839,7 @@
     "steps": [
       "Taie varza fâșii subțiri, ceapa mărunt și cârnații felii.",
       "Rumenește cârnații în ulei 5 minute și scoate-i.",
-      "Căleste ceapa 4 minute, adaugă varza și un praf de sare și gătește 10 minute, amestecând.",
+      "Călește ceapa 4 minute, adaugă varza și un praf de sare și gătește 10 minute, amestecând.",
       "Adaugă boiaua, pasta de tomate, apa și chimenul.",
       "Acoperă și fierbe la foc mic 25 de minute.",
       "Pune cârnații la loc, mai fierbe 5 minute și servește."
@@ -2038,7 +2038,7 @@
     "steps": [
       "Amestecă carnea cu o ceapă rasă, oul, pâinea înmuiată, sare și piper.",
       "Formează chiftele și prăjește-le în ulei 4 minute pe fiecare parte.",
-      "Căleste a doua ceapă tocată, adaugă pasta de tomate, apa, oțetul și usturoiul.",
+      "Călește a doua ceapă tocată, adaugă pasta de tomate, apa, oțetul și usturoiul.",
       "Fierbe sosul 10 minute, apoi pune chiftelele în el.",
       "Lasă la foc mic 15 minute, apoi servește cu pâine."
     ]
@@ -2176,7 +2176,7 @@
     ],
     "steps": [
       "Înmoaie fasolea peste noapte, apoi fierbe-o 40 de minute și scurge-o păstrând apa.",
-      "Căleste ceapa în ulei 6 minute, adaugă usturoiul, boiaua și pasta de tomate.",
+      "Călește ceapa în ulei 6 minute, adaugă usturoiul, boiaua și pasta de tomate.",
       "Adaugă fasolea, dafinul și cârnații felii cu 500 ml din apa de fiert.",
       "Fierbe la foc mic 30 de minute, până se îngroașă.",
       "Sărează după gust și servește cu ceapă crudă."
@@ -2250,7 +2250,7 @@
     ],
     "steps": [
       "Taie carnea cuburi și ceapa mărunt.",
-      "Căleste ceapa în ulei 8 minute, apoi adaugă carnea și rumenește 10 minute.",
+      "Călește ceapa în ulei 8 minute, apoi adaugă carnea și rumenește 10 minute.",
       "Adaugă boiaua, pasta de tomate și usturoiul și amestecă un minut.",
       "Toarnă apa, sare și piper și fierbe acoperit 75 de minute.",
       "Adaugă cartofii și ardeii cuburi și mai fierbe 20 de minute.",
@@ -2316,7 +2316,7 @@
     "steps": [
       "Fierbe ciolanul 90 de minute în apă cu sare, dafin și piper boabe.",
       "Scoate ciolanul și așază-l într-o tavă; păstrează 200 ml din zeamă.",
-      "Căleste ceapa în ulei, adaugă varza, usturoiul, boiaua și zeama păstrată.",
+      "Călește ceapa în ulei, adaugă varza, usturoiul, boiaua și zeama păstrată.",
       "Gătește varza 20 de minute.",
       "Rumenește ciolanul la cuptor 25 de minute la 220°C.",
       "Servește ciolanul peste varză."

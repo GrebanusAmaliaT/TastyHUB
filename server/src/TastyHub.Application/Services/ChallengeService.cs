@@ -232,7 +232,7 @@ public class ChallengeService(IAppDbContext db, IClock clock, ICurrentUser curre
         }
         c.Status = ChallengeStatus.Closed;
         c.ClosedAt = now;
-        c.WinnerRecipeId = podium[0].RecipeId;
+        c.WinnerRecipeId = podium.Count > 0 ? podium[0].RecipeId : null;
         await db.SaveChangesAsync(ct);
         await events.DispatchAsync(new ProvocareIncheiata(c.Id, podium, now), ct);
         await db.SaveChangesAsync(ct);

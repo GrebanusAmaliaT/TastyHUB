@@ -147,6 +147,18 @@ public class AuthTests(ApiFactory api)
         var login = await anon.PostAsJsonAsync("/api/auth/login", new { email, password = "nouaParola1" });
         Assert.Equal(HttpStatusCode.OK, login.StatusCode);
     }
+
+    [Fact]
+    public async Task Linkul_de_resetare_ignora_un_Origin_strain()
+    {
+        var c = await api.RegisterAsync("Tinta");
+        var email = (await c.GetJsonAsync("/api/auth/me")).GetProperty("user").GetProperty("email").GetString()!;
+        var anon = api.Anonymous();
+        anon.DefaultRequestHeaders.Add("Origin", "https://site-strain.example");
+        var f = await anon.PostOkAsync("/api/auth/forgot-password", new { email });
+        var link = f.GetProperty("devResetLink").GetString()!;
+        Assert.DoesNotContain("site-strain.example", link);
+    }
 }
 
 [Collection("api")]

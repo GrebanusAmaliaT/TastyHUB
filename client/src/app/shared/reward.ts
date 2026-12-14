@@ -4,18 +4,19 @@ import { MatButtonModule } from '@angular/material/button';
 import { MatIconModule } from '@angular/material/icon';
 import { RouterLink } from '@angular/router';
 import { CookResultDto } from '../api/models';
+import { CountPipe } from './count.pipe';
 
 /** Dialogul afișat după „Am gătit-o!”: puncte, insigne noi, nivel nou. */
 @Component({
   selector: 'app-reward-dialog',
-  imports: [MatDialogModule, MatButtonModule, MatIconModule, RouterLink],
+  imports: [MatDialogModule, MatButtonModule, MatIconModule, RouterLink, CountPipe],
   template: `
     <h2 mat-dialog-title>Poftă bună! 🎉</h2>
     <mat-dialog-content data-test="reward-dialog">
       <p>{{ data.result.message }}</p>
       @if (!data.simple) {
         @if (data.result.pointsEarned > 0) {
-          <p class="points" data-test="reward-points">+{{ data.result.pointsEarned }} puncte</p>
+          <p class="points" data-test="reward-points">+{{ data.result.pointsEarned | count:'punct':'puncte' }}</p>
         }
         @if (data.result.antiWaste) {
           <p class="tag green"><mat-icon inline>spa</mat-icon> Gătit anti-risipă (din cămară)</p>

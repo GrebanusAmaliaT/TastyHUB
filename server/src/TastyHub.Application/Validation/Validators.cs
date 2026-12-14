@@ -119,7 +119,7 @@ public class ReportInputValidator : AbstractValidator<ReportInput>
     public ReportInputValidator()
     {
         RuleFor(x => x.TargetType).Must(t => t is "recipe" or "review").WithMessage("Tip de conținut invalid.");
-        RuleFor(x => x.TargetId).GreaterThan(0);
+        RuleFor(x => x.TargetId).GreaterThan(0).WithMessage("Conținutul raportat nu există.");
         RuleFor(x => x.Reason).NotEmpty().WithMessage("Alege sau scrie motivul raportării.")
             .MinimumLength(3).WithMessage("Motivul trebuie să aibă cel puțin 3 caractere.")
             .MaximumLength(300).WithMessage("Motivul poate avea cel mult 300 de caractere.");
@@ -132,8 +132,8 @@ public class AdminIngredientInputValidator : AbstractValidator<AdminIngredientIn
     {
         RuleFor(x => x.Name).NotEmpty().WithMessage("Numele ingredientului este obligatoriu.")
             .MaximumLength(60).WithMessage("Numele poate avea cel mult 60 de caractere.");
-        RuleFor(x => x.Category).NotEmpty().WithMessage("Categoria este obligatorie.").MaximumLength(60);
-        RuleForEach(x => x.Synonyms).NotEmpty().WithMessage("Sinonimul nu poate fi gol.").MaximumLength(60);
+        RuleFor(x => x.Category).NotEmpty().WithMessage("Categoria este obligatorie.").MaximumLength(60).WithMessage("Categoria poate avea cel mult 60 de caractere.");
+        RuleForEach(x => x.Synonyms).NotEmpty().WithMessage("Sinonimul nu poate fi gol.").MaximumLength(60).WithMessage("Un sinonim poate avea cel mult 60 de caractere.");
     }
 }
 

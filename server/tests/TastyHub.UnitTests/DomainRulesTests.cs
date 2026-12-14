@@ -155,7 +155,7 @@ public class ChallengeRulesTests
 
     private static Challenge Ch(ChallengeRuleType type, string? value, ChallengeStatus status = ChallengeStatus.Published, int startDays = -3, int endDays = 4) => new()
     {
-        Id = 1, InfluencerId = Influencer, Title = "Cină în sub 30 de minute", RuleType = type, RuleValue = value,
+        Id = 1, InfluencerId = Influencer, Title = "Cină în mai puțin de 30 de minute", RuleType = type, RuleValue = value,
         StartsAt = Now.AddDays(startDays), EndsAt = Now.AddDays(endDays), Status = status
     };
 
@@ -255,7 +255,19 @@ public class ChallengeRulesTests
         Assert.Equal("Alege între 1 și 3 rețete pentru podium.", ChallengeRules.ValidatePodium([1, 2, 3, 4], finalists));
         Assert.Equal("O rețetă nu poate ocupa două locuri.", ChallengeRules.ValidatePodium([1, 1], finalists));
         Assert.Equal("Podiumul se alege doar dintre finaliste.", ChallengeRules.ValidatePodium([1, 9], finalists));
+        // Fără rețete înscrise: provocarea se închide cu podium gol, nu rămâne blocată în jurizare.
+        Assert.Null(ChallengeRules.ValidatePodium([], []));
+        Assert.NotNull(ChallengeRules.ValidatePodium([1], []));
     }
+
+    [Theory]
+    [InlineData(1, "+1 punct")]
+    [InlineData(15, "+15 puncte")]
+    [InlineData(20, "+20 de puncte")]
+    [InlineData(150, "+150 de puncte")]
+    [InlineData(101, "+101 puncte")]
+    public void Punctele_respecta_acordul_numeralului(int n, string expected) =>
+        Assert.Equal(expected, TastyHub.Domain.Common.RomanianText.Points(n));
 
     [Fact]
     public void Descrierea_regulilor()

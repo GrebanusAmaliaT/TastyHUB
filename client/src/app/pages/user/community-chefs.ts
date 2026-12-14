@@ -8,10 +8,11 @@ import { Api } from '../../api/api';
 import { apiUsersCommunityChefsGet } from '../../api/functions';
 import { UserSummaryDto } from '../../api/models';
 import { Ui } from '../../core/ui.service';
+import { CountPipe } from '../../shared/count.pipe';
 
 @Component({
   selector: 'app-community-chefs-page',
-  imports: [RouterLink, MatIconModule, MatButtonModule, MatProgressSpinnerModule],
+  imports: [RouterLink, MatIconModule, MatButtonModule, MatProgressSpinnerModule, CountPipe],
   template: `
     <div class="page narrow">
       <h1>Bucătarii comunității</h1>
@@ -21,7 +22,7 @@ import { Ui } from '../../core/ui.service';
       } @else if (chefs().length === 0) {
         <div class="empty" data-test="chefs-empty">
           <mat-icon>workspace_premium</mat-icon>
-          <p>Aici apar bucătarii care au atins nivelul {{ meta.topLevel()?.name }} ({{ meta.topLevel()?.threshold }} de puncte). Încă nu a ajuns nimeni aici — poate vei fi tu primul!</p>
+          <p>Aici apar bucătarii care au atins nivelul {{ meta.topLevel()?.name }} ({{ meta.topLevel()?.threshold | count:'punct':'puncte' }}). Încă nu a ajuns nimeni aici — poate vei fi tu primul!</p>
           <a mat-flat-button routerLink="/cauta">Gătește ceva acum</a>
         </div>
       } @else {

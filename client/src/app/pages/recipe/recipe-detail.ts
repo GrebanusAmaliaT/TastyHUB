@@ -1,4 +1,5 @@
 import { Component, computed, effect, inject, input, signal } from '@angular/core';
+import { DecimalPipe, LowerCasePipe } from '@angular/common';
 import { Router, RouterLink } from '@angular/router';
 import { Title } from '@angular/platform-browser';
 import { FormsModule } from '@angular/forms';
@@ -28,11 +29,12 @@ import { countedIngredients, matchPercent } from '../../core/matching';
 import { RewardDialog } from '../../shared/reward';
 import { categoryLook } from '../../shared/recipe-card';
 import { CookDialog, ReportDialog } from './dialogs';
+import { CountPipe } from '../../shared/count.pipe';
 
 /** E3 Detalii rețetă: porții, verificare cămară, listă de cumpărături, „Am gătit-o!”, colecții, evaluări, raportare. */
 @Component({
   selector: 'app-recipe-detail',
-  imports: [RouterLink, FormsModule, MatButtonModule, MatIconModule, MatMenuModule, MatFormFieldModule, MatInputModule, MatTooltipModule],
+  imports: [RouterLink, FormsModule, DecimalPipe, LowerCasePipe, MatButtonModule, MatIconModule, MatMenuModule, MatFormFieldModule, MatInputModule, MatTooltipModule, CountPipe],
   templateUrl: './recipe-detail.html',
   styleUrl: './recipe-detail.scss'
 })
@@ -141,7 +143,7 @@ export class RecipeDetailPage {
     if (!this.requireLogin()) return;
     const r = this.recipe()!;
     const res = await firstValueFrom(this.dialog.open(CookDialog, {
-      data: { title: r.title, fromPantry: this.hasPantry() && this.meta.isAntiWaste(this.matchPercent()), matchPercent: this.matchPercent(), minPercent: this.meta.antiWastePercent() },
+      data: { title: r.title, fromPantry: this.hasPantry() && this.meta.isAntiWaste(this.matchPercent()), matchPercent: this.matchPercent(), minPercent: this.meta.antiWastePercent(), simple: this.auth.simpleMode() },
       ...DIALOG.md
     }).afterClosed());
     if (!res) return;
