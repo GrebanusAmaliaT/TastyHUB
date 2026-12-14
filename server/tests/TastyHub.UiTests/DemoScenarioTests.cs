@@ -11,7 +11,7 @@ namespace TastyHub.UiTests;
 public class DemoScenarioTests : IDisposable
 {
     public const string IoanaRecipe = "Paste cu dovlecei și usturoi";
-    public const string ChallengeTitle = "Cină în mai puțin de 30 de minute";
+    public const string ChallengeTitle = "Cină în sub 30 de minute";
     private readonly Browser b = new();
     public void Dispose() => b.Dispose();
 

@@ -395,7 +395,7 @@ public class DataSeeder(IServiceProvider root, IConfiguration config, IHostEnvir
         });
         await InScopeAsync(activeStart.AddDays(-1), async sp =>
         {
-            activeId = (await sp.GetRequiredService<ChallengeService>().CreateForAsync(radu, new ChallengeInput("Cină în mai puțin de 30 de minute",
+            activeId = (await sp.GetRequiredService<ChallengeService>().CreateForAsync(radu, new ChallengeInput("Cină în sub 30 de minute",
                 "Cea mai bună cină pe care o poți pune pe masă în cel mult o jumătate de oră, după o zi lungă.", nameof(ChallengeRuleType.MaxMinutes),
                 "30", activeStart, activeEnd, null), activeStart.AddDays(-1), ct)).Id;
         });
@@ -414,9 +414,7 @@ public class DataSeeder(IServiceProvider root, IConfiguration config, IHostEnvir
             var uid = users[key];
             var dessert = recipes.Where(r => r.AuthorId == uid && r.Category == "Deserturi" && r.CreatedAt < pastStart).OrderBy(_ => _rng.Next()).FirstOrDefault();
             if (dessert is not null && pastEntries.Count < 6) pastEntries.Add((uid, dessert));
-            // „Cină”: fără deserturi, mic dejun sau aperitive în clasament.
-            var quick = recipes.Where(r => r.AuthorId == uid && r.PrepMinutes <= 30 && r.CreatedAt < activeStart
-                                           && r.Category is not ("Deserturi" or "Mic dejun" or "Aperitive și gustări"))
+            var quick = recipes.Where(r => r.AuthorId == uid && r.PrepMinutes <= 30 && r.Category != "Deserturi" && r.CreatedAt < activeStart)
                 .OrderBy(_ => _rng.Next()).FirstOrDefault();
             if (quick is not null && activeEntries.Count < 7) activeEntries.Add((uid, quick));
         }

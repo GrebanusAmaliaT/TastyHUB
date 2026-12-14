@@ -623,7 +623,8 @@
       {
         "name": "smântână",
         "qty": 100,
-        "unit": "g"
+        "unit": "g",
+        "optional": true
       },
       {
         "name": "pătrunjel",
@@ -814,7 +815,8 @@
       {
         "name": "ouă",
         "qty": 1,
-        "unit": "bucată"
+        "unit": "bucată",
+        "optional": true
       }
     ],
     "steps": [

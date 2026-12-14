@@ -155,7 +155,7 @@ public class ChallengeRulesTests
 
     private static Challenge Ch(ChallengeRuleType type, string? value, ChallengeStatus status = ChallengeStatus.Published, int startDays = -3, int endDays = 4) => new()
     {
-        Id = 1, InfluencerId = Influencer, Title = "Cină în mai puțin de 30 de minute", RuleType = type, RuleValue = value,
+        Id = 1, InfluencerId = Influencer, Title = "Cină în sub 30 de minute", RuleType = type, RuleValue = value,
         StartsAt = Now.AddDays(startDays), EndsAt = Now.AddDays(endDays), Status = status
     };
 

@@ -62,7 +62,7 @@ Parola pentru **toate** conturile: **`TastyHub2026`**
 |---|---|---|
 | `mihai@tastyhub.ro` — Mihai Popescu | Bucătar | Cămară salvată (26 de ingrediente), **4** rețete gătite anti-risipă → a 5-a îi aduce insigna **Anti-risipă bronz** (S2). |
 | `ioana@tastyhub.ro` — Ioana Marinescu | Bucătar | **120** de puncte (nivel Ucenic), 2 rețete publicate dar negătite încă (inclusiv „Musaca de vinete ca la bunica”, 45 min). Prima gătire a unei rețete **cu poză** îi aduce +15 +20 → **nivelul Bucătar** + insigna **Prima rețetă validată** (S3). |
-| `radu@tastyhub.ro` — Chef Radu | Bucătar + **Influencer** | Link Instagram, provocarea activă **„Cină în mai puțin de 30 de minute”** (regulă: ≤ 30 min, 7 rețete înscrise, gătiri reale), o provocare programată „Rețeta bunicii” (S4). |
+| `radu@tastyhub.ro` — Chef Radu | Bucătar + **Influencer** | Link Instagram, provocarea activă **„Cină în sub 30 de minute”** (regulă: ≤ 30 min, 7 rețete înscrise, gătiri reale), o provocare programată „Rețeta bunicii” (S4). |
 | `admin@tastyhub.ro` — Admin TastyHUB | Bucătar + **Administrator** | O rețetă ascunsă automat după 3 raportări, o evaluare raportată de 2 ori, o cerere de Influencer în așteptare (Alexandra Pop, 5400 de urmăritori). |
 | `elena`, `andrei`, `maria` (Bunica Maria), `cristina`, `vlad`, `alexandra`, `george`, `diana`, `sorin` `@tastyhub.ro` | Bucătari (figuranți) | Rețete, gătiri, evaluări, insigne; nivel Sous-chef pentru cei mai activi. |
 
@@ -112,15 +112,15 @@ arhitectura (Angular → API .NET → PostgreSQL), Swagger la `/swagger`.
 
 ### S4 — Chef Radu organizează o provocare (2,5 min)
 1. Autentificare **radu@tastyhub.ro** → meniul → **Panou Influencer** → „Provocare nouă” (arătați formularul: temă, regulă
-   „Timp maxim”, durată). Provocarea pentru demo, **„Cină în mai puțin de 30 de minute”**, este deja activă, cu 7 rețete și gătiri reale.
-2. Deconectare → **ioana@tastyhub.ro** → **Provocări** → „Cină în mai puțin de 30 de minute” → **Înscrie o rețetă**:
+   „Timp maxim”, durată). Provocarea pentru demo, **„Cină în sub 30 de minute”**, este deja activă, cu 7 rețete și gătiri reale.
+2. Deconectare → **ioana@tastyhub.ro** → **Provocări** → „Cină în sub 30 de minute” → **Înscrie o rețetă**:
    - alegeți **„Musaca de vinete ca la bunica”** → refuz automat: „Rețeta are 45 de minute, iar regula provocării cere cel mult 30 de minute.”
    - alegeți **„Paste cu dovlecei și usturoi”** (25 min, din S3) → înscrisă, apare în clasament.
 3. Alt utilizator (ex. **elena@tastyhub.ro**) deschide rețeta Ioanei → **Am gătit-o!** → în clasament numărul de gătiri crește.
 4. **radu@tastyhub.ro** → pagina provocării → **Închide provocarea acum** → jurizare: primii 10 finaliști după numărul de gătiri
    → alege locurile 1, 2, 3 → **Confirmă podiumul**. Câștigătorii primesc puncte (150/100/60), insigna „Câștigător de provocare”
    și notificare.
-5. **Acasă**: secțiunea **„Rețeta săptămânii”** arată câștigătoarea „Cină în mai puțin de 30 de minute”.
+5. **Acasă**: secțiunea **„Rețeta săptămânii”** arată câștigătoarea „Cină în sub 30 de minute”.
 
 ### Pentru prezentarea finală (+5 min)
 - **Raportări**: pe o rețetă → ⋮ → „Raportează rețeta”; la 3 raportări de la utilizatori diferiți rețeta se ascunde automat.
